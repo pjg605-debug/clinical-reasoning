@@ -555,43 +555,81 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-10-26",
+      "lastReviewBatchAt": "2026-11-30",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the image is a realistic educational 3D rendering rather than a patient MRI or cadaveric photograph. It usefully shows the glenoid, humeral head, capsule, subacromial bursa, infraspinatus/subscapularis, long-head biceps, suprascapular nerve, axillary nerve and vessels. However, for a rotator-cuff MRI reweighting article it omits/obscures the clinically central supraspinatus tendon and footprint, does not map all four cuff tendons, and labels an internal cross-section as sagittal without a clear orientation marker. Revise before treating it as a validated cuff/MRI anatomy map; the same exact Git blob is also used in the 2026-09-18 shoulder and 2026-09-25 adhesive-capsulitis contexts.",
-          "Figure 2: the three photo-style panels are recognizable as active elevation, passive external rotation and resisted external rotation, and the safety footer correctly separates pain, ROM and strength. But the manuscript asks for active-versus-passive elevation in the same plane, resisted abduction/external rotation, functional lifting and cervical/neurologic screening. Comparing active elevation with passive external rotation cannot demonstrate the claimed active/passive gap, and the image is reused unchanged in the 2026-09-25 adhesive-capsulitis article. Revise to matched active/passive planes and add the management-changing strength/function elements rather than implying this three-panel set is the full exam bundle.",
-          "Figure 3: the four colored boxes reproduce the manuscript's diagnostic-weighting table, but the SVG is a vertical list rather than a decision pathway. It has no arrows or explicit conditions linking non-traumatic improving function to maintain, acute trauma plus objective weakness/active-passive gap to early US/MRI and orthopaedic review, global active/passive restriction to capsular/joint evaluation, or progressive neurologic findings/systemic red flags to urgent escalation. Revise to a true conditional flow."
+          "Figure 1: this is a realistic AI-generated educational 3D rendering, not a patient MRI or cadaveric photograph. The posterior-lateral and anterior views clearly label the glenoid, humeral head, capsule, subacromial bursa, supraspinatus tendon, infraspinatus tendon, subscapularis tendon, long-head biceps, suprascapular nerve, axillary nerve and vessels. However, it does not map all four cuff tendons and their humeral footprints: teres minor is absent, the supraspinatus/infraspinatus footprint relationship is not shown, and the inset labelled sagittal section lacks orientation markers that would let a reader verify its plane. Revise before treating it as a validated cuff/MRI anatomy map. The exact blob is also reused in the 2026-09-18 shoulder and 2026-09-25 adhesive-capsulitis asset paths.",
+          "Figure 2: the photo-style panels are recognizable as active elevation, passive external rotation and resisted external rotation, and the footer correctly separates pain, ROM and strength. But active elevation is being compared with passive external rotation rather than matched active-versus-passive movement in the same plane, so the image cannot demonstrate an active-passive gap. It also omits the management-changing resisted abduction/objective strength, functional lifting and cervical/neurologic screen described by the article and current assessment guidance. Revise to matched active/passive elevation and external rotation, then add objective strength/function and cervical-neurologic screening cues. The exact blob is reused in the 2026-09-25 adhesive-capsulitis asset path.",
+          "Figure 3: the four colored boxes are legible and reproduce the manuscript's weighting categories, but the SVG is a vertical list rather than a decision pathway. It has no arrows or explicit conditions linking non-traumatic improving function to maintain, trauma plus objective weakness/active-passive gap to early US or MRI and orthopaedic review, global active/passive restriction to capsular/joint evaluation, or progressive neurologic/systemic findings to urgent escalation. Revise to a true conditional flow and state that imaging is an adjunct to history, examination and radiographs rather than proof of the pain source."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-10-26",
+        "checkedOn": "2026-11-30",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-10-cuff-imaging-weight",
+        "articleGitBlobSha": "61b9db4aaef695ba90820cb1e9eae292dc752c87",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "srcAndHrefConfirmedForAllThree": true,
+          "articleBlobSha": "61b9db4aaef695ba90820cb1e9eae292dc752c87"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 164174,
+            "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+            "usedBy": [
+              "2026-10-10-cuff-imaging-weight"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+              "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-11-30"
           },
           {
             "path": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 800,
+            "bytes": 123256,
+            "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+            "usedBy": [
+              "2026-10-10-cuff-imaging-weight"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-11-30"
           },
           {
             "path": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 801
+            "naturalHeight": 801,
+            "bytes": 1626,
+            "gitBlobSha": "da6f91ba2f7372f38725c27bb9f4fb3aa1fc3403",
+            "usedBy": [
+              "2026-10-10-cuff-imaging-weight"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-11-30"
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-11-30"
     },
     {
       "id": "2026-10-09-acute-lbp-imaging",
@@ -2997,12 +3035,13 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-26",
-      "preliminaryVisualNotes": "Figure 1: the image is a realistic educational 3D rendering rather than a patient MRI or cadaveric photograph. It usefully shows the glenoid, humeral head, capsule, subacromial bursa, infraspinatus/subscapularis, long-head biceps, suprascapular nerve, axillary nerve and vessels. However, for a rotator-cuff MRI reweighting article it omits/obscures the clinically central supraspinatus tendon and footprint, does not map all four cuff tendons, and labels an internal cross-section as sagittal without a clear orientation marker. Revise before treating it as a validated cuff/MRI anatomy map; the same exact Git blob is also used in the 2026-09-18 shoulder and 2026-09-25 adhesive-capsulitis contexts.",
+      "previewDisplayed": "2026-11-30",
+      "preliminaryVisualNotes": "Figure 1: this is a realistic AI-generated educational 3D rendering, not a patient MRI or cadaveric photograph. The posterior-lateral and anterior views clearly label the glenoid, humeral head, capsule, subacromial bursa, supraspinatus tendon, infraspinatus tendon, subscapularis tendon, long-head biceps, suprascapular nerve, axillary nerve and vessels. However, it does not map all four cuff tendons and their humeral footprints: teres minor is absent, the supraspinatus/infraspinatus footprint relationship is not shown, and the inset labelled sagittal section lacks orientation markers that would let a reader verify its plane. Revise before treating it as a validated cuff/MRI anatomy map. The exact blob is also reused in the 2026-09-18 shoulder and 2026-09-25 adhesive-capsulitis asset paths.",
       "duplicatePaths": [
         "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
         "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-11-30"
     },
     {
       "path": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
@@ -3011,9 +3050,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-26",
-      "preliminaryVisualNotes": "Figure 3: the four colored boxes reproduce the manuscript's diagnostic-weighting table, but the SVG is a vertical list rather than a decision pathway. It has no arrows or explicit conditions linking non-traumatic improving function to maintain, acute trauma plus objective weakness/active-passive gap to early US/MRI and orthopaedic review, global active/passive restriction to capsular/joint evaluation, or progressive neurologic findings/systemic red flags to urgent escalation. Revise to a true conditional flow.",
-      "duplicatePaths": []
+      "previewDisplayed": "2026-11-30",
+      "preliminaryVisualNotes": "Figure 3: the four colored boxes are legible and reproduce the manuscript's weighting categories, but the SVG is a vertical list rather than a decision pathway. It has no arrows or explicit conditions linking non-traumatic improving function to maintain, trauma plus objective weakness/active-passive gap to early US or MRI and orthopaedic review, global active/passive restriction to capsular/joint evaluation, or progressive neurologic/systemic findings to urgent escalation. Revise to a true conditional flow and state that imaging is an adjunct to history, examination and radiographs rather than proof of the pain source.",
+      "duplicatePaths": [],
+      "reviewPacketRefreshed": "2026-11-30"
     },
     {
       "path": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
@@ -3022,11 +3062,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-26",
-      "preliminaryVisualNotes": "Figure 2: the three photo-style panels are recognizable as active elevation, passive external rotation and resisted external rotation, and the safety footer correctly separates pain, ROM and strength. But the manuscript asks for active-versus-passive elevation in the same plane, resisted abduction/external rotation, functional lifting and cervical/neurologic screening. Comparing active elevation with passive external rotation cannot demonstrate the claimed active/passive gap, and the image is reused unchanged in the 2026-09-25 adhesive-capsulitis article. Revise to matched active/passive planes and add the management-changing strength/function elements rather than implying this three-panel set is the full exam bundle.",
+      "previewDisplayed": "2026-11-30",
+      "preliminaryVisualNotes": "Figure 2: the photo-style panels are recognizable as active elevation, passive external rotation and resisted external rotation, and the footer correctly separates pain, ROM and strength. But active elevation is being compared with passive external rotation rather than matched active-versus-passive movement in the same plane, so the image cannot demonstrate an active-passive gap. It also omits the management-changing resisted abduction/objective strength, functional lifting and cervical/neurologic screen described by the article and current assessment guidance. Revise to matched active/passive elevation and external rotation, then add objective strength/function and cervical-neurologic screening cues. The exact blob is reused in the 2026-09-25 adhesive-capsulitis asset path.",
       "duplicatePaths": [
         "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-11-30"
     },
     {
       "path": "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
@@ -7095,6 +7136,126 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The four current lateral-elbow-function article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current evidence. Figure 1 remains revise-recommended because the proximal surface course of the superficial radial sensory branch is depicted too superficially; it is an AI-generated educational 3D rendering, not a cadaver or patient image. Figure 2 remains approve-recommended as an assessment illustration with standardized reassessment conditions. Figure 3 remains revise-recommended because it is a list rather than a conditional pathway and lacks explicit progressive neurologic escalation. Figure 4 remains approve-recommended as individualized exercise examples, not a fixed RCT protocol. These are advisory findings only: all four reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-11-30",
+      "articleContext": "2026-10-10-cuff-imaging-weight",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+        "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+        "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp": [
+            "2026-10-10-cuff-imaging-weight"
+          ],
+          "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp": [
+            "2026-10-10-cuff-imaging-weight"
+          ],
+          "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg": [
+            "2026-10-10-cuff-imaging-weight"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp": true,
+          "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp": true,
+          "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg": true
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+          "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+            "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+          "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+          "gitBlobSha": "da6f91ba2f7372f38725c27bb9f4fb3aa1fc3403",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 164174,
+          "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "usedBy": [
+            "2026-10-10-cuff-imaging-weight"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+            "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "path": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "bytes": 123256,
+          "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+          "usedBy": [
+            "2026-10-10-cuff-imaging-weight"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "path": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 801,
+          "bytes": 1626,
+          "gitBlobSha": "da6f91ba2f7372f38725c27bb9f4fb3aa1fc3403",
+          "usedBy": [
+            "2026-10-10-cuff-imaging-weight"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-11-30"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.aaos.org/quality/quality-programs/rotator-cuff",
+        "https://new.aaos.org/globalassets/quality-and-practice-resources/rotator-cuff/rotator-cuff-2025/rotator-cuff-cpg.pdf",
+        "https://doi.org/10.2519/jospt.2025.13182",
+        "https://acsearch.acr.org/docs/69433/narrative/",
+        "https://pubmed.ncbi.nlm.nih.gov/42755726/",
+        "https://pubmed.ncbi.nlm.nih.gov/28852340/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current cuff-imaging-weight article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current evidence. Figure 1 remains revise-recommended because it omits teres minor and does not map all four cuff tendons to their humeral footprints or provide orientation markers for the labelled sagittal inset; it is an AI-generated educational 3D rendering, not a patient MRI or cadaver image. Figure 2 remains revise-recommended because it compares active elevation with passive external rotation rather than matched active/passive motion and omits objective strength, functional lifting and cervical-neurologic screening. Figure 3 remains revise-recommended because it is a list rather than a conditional pathway and does not show imaging/referral escalation criteria. These are advisory findings only: all three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
