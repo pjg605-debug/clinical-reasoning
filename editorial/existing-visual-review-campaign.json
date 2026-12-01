@@ -733,43 +733,78 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-10-28",
+      "lastReviewBatchAt": "2026-12-02",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: revise recommended. The image is an AI-generated 3D educational rendering, not clinical imaging or a cadaveric dissection. It usefully shows the right-sided masseter, temporalis, mandibular condyle, disc/capsule, parotid gland, facial nerve and facial artery relationships, but the large-panel label ‘관절궁’ points to the zygomatic arch and is not acceptable Korean anatomy terminology (use 관골궁/광대활). The safety inset can also be over-read because it omits the auriculotemporal nerve and other deep TMJ-adjacent structures while showing only selected superficial structures. Correct the label, clarify that the depicted neural/vascular branches are schematic rather than a safe procedural map, and add the clinically relevant deep boundary if this is retained. The exact Git blob is reused in the 2026-09-24 TMD article, so both usage contexts require the same user disposition.",
-          "Figure 2: revise recommended. The three-panel synthetic clinical reenactment usefully separates opening, location discrimination and an actual chewing task, but panel 1 is labeled maximum unassisted opening while the ruler is visually held outside the lips in an oblique plane. The DC/TMD protocol measures the inter-incisal distance between selected maxillary and mandibular reference teeth; this rendering can be misread as a lip-to-lip measurement. Panel 2 also combines patient pointing and examiner contact without showing a standardized one-side-at-a-time palpation force/duration or the familiar-pain question, and the image is not explicitly labeled AI-generated. Replace with a faithful inter-incisal measurement view, separate muscle/TMJ palpation steps, and add an AI-reenactment label.",
-          "Figure 3: revise recommended. The SVG accurately repeats the manuscript’s four weighting categories and the no-force-opening warning, but it is a stacked list rather than the promised decision flow. It does not connect the starting findings to conditional branches, does not define what keeps the muscular hypothesis versus what triggers dental/TMJ or urgent evaluation, and uses the broad phrase ‘원판/관절 문제 가능’ without the manuscript’s specific sudden persistent locking/marked opening-limitation condition. Convert it to a true branch with arrows and explicit trigger/action pairs; retain the infection/dental and airway/swallow emergency boundary."
+          "Figure 1: revise recommended. This is a realistic AI-generated educational 3D rendering, not patient imaging or cadaveric dissection. Fresh visual inspection corrects the older queue note: the large-panel label is properly written as ‘관골궁’, not ‘관절궁’. The image usefully shows the right masseter, temporalis, mandibular condyle, zygomatic arch, disc/capsule, parotid gland, facial nerve and facial artery, with an explicit no-needling-path disclaimer. However, a depth/safety map around the TMJ remains incomplete because the auriculotemporal nerve, superficial temporal/maxillary arterial relationships and lateral pterygoid/deeper infratemporal boundary are not shown. Retain only as a simplified location model or revise to add those key deep boundaries and state that displayed neural/vascular branches are schematic. The exact blob is reused in the 2026-09-24 TMD article, so both contexts require the same user disposition.",
+          "Figure 2: revise recommended. The three photo-style panels usefully separate maximum unassisted opening, muscle-versus-joint pain location and an actual chewing task. But panel 1 visually places the ruler outside the lips with its lower end near the chin even though the caption says the distance between upper and lower incisors is being measured. The DC/TMD protocol measures the inter-incisal distance between defined maxillary and mandibular reference teeth and separately records incisal relationships; this rendering can teach a lip/chin measurement instead. Panel 2 also mixes patient pointing and examiner contact without the standardized one-side-at-a-time muscle/TMJ pressure-duration sequence and familiar-pain inquiry. Replace with a faithful inter-incisal view, separate muscle and TMJ palpation steps, and explicitly label the synthetic reenactment.",
+          "Figure 3: revise recommended. The four boxes are legible and repeat the manuscript's weighting categories plus the no-force-opening warning, but they form a stacked list rather than a decision pathway. They do not connect starting findings to conditional branches, define what maintains the muscular hypothesis, or specify that sudden persistent locking/marked limitation—not the broad phrase ‘disc/joint problem possible’ alone—triggers dental/TMJ evaluation. Convert to a true arrowed flow with explicit trigger/action pairs; retain the dental/infection and swallowing/airway emergency boundary."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-10-28",
+        "checkedOn": "2026-12-02",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-08-tmd-chewing",
+        "articleGitBlobSha": "01411184bbe5c21f0438d09d79e132f756bc0a81",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "srcAndHrefConfirmedForAllThree": true,
+          "articleBlobSha": "01411184bbe5c21f0438d09d79e132f756bc0a81"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 194796,
+            "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+            "usedBy": [
+              "2026-10-08-tmd-chewing"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-02"
           },
           {
             "path": "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 800,
+            "bytes": 158940,
+            "gitBlobSha": "af440deeea9675286da20f405f0476fefb6e2606",
+            "usedBy": [
+              "2026-10-08-tmd-chewing"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-08-tmd-chewing-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-02"
           },
           {
             "path": "assets/briefs/2026-10-08-tmd-chewing-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 767
+            "naturalHeight": 767,
+            "bytes": 1537,
+            "gitBlobSha": "058dcb2f75665e1876ccab73c0f5b7cd5aa2d543",
+            "usedBy": [
+              "2026-10-08-tmd-chewing"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-08-tmd-chewing-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-02"
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-02"
     },
     {
       "id": "2026-10-07-plantar-load-update",
@@ -3000,11 +3035,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-28",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. The image is an AI-generated 3D educational rendering, not clinical imaging or a cadaveric dissection. It usefully shows the right-sided masseter, temporalis, mandibular condyle, disc/capsule, parotid gland, facial nerve and facial artery relationships, but the large-panel label ‘관절궁’ points to the zygomatic arch and is not acceptable Korean anatomy terminology (use 관골궁/광대활). The safety inset can also be over-read because it omits the auriculotemporal nerve and other deep TMJ-adjacent structures while showing only selected superficial structures. Correct the label, clarify that the depicted neural/vascular branches are schematic rather than a safe procedural map, and add the clinically relevant deep boundary if this is retained. The exact Git blob is reused in the 2026-09-24 TMD article, so both usage contexts require the same user disposition.",
+      "previewDisplayed": "2026-12-02",
+      "preliminaryVisualNotes": "Figure 1: revise recommended. This is a realistic AI-generated educational 3D rendering, not patient imaging or cadaveric dissection. Fresh visual inspection corrects the older queue note: the large-panel label is properly written as ‘관골궁’, not ‘관절궁’. The image usefully shows the right masseter, temporalis, mandibular condyle, zygomatic arch, disc/capsule, parotid gland, facial nerve and facial artery, with an explicit no-needling-path disclaimer. However, a depth/safety map around the TMJ remains incomplete because the auriculotemporal nerve, superficial temporal/maxillary arterial relationships and lateral pterygoid/deeper infratemporal boundary are not shown. Retain only as a simplified location model or revise to add those key deep boundaries and state that displayed neural/vascular branches are schematic. The exact blob is reused in the 2026-09-24 TMD article, so both contexts require the same user disposition.",
       "duplicatePaths": [
         "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-02"
     },
     {
       "path": "assets/briefs/2026-10-08-tmd-chewing-decision.svg",
@@ -3013,9 +3049,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-28",
-      "preliminaryVisualNotes": "Figure 3: revise recommended. The SVG accurately repeats the manuscript’s four weighting categories and the no-force-opening warning, but it is a stacked list rather than the promised decision flow. It does not connect the starting findings to conditional branches, does not define what keeps the muscular hypothesis versus what triggers dental/TMJ or urgent evaluation, and uses the broad phrase ‘원판/관절 문제 가능’ without the manuscript’s specific sudden persistent locking/marked opening-limitation condition. Convert it to a true branch with arrows and explicit trigger/action pairs; retain the infection/dental and airway/swallow emergency boundary.",
-      "duplicatePaths": []
+      "previewDisplayed": "2026-12-02",
+      "preliminaryVisualNotes": "Figure 3: revise recommended. The four boxes are legible and repeat the manuscript's weighting categories plus the no-force-opening warning, but they form a stacked list rather than a decision pathway. They do not connect starting findings to conditional branches, define what maintains the muscular hypothesis, or specify that sudden persistent locking/marked limitation—not the broad phrase ‘disc/joint problem possible’ alone—triggers dental/TMJ evaluation. Convert to a true arrowed flow with explicit trigger/action pairs; retain the dental/infection and swallowing/airway emergency boundary.",
+      "duplicatePaths": [],
+      "reviewPacketRefreshed": "2026-12-02"
     },
     {
       "path": "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
@@ -3024,9 +3061,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-28",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The three-panel synthetic clinical reenactment usefully separates opening, location discrimination and an actual chewing task, but panel 1 is labeled maximum unassisted opening while the ruler is visually held outside the lips in an oblique plane. The DC/TMD protocol measures the inter-incisal distance between selected maxillary and mandibular reference teeth; this rendering can be misread as a lip-to-lip measurement. Panel 2 also combines patient pointing and examiner contact without showing a standardized one-side-at-a-time palpation force/duration or the familiar-pain question, and the image is not explicitly labeled AI-generated. Replace with a faithful inter-incisal measurement view, separate muscle/TMJ palpation steps, and add an AI-reenactment label.",
-      "duplicatePaths": []
+      "previewDisplayed": "2026-12-02",
+      "preliminaryVisualNotes": "Figure 2: revise recommended. The three photo-style panels usefully separate maximum unassisted opening, muscle-versus-joint pain location and an actual chewing task. But panel 1 visually places the ruler outside the lips with its lower end near the chin even though the caption says the distance between upper and lower incisors is being measured. The DC/TMD protocol measures the inter-incisal distance between defined maxillary and mandibular reference teeth and separately records incisal relationships; this rendering can teach a lip/chin measurement instead. Panel 2 also mixes patient pointing and examiner contact without the standardized one-side-at-a-time muscle/TMJ pressure-duration sequence and familiar-pain inquiry. Replace with a faithful inter-incisal view, separate muscle and TMJ palpation steps, and explicitly label the synthetic reenactment.",
+      "duplicatePaths": [],
+      "reviewPacketRefreshed": "2026-12-02"
     },
     {
       "path": "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp",
@@ -7415,6 +7453,119 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current acute-low-back-pain imaging article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current evidence. Figure 1 remains revise-recommended because the bead-like cauda-equina rendering can mislead and deep safety structures are omitted; it is an AI-generated educational 3D rendering, not a patient MRI or cadaver image. Figure 2 remains approve-recommended as a compact reassessment overview, with SLR interpreted only in symptom and neurologic context rather than as a fixed-angle stand-alone confirmation. Figure 3 remains revise-recommended because it is a list rather than a true conditional pathway and has an awkward safety-net line break. These are advisory findings only: all three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-02",
+      "articleContext": "2026-10-08-tmd-chewing",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
+        "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
+        "assets/briefs/2026-10-08-tmd-chewing-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp": [
+            "2026-10-08-tmd-chewing"
+          ],
+          "assets/briefs/2026-10-08-tmd-chewing-exam.webp": [
+            "2026-10-08-tmd-chewing"
+          ],
+          "assets/briefs/2026-10-08-tmd-chewing-decision.svg": [
+            "2026-10-08-tmd-chewing"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp": true,
+          "assets/briefs/2026-10-08-tmd-chewing-exam.webp": true,
+          "assets/briefs/2026-10-08-tmd-chewing-decision.svg": true
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
+          "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
+          "gitBlobSha": "af440deeea9675286da20f405f0476fefb6e2606",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-08-tmd-chewing-decision.svg",
+          "gitBlobSha": "058dcb2f75665e1876ccab73c0f5b7cd5aa2d543",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 194796,
+          "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+          "usedBy": [
+            "2026-10-08-tmd-chewing"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "path": "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "bytes": 158940,
+          "gitBlobSha": "af440deeea9675286da20f405f0476fefb6e2606",
+          "usedBy": [
+            "2026-10-08-tmd-chewing"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-08-tmd-chewing-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "path": "assets/briefs/2026-10-08-tmd-chewing-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 767,
+          "bytes": 1537,
+          "gitBlobSha": "058dcb2f75665e1876ccab73c0f5b7cd5aa2d543",
+          "usedBy": [
+            "2026-10-08-tmd-chewing"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-08-tmd-chewing-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-02"
+        }
+      ],
+      "evidenceSources": [
+        "https://inform-iadr.com/index.php/tmd-assessmentdiagnosis/dc-tmd/",
+        "https://inform-iadr.com/wp-content/uploads/2024/03/DC-TMD-Korean-Assessment-Instruments_2019_10_27.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478082/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK538486/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK544240/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current TMD-chewing article originals were re-presented and checked against the live article, exact Git blobs, all 32 article contexts and current DC/TMD/anatomy references. Fresh inspection corrects the prior queue error: Figure 1 says 관골궁 correctly. It remains revise-recommended because the claimed depth/safety view omits the auriculotemporal nerve and important deeper neurovascular/infratemporal boundaries. Figure 2 remains revise-recommended because the ruler rendering does not faithfully depict inter-incisal measurement and the palpation panel omits standardized site/force/duration and familiar-pain inquiry. Figure 3 remains revise-recommended because it is a list rather than a true conditional flow. All three reviewStatus values remain pending_user_review, userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
