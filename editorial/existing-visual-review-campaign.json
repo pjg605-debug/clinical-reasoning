@@ -819,43 +819,74 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-10-29",
+      "lastReviewBatchAt": "2026-12-03",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
-        "figure2": "approve_recommended",
+        "figure2": "approve_recommended_with_labeling_caveat",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: revise recommended. This is an AI-generated 3D educational rendering rather than clinical imaging or a cadaveric dissection. It usefully shows the right medial/plantar view, Achilles tendon, calcaneus, medial calcaneal tubercle, plantar fascia, heel fat pad, posterior tibial vessels, tibial nerve and plantar branches. However, the labeled inferior calcaneal (Baxter) branch is not carried through its clinically important deep course between abductor hallucis and quadratus plantae and then laterally beneath the calcaneus; the abductor-hallucis deep fascia/flexor retinaculum and adjacent tendons that define the distal tarsal tunnel are not identified. The current exposed nerve/vessel rendering can therefore be over-read as a superficial procedural map. Revise the Baxter-nerve origin/course and deep tunnel boundaries, keep the no-needle-path warning, and state explicitly that the branches are schematic. The exact Git blob is reused in the 2026-09-18 plantar-fasciopathy article, so both usage contexts require the same user disposition.",
-          "Figure 2: approve recommended with labeling caveat. The synthetic clinical reenactment separates first-step symptom location, a supported symptom-limited single-leg heel raise, and same-footwear gait/next-day standing tolerance. These are coherent functional reassessment elements and the footer correctly says palpation or the Windlass test alone does not confirm plantar fasciopathy. The 2023 heel-pain CPG includes gait, heel raise, medial calcaneal-tubercle palpation and Windlass testing within a broader foot/ankle examination. Retain the stop/additional-assessment warning for recent trauma, inability to bear weight or sensory change, and label the image as AI-generated reenactment rather than a real patient photograph. The heel-raise panel should also make the non-test foot clearly unloaded if revised later.",
-          "Figure 3: revise recommended. The SVG accurately repeats four diagnostic-weighting categories, but it is a stacked list rather than a decision pathway. It does not connect first-step medial heel pain plus load response to maintaining the plantar-fasciopathy hypothesis, central heel bruised pain to fat-pad loading modification, burning/tingling or sensory change to a neurologic screen, or sudden load-related pain/inability to bear weight to stress-injury imaging or referral. Convert it to a true arrowed branch with explicit trigger/action pairs, and replace mixed Korean/English ‘fat pad’ wording with a consistent Korean label while preserving the same-condition next-day reassessment step."
+          "Figure 1: revise recommended. Fresh inspection confirms this is an AI-generated right medial/plantar 3D educational rendering, not clinical imaging or cadaveric dissection. It labels the Achilles tendon, calcaneus, heel fat pad, plantar fascia, posterior tibial vessels, tibial nerve, medial/lateral plantar nerves and an inferior calcaneal nerve branch. However, the inferior calcaneal/Baxter branch is drawn as an exposed superficial-looking fan and is not carried through its clinically important deep relationship to abductor hallucis, quadratus plantae, the medial calcaneal tuberosity and overlying plantar structures. Cadaveric work also documents variable tibial/medial calcaneal branching. This could be over-read as a procedural map despite the no-needle-path footer. Revise the deep course and tunnel/fascial boundaries, label the nerve/vessel geometry as schematic and retain the explicit no-trajectory warning. The exact Git blob is reused at assets/briefs/2026-09-18-plantar-virtual-anatomy.webp, so both usage contexts require disposition.",
+          "Figure 2: approve recommended with labeling and pose caveats. Fresh inspection shows three coherent reassessment panels: exact first-step symptom location, a supported symptom-limited heel raise, and same-footwear gait/next-day standing tolerance. The warnings correctly state that tenderness or Windlass alone does not confirm plantar fasciopathy and that trauma, inability to bear weight or sensory change require additional assessment. This aligns with the 2023 heel-pain CPG's combined history/examination approach rather than a stand-alone test. Keep it explicitly labeled as an AI-generated reenactment rather than a real patient photograph; if revised later, show the non-test foot unambiguously unloaded during the claimed single-leg heel raise.",
+          "Figure 3: revise recommended. Fresh inspection confirms the SVG is a legible four-box list, not a true decision pathway: there are no arrows, trigger/action pairs or escalation sequence connecting plantar-fasciopathy maintenance, heel-fat-pad loading modification, neurologic screening, and stress-injury imaging/referral. Convert it to an arrowed conditional branch with explicit red-flag actions and a same-condition next-day reassessment loop; replace mixed Korean/English terms such as 'fat pad' and 'screen' with consistent Korean wording."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-10-29",
+        "checkedOn": "2026-12-03",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-07-plantar-load-update",
+        "articleGitBlobSha": "2b31b1df520a4cfd0e529b9105ec8341581ff9c6",
         "pathsMatchArticleSrcHref": true,
         "images": [
           {
             "path": "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 170484,
+            "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17",
+            "usedBy": [
+              "2026-10-07-plantar-load-update"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-03"
           },
           {
             "path": "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 800,
+            "bytes": 176534,
+            "gitBlobSha": "30fbb75496736f36845baf12b0cdcce8974fc434",
+            "usedBy": [
+              "2026-10-07-plantar-load-update"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-07-plantar-load-update-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-03"
           },
           {
             "path": "assets/briefs/2026-10-07-plantar-load-update-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 767
+            "naturalHeight": 767,
+            "bytes": 1542,
+            "gitBlobSha": "3d51eb07c7004f47d4b17c0ee0c495171f064bcb",
+            "usedBy": [
+              "2026-10-07-plantar-load-update"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-07-plantar-load-update-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-03"
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-03"
     },
     {
       "id": "2026-10-04-hip-activity",
@@ -3000,11 +3031,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-29",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. This is an AI-generated 3D educational rendering rather than clinical imaging or a cadaveric dissection. It usefully shows the right medial/plantar view, Achilles tendon, calcaneus, medial calcaneal tubercle, plantar fascia, heel fat pad, posterior tibial vessels, tibial nerve and plantar branches. However, the labeled inferior calcaneal (Baxter) branch is not carried through its clinically important deep course between abductor hallucis and quadratus plantae and then laterally beneath the calcaneus; the abductor-hallucis deep fascia/flexor retinaculum and adjacent tendons that define the distal tarsal tunnel are not identified. The current exposed nerve/vessel rendering can therefore be over-read as a superficial procedural map. Revise the Baxter-nerve origin/course and deep tunnel boundaries, keep the no-needle-path warning, and state explicitly that the branches are schematic. The exact Git blob is reused in the 2026-09-18 plantar-fasciopathy article, so both usage contexts require the same user disposition.",
+      "previewDisplayed": "2026-12-03",
+      "preliminaryVisualNotes": "Figure 1: revise recommended. Fresh inspection confirms this is an AI-generated right medial/plantar 3D educational rendering, not clinical imaging or cadaveric dissection. It labels the Achilles tendon, calcaneus, heel fat pad, plantar fascia, posterior tibial vessels, tibial nerve, medial/lateral plantar nerves and an inferior calcaneal nerve branch. However, the inferior calcaneal/Baxter branch is drawn as an exposed superficial-looking fan and is not carried through its clinically important deep relationship to abductor hallucis, quadratus plantae, the medial calcaneal tuberosity and overlying plantar structures. Cadaveric work also documents variable tibial/medial calcaneal branching. This could be over-read as a procedural map despite the no-needle-path footer. Revise the deep course and tunnel/fascial boundaries, label the nerve/vessel geometry as schematic and retain the explicit no-trajectory warning. The exact Git blob is reused at assets/briefs/2026-09-18-plantar-virtual-anatomy.webp, so both usage contexts require disposition.",
       "duplicatePaths": [
         "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-03"
     },
     {
       "path": "assets/briefs/2026-10-07-plantar-load-update-decision.svg",
@@ -3013,9 +3045,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-29",
-      "preliminaryVisualNotes": "Figure 3: revise recommended. The SVG accurately repeats four diagnostic-weighting categories, but it is a stacked list rather than a decision pathway. It does not connect first-step medial heel pain plus load response to maintaining the plantar-fasciopathy hypothesis, central heel bruised pain to fat-pad loading modification, burning/tingling or sensory change to a neurologic screen, or sudden load-related pain/inability to bear weight to stress-injury imaging or referral. Convert it to a true arrowed branch with explicit trigger/action pairs, and replace mixed Korean/English ‘fat pad’ wording with a consistent Korean label while preserving the same-condition next-day reassessment step.",
-      "duplicatePaths": []
+      "previewDisplayed": "2026-12-03",
+      "preliminaryVisualNotes": "Figure 3: revise recommended. Fresh inspection confirms the SVG is a legible four-box list, not a true decision pathway: there are no arrows, trigger/action pairs or escalation sequence connecting plantar-fasciopathy maintenance, heel-fat-pad loading modification, neurologic screening, and stress-injury imaging/referral. Convert it to an arrowed conditional branch with explicit red-flag actions and a same-condition next-day reassessment loop; replace mixed Korean/English terms such as 'fat pad' and 'screen' with consistent Korean wording.",
+      "duplicatePaths": [],
+      "reviewPacketRefreshed": "2026-12-03"
     },
     {
       "path": "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
@@ -3024,9 +3057,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-29",
-      "preliminaryVisualNotes": "Figure 2: approve recommended with labeling caveat. The synthetic clinical reenactment separates first-step symptom location, a supported symptom-limited single-leg heel raise, and same-footwear gait/next-day standing tolerance. These are coherent functional reassessment elements and the footer correctly says palpation or the Windlass test alone does not confirm plantar fasciopathy. The 2023 heel-pain CPG includes gait, heel raise, medial calcaneal-tubercle palpation and Windlass testing within a broader foot/ankle examination. Retain the stop/additional-assessment warning for recent trauma, inability to bear weight or sensory change, and label the image as AI-generated reenactment rather than a real patient photograph. The heel-raise panel should also make the non-test foot clearly unloaded if revised later.",
-      "duplicatePaths": []
+      "previewDisplayed": "2026-12-03",
+      "preliminaryVisualNotes": "Figure 2: approve recommended with labeling and pose caveats. Fresh inspection shows three coherent reassessment panels: exact first-step symptom location, a supported symptom-limited heel raise, and same-footwear gait/next-day standing tolerance. The warnings correctly state that tenderness or Windlass alone does not confirm plantar fasciopathy and that trauma, inability to bear weight or sensory change require additional assessment. This aligns with the 2023 heel-pain CPG's combined history/examination approach rather than a stand-alone test. Keep it explicitly labeled as an AI-generated reenactment rather than a real patient photograph; if revised later, show the non-test foot unambiguously unloaded during the claimed single-leg heel raise.",
+      "duplicatePaths": [],
+      "reviewPacketRefreshed": "2026-12-03"
     },
     {
       "path": "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
@@ -7566,6 +7600,119 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current TMD-chewing article originals were re-presented and checked against the live article, exact Git blobs, all 32 article contexts and current DC/TMD/anatomy references. Fresh inspection corrects the prior queue error: Figure 1 says 관골궁 correctly. It remains revise-recommended because the claimed depth/safety view omits the auriculotemporal nerve and important deeper neurovascular/infratemporal boundaries. Figure 2 remains revise-recommended because the ruler rendering does not faithfully depict inter-incisal measurement and the palpation panel omits standardized site/force/duration and familiar-pain inquiry. Figure 3 remains revise-recommended because it is a list rather than a true conditional flow. All three reviewStatus values remain pending_user_review, userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-03",
+      "articleContext": "2026-10-07-plantar-load-update",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
+        "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
+        "assets/briefs/2026-10-07-plantar-load-update-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp": [
+            "2026-10-07-plantar-load-update"
+          ],
+          "assets/briefs/2026-10-07-plantar-load-update-exam.webp": [
+            "2026-10-07-plantar-load-update"
+          ],
+          "assets/briefs/2026-10-07-plantar-load-update-decision.svg": [
+            "2026-10-07-plantar-load-update"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp": true,
+          "assets/briefs/2026-10-07-plantar-load-update-exam.webp": true,
+          "assets/briefs/2026-10-07-plantar-load-update-decision.svg": true
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
+          "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
+          "gitBlobSha": "30fbb75496736f36845baf12b0cdcce8974fc434",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-07-plantar-load-update-decision.svg",
+          "gitBlobSha": "3d51eb07c7004f47d4b17c0ee0c495171f064bcb",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 170484,
+          "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17",
+          "usedBy": [
+            "2026-10-07-plantar-load-update"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "path": "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "bytes": 176534,
+          "gitBlobSha": "30fbb75496736f36845baf12b0cdcce8974fc434",
+          "usedBy": [
+            "2026-10-07-plantar-load-update"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-07-plantar-load-update-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "path": "assets/briefs/2026-10-07-plantar-load-update-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 767,
+          "bytes": 1542,
+          "gitBlobSha": "3d51eb07c7004f47d4b17c0ee0c495171f064bcb",
+          "usedBy": [
+            "2026-10-07-plantar-load-update"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-07-plantar-load-update-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.orthopt.org/content/s/heel-pain-plantar-fasciitis-revision-2023",
+        "https://doi.org/10.2519/jospt.2023.0303",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4465320/",
+        "https://pubmed.ncbi.nlm.nih.gov/32488855/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4351495/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "approve_recommended_with_labeling_caveat",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current plantar-load-update article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current heel-pain/anatomy evidence. Figure 1 remains revise-recommended because the inferior calcaneal/Baxter nerve is rendered as an exposed superficial-looking branch without its clinically important deep fascial and muscular relationships; it is an AI-generated educational model, not patient imaging or a cadaveric dissection. Figure 2 remains approve-recommended with caveats because it coherently combines symptom location, supported heel-raise function and same-condition gait/next-day response, while warning against single-test confirmation; retain an AI-reenactment label and make the non-test foot unambiguously unloaded if revised. Figure 3 remains revise-recommended because it is a list without arrows or trigger/action branches. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
