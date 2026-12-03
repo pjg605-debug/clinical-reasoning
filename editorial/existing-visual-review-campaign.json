@@ -901,43 +901,87 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-10-30",
+      "lastReviewBatchAt": "2026-12-04",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated 3D-style view usefully separates the femoral head/acetabulum/capsule and anterior femoral neurovascular bundle from the lateral gluteus medius/minimus tendons and greater trochanter, and it says it is not a needling-path guide. However, it is the exact Git blob used for the 2026-09-23 GTPS article, while this article is framed as hip OA and real-world walking activity. It does not show OA-specific cartilage loss, joint-space change or osteophytes and the mixed anterior/lateral views are not explicitly oriented. Revise or retitle with verified joint-centred anatomy; do not represent it as a cadaver photograph or patient imaging.",
-          "Figure 2: the passive-ROM, chair-rise and timed-walking sequence is recognizable, but the rotation direction, bilateral comparison and examiner hand positions are not sufficiently explicit for a technique guide. It also omits a named repeatable performance measure and does not visually separate clinic performance from device- or diary-measured real-world activity, which is the article's central outcome distinction. Revise to show a defined measure such as 6MWT/30-second chair stand/TUG or timed stair performance plus a separate actual-activity measure. Label the people as an AI reenactment, not a clinical photograph.",
-          "Figure 3: the four colored boxes restate OA/GTPS/lumbar-neural/fracture-infection possibilities but have no decision nodes, arrows or result-dependent routes. It therefore cannot function as the promised decision branch. Replace with a conditional pathway that screens urgent inability to bear weight/systemic risk first, then separates concordant joint, lateral-load and lumbar-neurologic patterns, and finally distinguishes clinic-function reassessment from real-world activity progression."
+          "Figure 1: the AI-generated 3D educational plate clearly labels the femoral head, acetabulum, capsule, iliopsoas, femoral nerve/artery/vein and a lateral inset with gluteus medius/minimus tendons, bursal layer and greater trochanter. It also explicitly says it is not a needling-path guide. However, the plate is a generic mixed anterior-joint/lateral-trochanter orientation map rather than an OA-specific depiction: it does not show cartilage loss, joint-space narrowing or osteophytes, and the two view orientations are not stated. The exact Git blob is reused in the 2026-09-23 GTPS article, so both contexts require an explicit disposition. Revise or retitle as a general multi-view orientation plate; do not represent it as patient imaging, a cadaver photograph or a needling safety map.",
+          "Figure 2: the three panels communicate passive-ROM symptom provocation, chair rise and a same-duration walk, with a useful warning not to confirm the diagnosis from one test. However, the rotation direction and tested side are ambiguous, pelvic stabilization and examiner hand placement are not sufficiently explicit for a technique guide, and the chair/walk panels are not named standardized performance tests. Most importantly, a supervised same-duration corridor walk still measures clinic performance/capacity; it does not depict the article's separate real-world activity outcome such as device-measured steps/walking minutes or a diary. Revise to identify the exact test and conditions, show sidedness/hand placement, and add a separate real-world activity measure. Label the people as an AI reenactment, not a clinical photograph.",
+          "Figure 3: the four large boxes are readable and the actions broadly match OA, lateral-load/GTPS, lumbar-neurologic and fracture/infection alternatives. But there are no arrows, decision nodes, entry criteria or result-dependent routes, and the urgent inability-to-bear-weight/systemic-risk screen is not visibly prioritized before routine branches. It functions as a differential/action list rather than the promised decision pathway. Revise into a true conditional flow: urgent safety screen first, then concordant joint versus lateral-load versus lumbar-neurologic patterns, followed by explicit clinic-performance and real-world-activity reassessment/progression."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-10-30",
+        "checkedOn": "2026-12-04",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-04-hip-activity",
+        "articleGitBlobSha": "5d2eff9954ad282d811d92bcab8e7bce431dbfe6",
         "pathsMatchArticleSrcHref": true,
         "images": [
           {
             "path": "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 160430,
+            "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+            "usedBy": [
+              "2026-10-04-hip-activity"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-04"
           },
           {
             "path": "assets/briefs/2026-10-04-hip-activity-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 800,
+            "bytes": 127182,
+            "gitBlobSha": "7c18c6ed8af35baac130cb83c3d55f50c013dfa6",
+            "usedBy": [
+              "2026-10-04-hip-activity"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-04-hip-activity-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-04"
           },
           {
             "path": "assets/briefs/2026-10-04-hip-activity-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 767
+            "naturalHeight": 767,
+            "bytes": 1527,
+            "gitBlobSha": "a282b71225700736e08bdca92dfd89f7e8b41b5c",
+            "usedBy": [
+              "2026-10-04-hip-activity"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-04-hip-activity-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-04"
+          }
+        ],
+        "duplicateGitBlobs": [
+          {
+            "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+            "paths": [
+              "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+              "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp"
+            ],
+            "usageContexts": [
+              "2026-10-04-hip-activity: hip osteoarthritis and the gap between clinic exercise performance and real-world walking activity",
+              "2026-09-23-gtps-lateral-hip: persistent lateral-hip pain with side-lying and abductor loading"
+            ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-04"
     },
     {
       "id": "2026-10-03-radial-wrist",
@@ -2828,11 +2872,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-30",
-      "preliminaryVisualNotes": "AI-generated 3D-style joint/anterior neurovascular/lateral tendon map; not a patient image or cadaver photograph. Exact Git-blob reuse from the 2026-09-23 GTPS article makes OA topic specificity weak; revise or retitle with verified orientation and joint-centred OA detail.",
+      "previewDisplayed": "2026-12-04",
+      "preliminaryVisualNotes": "Figure 1: the AI-generated 3D educational plate clearly labels the femoral head, acetabulum, capsule, iliopsoas, femoral nerve/artery/vein and a lateral inset with gluteus medius/minimus tendons, bursal layer and greater trochanter. It also explicitly says it is not a needling-path guide. However, the plate is a generic mixed anterior-joint/lateral-trochanter orientation map rather than an OA-specific depiction: it does not show cartilage loss, joint-space narrowing or osteophytes, and the two view orientations are not stated. The exact Git blob is reused in the 2026-09-23 GTPS article, so both contexts require an explicit disposition. Revise or retitle as a general multi-view orientation plate; do not represent it as patient imaging, a cadaver photograph or a needling safety map.",
       "duplicatePaths": [
         "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-04"
     },
     {
       "path": "assets/briefs/2026-10-04-hip-activity-decision.svg",
@@ -2841,8 +2886,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-30",
-      "preliminaryVisualNotes": "Readable list but not a conditional decision pathway; lacks decision nodes, arrows and routes linking findings to actions. Revise."
+      "previewDisplayed": "2026-12-04",
+      "preliminaryVisualNotes": "Figure 3: the four large boxes are readable and the actions broadly match OA, lateral-load/GTPS, lumbar-neurologic and fracture/infection alternatives. But there are no arrows, decision nodes, entry criteria or result-dependent routes, and the urgent inability-to-bear-weight/systemic-risk screen is not visibly prioritized before routine branches. It functions as a differential/action list rather than the promised decision pathway. Revise into a true conditional flow: urgent safety screen first, then concordant joint versus lateral-load versus lumbar-neurologic patterns, followed by explicit clinic-performance and real-world-activity reassessment/progression.",
+      "reviewPacketRefreshed": "2026-12-04",
+      "duplicatePaths": []
     },
     {
       "path": "assets/briefs/2026-10-04-hip-activity-exam.webp",
@@ -2851,8 +2898,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-30",
-      "preliminaryVisualNotes": "Recognizable passive-ROM, chair-rise and timed-walk overview, but examiner mechanics and sidedness are incomplete; lacks a named repeatable performance measure and separate real-world activity measurement. Revise; label as AI reenactment."
+      "previewDisplayed": "2026-12-04",
+      "preliminaryVisualNotes": "Figure 2: the three panels communicate passive-ROM symptom provocation, chair rise and a same-duration walk, with a useful warning not to confirm the diagnosis from one test. However, the rotation direction and tested side are ambiguous, pelvic stabilization and examiner hand placement are not sufficiently explicit for a technique guide, and the chair/walk panels are not named standardized performance tests. Most importantly, a supervised same-duration corridor walk still measures clinic performance/capacity; it does not depict the article's separate real-world activity outcome such as device-measured steps/walking minutes or a diary. Revise to identify the exact test and conditions, show sidedness/hand placement, and add a separate real-world activity measure. Label the people as an AI reenactment, not a clinical photograph.",
+      "reviewPacketRefreshed": "2026-12-04",
+      "duplicatePaths": []
     },
     {
       "path": "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
@@ -7713,6 +7762,118 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current plantar-load-update article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current heel-pain/anatomy evidence. Figure 1 remains revise-recommended because the inferior calcaneal/Baxter nerve is rendered as an exposed superficial-looking branch without its clinically important deep fascial and muscular relationships; it is an AI-generated educational model, not patient imaging or a cadaveric dissection. Figure 2 remains approve-recommended with caveats because it coherently combines symptom location, supported heel-raise function and same-condition gait/next-day response, while warning against single-test confirmation; retain an AI-reenactment label and make the non-test foot unambiguously unloaded if revised. Figure 3 remains revise-recommended because it is a list without arrows or trigger/action branches. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-04",
+      "articleContext": "2026-10-04-hip-activity",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+        "assets/briefs/2026-10-04-hip-activity-exam.webp",
+        "assets/briefs/2026-10-04-hip-activity-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-04-hip-activity-anatomy.webp": [
+            "2026-10-04-hip-activity"
+          ],
+          "assets/briefs/2026-10-04-hip-activity-exam.webp": [
+            "2026-10-04-hip-activity"
+          ],
+          "assets/briefs/2026-10-04-hip-activity-decision.svg": [
+            "2026-10-04-hip-activity"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-04-hip-activity-anatomy.webp": true,
+          "assets/briefs/2026-10-04-hip-activity-exam.webp": true,
+          "assets/briefs/2026-10-04-hip-activity-decision.svg": true
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+          "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-04-hip-activity-exam.webp",
+          "gitBlobSha": "7c18c6ed8af35baac130cb83c3d55f50c013dfa6",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-04-hip-activity-decision.svg",
+          "gitBlobSha": "a282b71225700736e08bdca92dfd89f7e8b41b5c",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 160430,
+          "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+          "usedBy": [
+            "2026-10-04-hip-activity"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "path": "assets/briefs/2026-10-04-hip-activity-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "bytes": 127182,
+          "gitBlobSha": "7c18c6ed8af35baac130cb83c3d55f50c013dfa6",
+          "usedBy": [
+            "2026-10-04-hip-activity"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-04-hip-activity-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-04"
+        },
+        {
+          "path": "assets/briefs/2026-10-04-hip-activity-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 767,
+          "bytes": 1527,
+          "gitBlobSha": "a282b71225700736e08bdca92dfd89f7e8b41b5c",
+          "usedBy": [
+            "2026-10-04-hip-activity"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-04-hip-activity-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-04"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.orthopt.org/uploads/content_files/files/koc_et_al_2025_hip_pain_and_mobility_deficits_hip_osteoarthritis_revision_2025.pdf",
+        "https://oarsi.org/research/physical-performance-measures",
+        "https://oarsi.org/sites/oarsi/files/docs/2013/manual.pdf",
+        "https://acsearch.acr.org/docs/69425/Narrative/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current hip-OA/activity article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current hip-OA performance/imaging guidance. Figure 1 remains revise-recommended because it is a generic mixed anterior/lateral orientation plate rather than OA-specific anatomy and is the exact blob reused in the GTPS article; it is an AI-generated educational model, not patient imaging, a cadaver photograph or a needling safety map. Figure 2 remains revise-recommended because test direction, sidedness and hand placement are ambiguous, the performance tasks are unnamed, and it does not separate clinic capacity from device- or diary-measured real-world activity. Figure 3 remains revise-recommended because it is a readable differential/action list without arrows or conditional routes and does not visibly prioritize urgent safety screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
