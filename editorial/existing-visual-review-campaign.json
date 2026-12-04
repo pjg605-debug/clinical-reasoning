@@ -996,43 +996,87 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-10-31",
+      "lastReviewBatchAt": "2026-12-05",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated 3D-style image shows a palmar carpal-tunnel view plus a dorsoradial view containing the radial styloid, APL/EPB, superficial radial nerve and thumb CMC joint. The dorsoradial panel is useful, but the image is the exact Git blob used as the 2026-09-26 carpal-tunnel anatomy map; much of the palmar median-nerve/ulnar neurovascular content is not central to this article. It also does not show first-extensor-compartment septation or the variable superficial radial nerve branches crossing the compartment. Revise to a verified radial-wrist-focused rendering with explicit side/view orientation; do not present it as a cadaver photograph or patient imaging.",
-          "Figure 2: the pain-location, resisted thumb-abduction and infant-lifting panels are recognizable and the warning against repeated forceful Eichhoff testing is appropriate. However, '위치·감각' points to wrist locations rather than clearly mapping the superficial radial nerve sensory territory; the figure omits a separate thumb-CMC load/function check and an intersection-region comparison despite these being management-changing branches in the article. Revise to separate tendon-load reproduction, dorsoradial sensory mapping, thumb-base/CMC function and proximal intersection-region palpation. Label the people as an AI educational reenactment, not a clinical photograph.",
-          "Figure 3: the four boxes restate de Quervain, superficial-radial-nerve, thumb-CMC and imaging-discordance possibilities but have no question nodes, arrows or result-dependent routes. Replace with a conditional pathway that first screens acute trauma/progressive sensory or motor loss, then separates radial-styloid tendon-load pain, dorsoradial numbness linked to compression, thumb-base pinch/rotation pain and discordant ultrasound findings, with explicit reassessment or referral actions."
+          "Figure 1: the AI-generated 3D educational plate explicitly orients a right palmar wrist and a right dorsoradial wrist. Its dorsoradial panel usefully labels the radial styloid, APL, EPB, superficial radial nerve and thumb CMC joint, and it says it is not a needling-path guide. However, roughly half of the plate is a carpal-tunnel/median-nerve/ulnar-neurovascular map that is not central to the radial-wrist differential, and the exact Git blob is reused in the 2026-09-26 carpal-tunnel article. The radial panel represents the superficial radial nerve and first compartment as a simplified single arrangement, without the clinically relevant branch crossings, APL slip variation or complete/incomplete septa reported in cadaveric studies. Revise to a radial-wrist-focused, explicitly educational multi-variant view; do not present it as patient imaging, a cadaver photograph or a needling safety map.",
+          "Figure 2: the three panels clearly communicate location/sensation, resisted thumb abduction and modification of an infant-lifting task, and the lower banner appropriately warns against confirming the diagnosis by repeatedly forcing an Eichhoff manoeuvre. However, the first panel marks two isolated wrist points rather than the superficial radial nerve's dorsoradial sensory territory or a reproducible side-to-side sensory screen. The resistance direction, wrist/forearm position and familiar-pain criterion in the second panel are not explicit. Thumb-CMC pinch/rotation and the more proximal intersection region—both management-changing branches in the article—are not shown. Revise into four distinct checks: tendon-load reproduction, dorsoradial sensory mapping/compression exposure, thumb-base CMC function, and proximal intersection-region comparison. Label the people as an AI educational reenactment, not clinical photographs.",
+          "Figure 3: the four large boxes are readable and broadly align with de Quervain, superficial-radial-nerve, thumb-CMC and imaging-discordance alternatives. But there are no entry questions, arrows, yes/no routes or result-dependent links, and acute trauma or progressive sensory/motor loss is not visibly screened before the routine branches. It functions as a differential/action list rather than the promised decision pathway. Revise into a conditional flow that first screens urgent trauma/progressive neurologic change, then separates radial-styloid tendon-load pain, dorsoradial numbness linked to compression, thumb-base pinch/rotation pain and discordant ultrasound findings, ending with explicit reassessment, imaging or referral actions."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-10-31",
+        "checkedOn": "2026-12-05",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-03-radial-wrist",
+        "articleGitBlobSha": "608ac3cad2625fa289913030ef159fd2bfb3428b",
         "pathsMatchArticleSrcHref": true,
         "images": [
           {
             "path": "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 157380,
+            "gitBlobSha": "26d4d5763bc23a8afdef89269cd081ddf6afa5c0",
+            "usedBy": [
+              "2026-10-03-radial-wrist"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-05"
           },
           {
             "path": "assets/briefs/2026-10-03-radial-wrist-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 800,
+            "bytes": 119262,
+            "gitBlobSha": "87299ff2fd29fb4059a628cad164f2ac85d30257",
+            "usedBy": [
+              "2026-10-03-radial-wrist"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-03-radial-wrist-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-05"
           },
           {
             "path": "assets/briefs/2026-10-03-radial-wrist-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 767
+            "naturalHeight": 767,
+            "bytes": 1600,
+            "gitBlobSha": "023a09535c608bc721568234bdc43ff3276013b7",
+            "usedBy": [
+              "2026-10-03-radial-wrist"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-03-radial-wrist-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-05"
+          }
+        ],
+        "duplicateGitBlobs": [
+          {
+            "gitBlobSha": "26d4d5763bc23a8afdef89269cd081ddf6afa5c0",
+            "paths": [
+              "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+              "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp"
+            ],
+            "usageContexts": [
+              "2026-10-03-radial-wrist: persistent radial-styloid pain with dorsoradial thumb numbness and alternative load patterns",
+              "2026-09-26-carpal-tinel: nocturnal hand paresthesia and carpal-tunnel/median-nerve reassessment"
+            ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-05"
     },
     {
       "id": "2026-10-02-acl-return-control",
@@ -2839,11 +2883,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-31",
-      "preliminaryVisualNotes": "AI-generated 3D-style carpal/radial-wrist map; dorsoradial APL/EPB/SRN/CMC content is useful, but it is an exact Git-blob reuse from the 2026-09-26 carpal-tunnel article and lacks first-compartment septum/SRN branch variability. Revise to a radial-wrist-focused verified view.",
+      "previewDisplayed": "2026-12-05",
+      "preliminaryVisualNotes": "Figure 1: the AI-generated 3D educational plate explicitly orients a right palmar wrist and a right dorsoradial wrist. Its dorsoradial panel usefully labels the radial styloid, APL, EPB, superficial radial nerve and thumb CMC joint, and it says it is not a needling-path guide. However, roughly half of the plate is a carpal-tunnel/median-nerve/ulnar-neurovascular map that is not central to the radial-wrist differential, and the exact Git blob is reused in the 2026-09-26 carpal-tunnel article. The radial panel represents the superficial radial nerve and first compartment as a simplified single arrangement, without the clinically relevant branch crossings, APL slip variation or complete/incomplete septa reported in cadaveric studies. Revise to a radial-wrist-focused, explicitly educational multi-variant view; do not present it as patient imaging, a cadaver photograph or a needling safety map.",
       "duplicatePaths": [
         "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-05"
     },
     {
       "path": "assets/briefs/2026-10-03-radial-wrist-decision.svg",
@@ -2852,8 +2897,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-31",
-      "preliminaryVisualNotes": "Readable diagnostic list but not a conditional pathway; lacks decision nodes, arrows, urgent screening and finding-to-action routes. Revise."
+      "previewDisplayed": "2026-12-05",
+      "preliminaryVisualNotes": "Figure 3: the four large boxes are readable and broadly align with de Quervain, superficial-radial-nerve, thumb-CMC and imaging-discordance alternatives. But there are no entry questions, arrows, yes/no routes or result-dependent links, and acute trauma or progressive sensory/motor loss is not visibly screened before the routine branches. It functions as a differential/action list rather than the promised decision pathway. Revise into a conditional flow that first screens urgent trauma/progressive neurologic change, then separates radial-styloid tendon-load pain, dorsoradial numbness linked to compression, thumb-base pinch/rotation pain and discordant ultrasound findings, ending with explicit reassessment, imaging or referral actions.",
+      "reviewPacketRefreshed": "2026-12-05",
+      "duplicatePaths": []
     },
     {
       "path": "assets/briefs/2026-10-03-radial-wrist-exam.webp",
@@ -2862,8 +2909,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-10-31",
-      "preliminaryVisualNotes": "Recognizable tendon-load and infant-lifting overview with a useful warning against forceful repeated Eichhoff testing, but the sensory map is ambiguous and thumb-CMC/intersection comparisons are omitted. Revise; label as AI educational reenactment."
+      "previewDisplayed": "2026-12-05",
+      "preliminaryVisualNotes": "Figure 2: the three panels clearly communicate location/sensation, resisted thumb abduction and modification of an infant-lifting task, and the lower banner appropriately warns against confirming the diagnosis by repeatedly forcing an Eichhoff manoeuvre. However, the first panel marks two isolated wrist points rather than the superficial radial nerve's dorsoradial sensory territory or a reproducible side-to-side sensory screen. The resistance direction, wrist/forearm position and familiar-pain criterion in the second panel are not explicit. Thumb-CMC pinch/rotation and the more proximal intersection region—both management-changing branches in the article—are not shown. Revise into four distinct checks: tendon-load reproduction, dorsoradial sensory mapping/compression exposure, thumb-base CMC function, and proximal intersection-region comparison. Label the people as an AI educational reenactment, not clinical photographs.",
+      "reviewPacketRefreshed": "2026-12-05",
+      "duplicatePaths": []
     },
     {
       "path": "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
@@ -7874,6 +7923,119 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current hip-OA/activity article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current hip-OA performance/imaging guidance. Figure 1 remains revise-recommended because it is a generic mixed anterior/lateral orientation plate rather than OA-specific anatomy and is the exact blob reused in the GTPS article; it is an AI-generated educational model, not patient imaging, a cadaver photograph or a needling safety map. Figure 2 remains revise-recommended because test direction, sidedness and hand placement are ambiguous, the performance tasks are unnamed, and it does not separate clinic capacity from device- or diary-measured real-world activity. Figure 3 remains revise-recommended because it is a readable differential/action list without arrows or conditional routes and does not visibly prioritize urgent safety screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-05",
+      "articleContext": "2026-10-03-radial-wrist",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+        "assets/briefs/2026-10-03-radial-wrist-exam.webp",
+        "assets/briefs/2026-10-03-radial-wrist-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-03-radial-wrist-anatomy.webp": [
+            "2026-10-03-radial-wrist"
+          ],
+          "assets/briefs/2026-10-03-radial-wrist-exam.webp": [
+            "2026-10-03-radial-wrist"
+          ],
+          "assets/briefs/2026-10-03-radial-wrist-decision.svg": [
+            "2026-10-03-radial-wrist"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-03-radial-wrist-anatomy.webp": true,
+          "assets/briefs/2026-10-03-radial-wrist-exam.webp": true,
+          "assets/briefs/2026-10-03-radial-wrist-decision.svg": true
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+          "gitBlobSha": "26d4d5763bc23a8afdef89269cd081ddf6afa5c0",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-03-radial-wrist-exam.webp",
+          "gitBlobSha": "87299ff2fd29fb4059a628cad164f2ac85d30257",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-03-radial-wrist-decision.svg",
+          "gitBlobSha": "023a09535c608bc721568234bdc43ff3276013b7",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 157380,
+          "gitBlobSha": "26d4d5763bc23a8afdef89269cd081ddf6afa5c0",
+          "usedBy": [
+            "2026-10-03-radial-wrist"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "path": "assets/briefs/2026-10-03-radial-wrist-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "bytes": 119262,
+          "gitBlobSha": "87299ff2fd29fb4059a628cad164f2ac85d30257",
+          "usedBy": [
+            "2026-10-03-radial-wrist"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-03-radial-wrist-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-05"
+        },
+        {
+          "path": "assets/briefs/2026-10-03-radial-wrist-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 767,
+          "bytes": 1600,
+          "gitBlobSha": "023a09535c608bc721568234bdc43ff3276013b7",
+          "usedBy": [
+            "2026-10-03-radial-wrist"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-03-radial-wrist-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-05"
+        }
+      ],
+      "evidenceSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11184434/",
+        "https://pubmed.ncbi.nlm.nih.gov/24495622/",
+        "https://pubmed.ncbi.nlm.nih.gov/27693273/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6103758/",
+        "https://acsearch.acr.org/docs/69427/Narrative/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current radial-wrist article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current first-compartment/superficial-radial-nerve/test/imaging evidence. Figure 1 remains revise-recommended because the useful radial panel is paired with a largely off-topic carpal-tunnel panel, is the exact blob reused in the carpal-tunnel article, and simplifies clinically important first-compartment and superficial-radial-nerve variation; it is an AI-generated educational model, not patient imaging, a cadaver photograph or a needling safety map. Figure 2 remains revise-recommended because sensory territory and technique conditions are ambiguous and thumb-CMC/intersection comparisons are omitted, although the infant-lifting modification and warning against repeated forceful Eichhoff testing are useful. Figure 3 remains revise-recommended because it is a readable differential/action list without arrows or conditional routes and does not visibly prioritize urgent trauma or progressive neurologic screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
