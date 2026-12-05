@@ -1091,43 +1091,81 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-01",
+      "lastReviewBatchAt": "2026-12-06",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated 3D-style posterior/intercondylar and popliteal views visibly include the native ACL/PCL, menisci, collateral ligaments, biceps femoris, popliteus and popliteal neurovascular bundle, with medial/lateral and anterior/posterior orientation plus a no-needling-route disclaimer. However, it is a generic native-knee map rather than a postoperative graft/tunnel or graft-healing image, and the exact Git blob is reused in three different articles (2026-09-20 posterior knee pain, 2026-10-01 meniscus-root rehabilitation, and this ACL-return article). Revise to an ACL-reconstruction-focused, anatomically verified 3D view or explicitly retain it as a shared generic orientation figure after the user reviews all three contexts; do not add needling depth or trajectory.",
-          "Figure 2: the three panels sensibly progress from strength testing to landing/repetition and a sport-specific cutting task, and the bottom warning correctly rejects calendar-only clearance. However, the photorealistic AI educational reenactment is not explicitly identified as AI-generated, panel 2 does not define the landing task or observable quality criteria, and panel 3 does not state speed, direction, fatigue or reaction conditions. Revise the disclosure and labels so the figure cannot be mistaken for a clinical photograph and so movement-quality observations are explicit.",
-          "Figure 3: the four readable boxes correctly warn against a single symmetry or time criterion and mention reinjury/joint problems and psychological readiness. They are stacked statements rather than a true result-dependent decision branch, with no question nodes, arrows, thresholds, or ordered path from effusion/instability screening to strength, movement quality, psychological readiness and graded sport exposure. Replace with a conditional pathway tied to the article's management actions."
+          "Figure 1: the displayed AI-generated 3D educational plate clearly labels a posterior/intercondylar native-knee view (ACL/PCL, both menisci, MCL, fibular head and biceps femoris) and a right posterior-knee view with popliteus, semimembranosus, biceps femoris, tibial nerve, popliteal vein and artery. Medial/lateral and anterior/posterior orientation plus the no-needling-route disclaimer are visible. However, it does not show an ACL-reconstruction graft, femoral/tibial tunnels, fixation, graft maturation or postoperative healing and its exact Git blob is reused in three different article contexts. Revise to an ACL-reconstruction-specific, anatomically verified 3D view, or explicitly retain it as a shared generic orientation plate only after the user reviews all three contexts. Do not add needling depth, angle or trajectory.",
+          "Figure 2: the three photorealistic panels show same-condition knee-extension strength testing, a landing/repetition task observed by a clinician, and a cone cutting task, followed by a clear warning that time alone does not authorize return and that pain, swelling and instability must be checked. The sequence is clinically directionally appropriate, but the image is not explicitly disclosed inside the plate as an AI-generated educational reenactment and the landing/cutting panels omit task definition, tested side, speed, direction, fatigue/reactive conditions and observable movement-quality criteria. Revise the disclosure and task labels; do not present it as a real patient photograph or as a complete return-to-sport test battery.",
+          "Figure 3: the four high-contrast boxes are readable and appropriately state that rehabilitation need, symmetry limitations, reinjury/joint problems and psychological readiness can change management. However, the boxes have no arrows, decision questions, thresholds or ordered branches; therefore the plate is a summary list rather than a result-dependent pathway. Revise it to route pain/effusion/instability first, then absolute strength plus movement quality, psychological readiness and graded sport exposure, with explicit continue/modify/stop-and-refer actions. Avoid implying that one threshold alone clears return."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-01",
+        "checkedOn": "2026-12-06",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-02-acl-return-control",
+        "articleGitBlobSha": "4404082462afba3cca482ef15c1a8fe379f1e7fc",
         "pathsMatchArticleSrcHref": true,
         "images": [
           {
             "path": "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 151992,
+            "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+            "usedBy": [
+              "2026-10-02-acl-return-control"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+              "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp"
+            ],
+            "srcConfirmed": true,
+            "hrefConfirmed": true,
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-06"
           },
           {
             "path": "assets/briefs/2026-10-02-acl-return-control-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 600,
+            "bytes": 132946,
+            "gitBlobSha": "b587798fdc8fd8b1fb390fb9f78e8b53a1d47a39",
+            "usedBy": [
+              "2026-10-02-acl-return-control"
+            ],
+            "duplicatePaths": [],
+            "srcConfirmed": true,
+            "hrefConfirmed": true,
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-02-acl-return-control-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-06"
           },
           {
             "path": "assets/briefs/2026-10-02-acl-return-control-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 767
+            "naturalHeight": 801,
+            "bytes": 1652,
+            "gitBlobSha": "c525ed219bacdd29718460f0054ddd22b1ee2597",
+            "usedBy": [
+              "2026-10-02-acl-return-control"
+            ],
+            "duplicatePaths": [],
+            "srcConfirmed": true,
+            "hrefConfirmed": true,
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-02-acl-return-control-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-06"
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-06"
     },
     {
       "id": "2026-10-01-meniscus-root-rehab",
@@ -2849,12 +2887,13 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-01",
-      "preliminaryVisualNotes": "AI-generated 3D-style native-knee map with useful ACL/PCL, meniscal, collateral and popliteal neurovascular relationships and orientation labels. It is not a postoperative graft/tunnel or graft-healing image and is an exact Git-blob reuse across three different article contexts. Revise to an ACL-reconstruction-focused verified view or explicitly retain as a shared generic orientation map after user review.",
+      "previewDisplayed": "2026-12-06",
+      "preliminaryVisualNotes": "AI-generated educational 3D native-knee plate with useful posterior/intercondylar and popliteal neurovascular orientation labels and a no-needling-route disclaimer. It is not ACL-reconstruction graft/tunnel/fixation/healing anatomy and its exact blob is reused in three article contexts. Revise to a reconstruction-specific verified view or retain as a shared generic map only after all contexts are explicitly reviewed.",
       "duplicatePaths": [
         "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
         "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-06"
     },
     {
       "path": "assets/briefs/2026-10-02-acl-return-control-decision.svg",
@@ -2863,8 +2902,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-01",
-      "preliminaryVisualNotes": "Readable management statements but not a conditional decision pathway; lacks question nodes, arrows, thresholds and ordered finding-to-action routes. Revise."
+      "previewDisplayed": "2026-12-06",
+      "preliminaryVisualNotes": "Readable management summary, but not a conditional pathway: no arrows, question nodes, thresholds or ordered screening-to-action routes. Revise to branch from pain/effusion/instability through absolute strength, movement quality, psychological readiness and graded sport exposure.",
+      "reviewPacketRefreshed": "2026-12-06",
+      "duplicatePaths": []
     },
     {
       "path": "assets/briefs/2026-10-02-acl-return-control-exam.webp",
@@ -2873,8 +2914,10 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-01",
-      "preliminaryVisualNotes": "Clinically sensible strength → landing/repetition → cutting progression with a calendar-only warning, but the photorealistic AI reenactment lacks an explicit AI disclosure and does not define landing-quality, speed, direction, fatigue or reaction conditions. Revise."
+      "previewDisplayed": "2026-12-06",
+      "preliminaryVisualNotes": "Photorealistic AI educational reenactment showing knee-extension strength, observed landing/repetition and cone cutting, with a useful warning against calendar-only clearance. Revise because the plate lacks an explicit AI disclosure and omits tested side, task protocol, speed/direction, fatigue/reactive conditions and observable movement-quality criteria.",
+      "reviewPacketRefreshed": "2026-12-06",
+      "duplicatePaths": []
     },
     {
       "path": "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
@@ -8036,6 +8079,122 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current radial-wrist article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current first-compartment/superficial-radial-nerve/test/imaging evidence. Figure 1 remains revise-recommended because the useful radial panel is paired with a largely off-topic carpal-tunnel panel, is the exact blob reused in the carpal-tunnel article, and simplifies clinically important first-compartment and superficial-radial-nerve variation; it is an AI-generated educational model, not patient imaging, a cadaver photograph or a needling safety map. Figure 2 remains revise-recommended because sensory territory and technique conditions are ambiguous and thumb-CMC/intersection comparisons are omitted, although the infant-lifting modification and warning against repeated forceful Eichhoff testing are useful. Figure 3 remains revise-recommended because it is a readable differential/action list without arrows or conditional routes and does not visibly prioritize urgent trauma or progressive neurologic screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-06",
+      "articleContext": "2026-10-02-acl-return-control",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
+        "assets/briefs/2026-10-02-acl-return-control-exam.webp",
+        "assets/briefs/2026-10-02-acl-return-control-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-02-acl-return-control-anatomy.webp": [
+            "2026-10-02-acl-return-control"
+          ],
+          "assets/briefs/2026-10-02-acl-return-control-exam.webp": [
+            "2026-10-02-acl-return-control"
+          ],
+          "assets/briefs/2026-10-02-acl-return-control-decision.svg": [
+            "2026-10-02-acl-return-control"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-02-acl-return-control-anatomy.webp": true,
+          "assets/briefs/2026-10-02-acl-return-control-exam.webp": true,
+          "assets/briefs/2026-10-02-acl-return-control-decision.svg": true
+        },
+        "articleGitBlobSha": "4404082462afba3cca482ef15c1a8fe379f1e7fc"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
+          "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+            "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-02-acl-return-control-exam.webp",
+          "gitBlobSha": "b587798fdc8fd8b1fb390fb9f78e8b53a1d47a39",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-02-acl-return-control-decision.svg",
+          "gitBlobSha": "c525ed219bacdd29718460f0054ddd22b1ee2597",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 151992,
+          "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+          "usedBy": [
+            "2026-10-02-acl-return-control"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+            "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "path": "assets/briefs/2026-10-02-acl-return-control-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 600,
+          "bytes": 132946,
+          "gitBlobSha": "b587798fdc8fd8b1fb390fb9f78e8b53a1d47a39",
+          "usedBy": [
+            "2026-10-02-acl-return-control"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-02-acl-return-control-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-06"
+        },
+        {
+          "path": "assets/briefs/2026-10-02-acl-return-control-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 801,
+          "bytes": 1652,
+          "gitBlobSha": "c525ed219bacdd29718460f0054ddd22b1ee2597",
+          "usedBy": [
+            "2026-10-02-acl-return-control"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-02-acl-return-control-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-06"
+        }
+      ],
+      "evidenceSources": [
+        "https://bjsm.bmj.com/content/57/9/500",
+        "https://pubmed.ncbi.nlm.nih.gov/32347344/",
+        "https://pubmed.ncbi.nlm.nih.gov/38220029/",
+        "https://pubmed.ncbi.nlm.nih.gov/37968849/",
+        "https://pubmed.ncbi.nlm.nih.gov/41235526/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current ACL-return article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current ACL return-to-sport guidance. Figure 1 remains revise-recommended because it is a generic native-knee and popliteal map rather than ACL-reconstruction graft/tunnel/fixation/healing anatomy and its exact blob is reused in three different article contexts; it is an AI-generated educational model, not patient imaging, a cadaver photograph or a needling safety map. Figure 2 remains revise-recommended because the useful strength-to-landing-to-cutting sequence and calendar-only warning are not accompanied by an explicit AI-reenactment disclosure or sufficiently defined task, side, speed, direction, fatigue/reactive conditions and movement-quality observations. Figure 3 remains revise-recommended because it is a readable summary list without arrows, question nodes, thresholds or result-to-action branches. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
