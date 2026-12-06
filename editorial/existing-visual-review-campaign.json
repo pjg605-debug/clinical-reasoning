@@ -1180,43 +1180,75 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-02",
+      "lastReviewBatchAt": "2026-12-07",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
-        "figure2": "approve_recommended",
+        "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated 3D-style native-knee map shows the medial posterior root, menisci, ACL/PCL, MCL and popliteal neurovascular bundle with useful orientation and a no-needling-route disclaimer. However, it does not depict the transtibial repair tunnel, suture/button construct, repair footprint or how deep flexion/axial loading relates to the healing root. It is also the exact Git blob reused for the 2026-09-20 posterior-knee pain article and the 2026-10-02 ACL-return article. Revise to a root-repair-focused anatomically verified 3D view, or explicitly retain it as a shared generic orientation figure after all three contexts are reviewed.",
-          "Figure 2: the sequence—verify the surgeon-specific protocol, measure only permitted ROM/effusion, then observe prescribed weight-bearing with brace and two crutches—is clinically coherent. It explicitly warns against deep squat, forced flexion and shortening protection based on an average timetable, and shows infection/VTE warning symptoms. Approve recommended as a usable educational overview, while recording that the photorealistic scene is an AI educational reenactment rather than a clinical photograph and that the exact ROM/WB limits remain surgeon- and repair-specific.",
-          "Figure 3: the four statements broadly match the article (routine recovery, unknown load allowance, possible reinjury, infection/VTE), but they are stacked text boxes rather than a result-dependent pathway. Replace with an ordered branch: urgent wound/VTE screen first; then confirm operative report/protocol; then assess effusion, allowed ROM, extension control and prescribed gait; maintain only within the documented phase, otherwise contact the surgical team."
+          "Figure 1: the AI-generated 3D educational rendering gives a useful posterior/medial/lateral native-knee orientation and explicitly says it is not a needling-route guide. However, it is not a medial meniscus posterior-root repair illustration: the transtibial tunnel, sutures, cortical fixation/button, anatomic repair footprint and protected healing interface are absent. Its exact Git blob is reused under three filenames in posterior-knee-pain, ACL-return and meniscus-root-rehabilitation contexts. Replace it with an anatomically verified root-repair-focused view, or explicitly approve the shared generic orientation image only after all three use contexts are reviewed.",
+          "Figure 2: the protocol-check → permitted ROM/effusion → prescribed weight-bearing sequence is directionally useful, and the deep-squat/forced-flexion warnings are appropriate. Revise rather than approve: the photorealistic AI reenactment is not disclosed as synthetic; the displayed goniometer is centered anteriorly instead of clearly using standard lateral bony landmarks; 'pain-free walking' can be misread as permission to advance weight bearing despite the surgeon-specific restriction; and the VTE panel omits dyspnea/chest-pain emergency cues. Keep weight bearing, ROM, brace and crutch instructions explicitly subordinate to the operative report and surgical team.",
+          "Figure 3: the four categories broadly match the article, but they are stacked statements rather than a result-dependent pathway. Replace with an ordered branch that screens wound infection and DVT/PE danger signs first, then confirms the operative report/protocol, then assesses effusion, permitted ROM, extension control and prescribed gait, and finally chooses maintain/hold/contact-surgeon/urgent-evaluation actions. Add explicit dyspnea/chest-pain emergency language."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-02",
+        "checkedOn": "2026-12-07",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-01-meniscus-root-rehab",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "srcAndHrefConfirmedForAllThree": true,
+          "articleBlobSha": "062a716afc56f4a8a82d46957a78fbb19dff2998"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
-            "naturalHeight": 667
+            "naturalHeight": 667,
+            "bytes": 151992,
+            "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+            "usedBy": [
+              "2026-10-01-meniscus-root-rehab"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+              "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
-            "naturalHeight": 800
+            "naturalHeight": 800,
+            "bytes": 161370,
+            "gitBlobSha": "033654d0ded4883a9531c4d5b628a2e6a6692eb5",
+            "usedBy": [
+              "2026-10-01-meniscus-root-rehab"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
             "complete": true,
             "naturalWidth": 800,
-            "naturalHeight": 801
+            "naturalHeight": 801,
+            "bytes": 1626,
+            "gitBlobSha": "8910134d9baa12b141f01341443d644003fa6ac9",
+            "usedBy": [
+              "2026-10-01-meniscus-root-rehab"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
+            "renderedBlank": false
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-07"
     },
     {
       "id": "2026-09-30-lbp-reweight",
@@ -2853,12 +2885,13 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-02",
-      "preliminaryVisualNotes": "Useful AI-generated 3D-style native-knee orientation with a visible medial posterior root and popliteal safety structures, but not a root-repair construct. Exact Git-blob reuse across three article contexts. Revise to a repair-focused verified view or explicitly approve it as a shared generic orientation figure after reviewing all contexts.",
+      "previewDisplayed": "2026-12-07",
+      "preliminaryVisualNotes": "AI-generated native-knee orientation is readable and includes a no-needling-route disclaimer, but it omits the actual posterior-root repair construct and healing interface. Exact Git blob is reused in three different article contexts. Revise to a root-repair-focused verified view or explicitly approve only as a shared generic orientation image after reviewing every context.",
       "duplicatePaths": [
         "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
         "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-07"
     },
     {
       "path": "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
@@ -2867,8 +2900,9 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-02",
-      "preliminaryVisualNotes": "Readable management categories but not a conditional pathway; lacks ordered urgent screening, operative-protocol confirmation, decision nodes, arrows and finding-to-action routes. Revise."
+      "previewDisplayed": "2026-12-07",
+      "preliminaryVisualNotes": "Readable management categories but not a conditional pathway; lacks ordered urgent infection/DVT/PE screening, operative-protocol confirmation, decision nodes, arrows and finding-to-action routes. Revise and add dyspnea/chest-pain emergency cues.",
+      "reviewPacketRefreshed": "2026-12-07"
     },
     {
       "path": "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
@@ -2877,8 +2911,9 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-02",
-      "preliminaryVisualNotes": "Clinically coherent protocol → permitted ROM/effusion → prescribed weight-bearing sequence with deep-flexion and infection/VTE warnings. Approve recommended as an educational overview; identify it as an AI reenactment and keep all ROM/WB limits surgeon- and repair-specific."
+      "previewDisplayed": "2026-12-07",
+      "preliminaryVisualNotes": "Useful protocol → permitted ROM/effusion → prescribed weight-bearing sequence, but revise: synthetic photorealism is undisclosed, the goniometer placement does not clearly use standard lateral landmarks, 'pain-free walking' could override prescribed loading limits, and dyspnea/chest-pain emergency cues are missing.",
+      "reviewPacketRefreshed": "2026-12-07"
     },
     {
       "path": "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
@@ -8195,6 +8230,124 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current ACL-return article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts and current ACL return-to-sport guidance. Figure 1 remains revise-recommended because it is a generic native-knee and popliteal map rather than ACL-reconstruction graft/tunnel/fixation/healing anatomy and its exact blob is reused in three different article contexts; it is an AI-generated educational model, not patient imaging, a cadaver photograph or a needling safety map. Figure 2 remains revise-recommended because the useful strength-to-landing-to-cutting sequence and calendar-only warning are not accompanied by an explicit AI-reenactment disclosure or sufficiently defined task, side, speed, direction, fatigue/reactive conditions and movement-quality observations. Figure 3 remains revise-recommended because it is a readable summary list without arrows, question nodes, thresholds or result-to-action branches. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-07",
+      "articleContext": "2026-10-01-meniscus-root-rehab",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+        "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
+        "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp": [
+            "2026-10-01-meniscus-root-rehab"
+          ],
+          "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp": [
+            "2026-10-01-meniscus-root-rehab"
+          ],
+          "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg": [
+            "2026-10-01-meniscus-root-rehab"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp": true,
+          "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp": true,
+          "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg": true
+        },
+        "articleGitBlobSha": "062a716afc56f4a8a82d46957a78fbb19dff2998"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+          "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+            "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
+          "gitBlobSha": "033654d0ded4883a9531c4d5b628a2e6a6692eb5",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
+          "gitBlobSha": "8910134d9baa12b141f01341443d644003fa6ac9",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "bytes": 151992,
+          "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+          "usedBy": [
+            "2026-10-01-meniscus-root-rehab"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+            "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "path": "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "bytes": 161370,
+          "gitBlobSha": "033654d0ded4883a9531c4d5b628a2e6a6692eb5",
+          "usedBy": [
+            "2026-10-01-meniscus-root-rehab"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "path": "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 801,
+          "bytes": 1626,
+          "gitBlobSha": "8910134d9baa12b141f01341443d644003fa6ac9",
+          "usedBy": [
+            "2026-10-01-meniscus-root-rehab"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-07"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37811518/",
+        "https://pubmed.ncbi.nlm.nih.gov/40416991/",
+        "https://www.esska.org/resource/resmgr/docs/consensus_projects/2024_meniscus_summary.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/40614908/",
+        "https://link.springer.com/article/10.1186/s12891-026-10710-6",
+        "https://pubmed.ncbi.nlm.nih.gov/3809242/",
+        "https://www.cdc.gov/blood-clots/about/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current medial-meniscus-posterior-root rehabilitation originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts, the 119-file asset inventory and current root-repair rehabilitation/safety evidence. Figure 1 remains revise-recommended because it is a shared generic native-knee map, not a posterior-root repair construct. Figure 2 is changed from approve-recommended to revise-recommended because the undisclosed AI reenactment, nonstandard-looking goniometer placement, potentially ambiguous pain-free-walking wording and incomplete PE warning cues can mislead technique or loading decisions. Figure 3 remains revise-recommended because it is a list without conditional branches or prioritized urgent screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
