@@ -1263,46 +1263,79 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-03",
+      "lastReviewBatchAt": "2026-12-08",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
-        "figure2": "approve_recommended",
+        "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the realistic 3D-style sagittal and axial lumbar views clearly orient the vertebral bodies, discs, canal, roots, facet joints, ligamentum flavum and paraspinal muscles. However, the cauda-equina roots are rendered as uniform bead-like structures, and the axial/sagittal views omit key anterior/deep safety context such as the aorta/IVC and branches, psoas, retroperitoneum and kidneys. Revise before treating it as a verified deep-anatomy or safety-boundary figure; it remains an educational AI rendering, not a patient scan or cadaver image.",
-          "Figure 2: heel/toe walking, supported supine SLR with familiar-leg-symptom recording, a real lifting task, bilateral strength/sensation/reflex comparison, and urgent bladder/perineal/progressive-deficit screening are clinically coherent. Approve recommended as an AI reenactment, with the article's caveats that an SLR angle or any one positive test is not diagnostic and the full bilateral neurologic bundle must be documented separately.",
-          "Figure 3: the four management categories match the article, but the image is a stacked list rather than a true conditional flow and does not display the specific input criteria that lead to each branch. Replace or revise with visible decision arrows/branch conditions and explicit cauda-equina triggers; retain the rule that imaging is selected only when it is likely to change management."
+          "Figure 1: the AI-generated sagittal/axial lumbar rendering gives a readable orientation to vertebral bodies, discs, canal, roots, facets, ligamentum flavum and paraspinal muscles, and the article correctly says it is not a needling-route guide. Revise: the cauda-equina elements are uniform bead-like structures, the level/orientation and foraminal relationships are simplified, and clinically important anterior/deep safety context (aorta/IVC and branches, sympathetic chain, psoas, retroperitoneum and kidneys) is absent. The exact Git blob is reused in three stenosis, low-back-reassessment and acute-imaging contexts; retain only as a clearly labelled shared generic orientation figure or replace with a verified context-specific view.",
+          "Figure 2: the pain/neurologic/function separation is useful: heel/toe walking, supported SLR with familiar-symptom recording, bilateral strength/sensation/reflex comparison and a real lifting task are directionally coherent. Revise rather than approve: the photorealistic AI reenactment is not disclosed as synthetic; heel versus toe walking is not unmistakably demonstrated or tied to myotomal findings; the SLR panel omits side, angle, symptom distribution and structural differentiation; and the box task does not define load, height, repetition, driving tolerance or symptom response. Keep the explicit rule that no single SLR or immediate pain change confirms radiculopathy.",
+          "Figure 3: the four management categories match the article, but they are stacked statements rather than a conditional pathway. Revise with an urgent cauda-equina/systemic-risk screen first, then a complete bilateral neurologic bundle, then familiar-leg-symptom and actual function testing, followed by visible maintain/graded-exposure/MRI-or-referral/emergency branches. Specify urinary retention or new bladder/bowel/sexual dysfunction, perineal numbness and bilateral/progressive weakness as immediate referral triggers; do not use absence of one red flag to rule out cauda equina syndrome."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-03",
+        "checkedOn": "2026-12-08",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-30-lbp-reweight",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "srcAndHrefConfirmedForAllThree": true,
+          "articleBlobSha": "d79e2f40aaba96b1cc7b457674a9899d3b8db67e"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 431,
             "bytes": 200650,
-            "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1"
+            "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1",
+            "usedBy": [
+              "2026-09-30-lbp-reweight"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+              "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 800,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 431,
             "bytes": 123816,
-            "gitBlobSha": "e743b903baab3c9527a460586d6a72c08eed0397"
+            "gitBlobSha": "e743b903baab3c9527a460586d6a72c08eed0397",
+            "usedBy": [
+              "2026-09-30-lbp-reweight"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-09-30-lbp-reweight-decision.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 767,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 619,
             "bytes": 1590,
-            "gitBlobSha": "712256266ac1ed2340426e1fda59aacb3f2ce030"
+            "gitBlobSha": "712256266ac1ed2340426e1fda59aacb3f2ce030",
+            "usedBy": [
+              "2026-09-30-lbp-reweight"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-30-lbp-reweight-decision.svg",
+            "renderedBlank": false
           }
         ],
         "duplicateGitBlobs": [
@@ -1314,9 +1347,9 @@
               "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
             ],
             "usageContexts": [
-              "2026-09-22-walking-leg-pain-stenosis: spinal-canal/nerve-root depth in walking-provoked leg pain",
-              "2026-09-30-lbp-reweight: pain, neurologic status and function reassessment",
-              "2026-10-09-acute-lbp-imaging: acute low-back-pain imaging and red-flag decisions"
+              "2026-09-22-walking-leg-pain-stenosis",
+              "2026-09-30-lbp-reweight",
+              "2026-10-09-acute-lbp-imaging"
             ]
           },
           {
@@ -1326,14 +1359,15 @@
               "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
             ],
             "usageContexts": [
-              "2026-09-30-lbp-reweight: pain, neurologic status and function reassessment",
-              "2026-10-09-acute-lbp-imaging: acute imaging/red-flag reassessment"
+              "2026-09-30-lbp-reweight",
+              "2026-10-09-acute-lbp-imaging"
             ]
           }
         ]
       },
       "userDecision": "pending",
-      "mainModified": false
+      "mainModified": false,
+      "reviewPacketRefreshed": "2026-12-08"
     },
     {
       "id": "2026-09-27-hamstring-sitting",
@@ -2841,14 +2875,15 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-03",
+      "previewDisplayed": "2026-12-08",
       "liveHttpsVerified": true,
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Deep-anatomy safety context incomplete; cauda-equina rendering is schematic. Exact Git blob reused in 2026-09-22 and 2026-10-09 articles.",
+      "issueSummary": "Generic AI lumbar orientation omits important anterior/deep safety anatomy and renders cauda-equina roots schematically; exact Git blob reused in three different article contexts.",
       "duplicatePaths": [
         "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
         "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-08"
     },
     {
       "path": "assets/briefs/2026-09-30-lbp-reweight-decision.svg",
@@ -2857,11 +2892,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-03",
+      "previewDisplayed": "2026-12-08",
       "liveHttpsVerified": true,
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Stacked list lacks conditional arrows/input criteria and explicit cauda-equina triggers.",
-      "duplicatePaths": []
+      "issueSummary": "Stacked list lacks conditional arrows, ordered urgent cauda-equina/systemic screening, input criteria and finding-to-action routes.",
+      "duplicatePaths": [],
+      "reviewPacketRefreshed": "2026-12-08"
     },
     {
       "path": "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
@@ -2870,13 +2906,14 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-03",
+      "previewDisplayed": "2026-12-08",
       "liveHttpsVerified": true,
-      "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent AI reenactment; keep single-test/non-diagnostic and full bilateral neurologic-bundle caveats. Exact Git blob reused in 2026-10-09.",
+      "preliminaryRecommendation": "revise_recommended",
+      "issueSummary": "Useful pain/neurologic/function sequence, but undisclosed AI reenactment and under-specified heel/toe walk, SLR and work-task conditions make technique and interpretation ambiguous; exact Git blob reused in acute-imaging article.",
       "duplicatePaths": [
         "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
-      ]
+      ],
+      "reviewPacketRefreshed": "2026-12-08"
     },
     {
       "path": "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
@@ -8348,6 +8385,139 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current medial-meniscus-posterior-root rehabilitation originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts, the 119-file asset inventory and current root-repair rehabilitation/safety evidence. Figure 1 remains revise-recommended because it is a shared generic native-knee map, not a posterior-root repair construct. Figure 2 is changed from approve-recommended to revise-recommended because the undisclosed AI reenactment, nonstandard-looking goniometer placement, potentially ambiguous pain-free-walking wording and incomplete PE warning cues can mislead technique or loading decisions. Figure 3 remains revise-recommended because it is a list without conditional branches or prioritized urgent screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-08",
+      "articleContext": "2026-09-30-lbp-reweight",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+        "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+        "assets/briefs/2026-09-30-lbp-reweight-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp": [
+            "2026-09-30-lbp-reweight"
+          ],
+          "assets/briefs/2026-09-30-lbp-reweight-exam.webp": [
+            "2026-09-30-lbp-reweight"
+          ],
+          "assets/briefs/2026-09-30-lbp-reweight-decision.svg": [
+            "2026-09-30-lbp-reweight"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp": true,
+          "assets/briefs/2026-09-30-lbp-reweight-exam.webp": true,
+          "assets/briefs/2026-09-30-lbp-reweight-decision.svg": true
+        },
+        "articleGitBlobSha": "d79e2f40aaba96b1cc7b457674a9899d3b8db67e"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+          "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+            "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+          "gitBlobSha": "e743b903baab3c9527a460586d6a72c08eed0397",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-30-lbp-reweight-decision.svg",
+          "gitBlobSha": "712256266ac1ed2340426e1fda59aacb3f2ce030",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 431,
+          "bytes": 200650,
+          "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1",
+          "usedBy": [
+            "2026-09-30-lbp-reweight"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+            "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "path": "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 431,
+          "bytes": 123816,
+          "gitBlobSha": "e743b903baab3c9527a460586d6a72c08eed0397",
+          "usedBy": [
+            "2026-09-30-lbp-reweight"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-08"
+        },
+        {
+          "path": "assets/briefs/2026-09-30-lbp-reweight-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 767,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 619,
+          "bytes": 1590,
+          "gitBlobSha": "712256266ac1ed2340426e1fda59aacb3f2ce030",
+          "usedBy": [
+            "2026-09-30-lbp-reweight"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-30-lbp-reweight-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-08"
+        }
+      ],
+      "evidenceSources": [
+        "https://acsearch.acr.org/docs/69483/narrative/",
+        "https://www.nice.org.uk/guidance/ng59/chapter/recommendations",
+        "https://www.nice.org.uk/guidance/ng127/chapter/Recommendations-for-adults-aged-over-16",
+        "https://pubmed.ncbi.nlm.nih.gov/42843217/",
+        "https://pubmed.ncbi.nlm.nih.gov/31132655/",
+        "https://pubmed.ncbi.nlm.nih.gov/40000448/",
+        "https://pubmed.ncbi.nlm.nih.gov/42660880/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current low-back-reassessment article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts, the current 119-file asset inventory and current SLR/cauda-equina/imaging guidance. Figure 1 remains revise-recommended because it is a shared generic lumbar map with schematic cauda-equina roots and incomplete deep safety anatomy. Figure 2 is changed from approve-recommended to revise-recommended because the undisclosed AI reenactment and under-specified heel/toe walking, SLR and lifting conditions can mislead technique or interpretation despite a useful overall sequence. Figure 3 remains revise-recommended because it is a list without conditional branches or prioritized urgent screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
