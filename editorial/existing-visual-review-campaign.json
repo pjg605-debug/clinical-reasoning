@@ -1687,46 +1687,77 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-08",
+      "lastReviewBatchAt": "2026-12-09",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
-        "figure2": "approve_recommended",
+        "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the realistic 3D anterior-knee view usefully separates peripatellar, inferior-pole and joint-line regions and shows the patellar tendon superficial to Hoffa fat pad. However, it is a shared general anterior-knee plate—the exact Git blob is reused in the 2026-10-06 patellar-tendinopathy article—and it does not distinctly show retropatellar/trochlear articular surfaces, flexion-dependent patellofemoral contact, or a clearly visible orange inferior-pole marker despite that legend entry. Revise to a PFP-focused plate or explicitly approve it only as shared orientation.",
-          "Figure 2: the bilateral squat and supported 15-cm step-down are clinically recognizable; the same height, repetitions, speed and pain location can be recorded before and after one load change. Approve recommended as an AI educational reenactment, provided dynamic alignment is treated as an observed task feature rather than proof of cause, and the support/step-height conditions remain standardized.",
-          "Figure 3: the PFP, patellar-tendon, Hoffa and intra-articular categories match the article but are stacked without arrows or screening priority. Revise to screen acute extensor loss, true locking and major effusion first, then branch by peripatellar flexion-load pain versus focal inferior-pole tendon pain versus terminal-extension/fat-pad pattern, with each branch tied to the next action."
+          "Figure 1: the AI-generated 3D anterior/right-knee orientation is readable and plausibly places the patellar tendon superficial to Hoffa fat pad, with a sagittal inset that helps depth orientation. However, it is a general anterior-knee plate rather than a PFP-specific patellofemoral articulation view, it does not clearly show the retropatellar/trochlear surfaces or flexion-dependent contact, the orange inferior-pole marker listed in the legend is not visible, and the exact Git blob is reused in a focal patellar-tendinopathy article. Revise recommended; it is not patient imaging, a cadaver photograph or a needling-safety map.",
+          "Figure 2: squat and approximately 15-cm supported step-down are clinically recognizable and the instruction to repeat after changing one load variable is useful. Revise recommended because the photorealistic AI reenactment is not explicitly disclosed on the plate, the stance/test side and heel-tap endpoint should be stated consistently across panels, and pain location/intensity, step height, speed, support and repetitions should be the same at baseline and retest. Dynamic alignment is an observed task feature, not proof of cause or a stand-alone diagnosis.",
+          "Figure 3: the four article-consistent categories are legible on mobile, but the stacked cards have no arrows, question nodes, thresholds or priority. Revise recommended to screen acute extensor loss, true locking and major effusion first; then branch by diffuse peripatellar loaded-flexion pain, focal inferior-pole tendon-loading pain and terminal-extension/fat-pad pattern, linking each result to the next action. It is a summary list rather than an executable decision flow."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-08",
+        "checkedOn": "2026-12-09",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-29-pfp-stair-pain",
+        "articleGitBlobSha": "b1aefb6861dea66a4776ab708e41bee27322d49f",
         "pathsMatchArticleSrcHref": true,
+        "allCurrentArticleBodiesScanned": 32,
         "images": [
           {
             "path": "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 833,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 538,
             "bytes": 157668,
-            "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258"
+            "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258",
+            "usedBy": [
+              "2026-09-29-pfp-stair-pain"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-06-patellar-load-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-09"
           },
           {
             "path": "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 800,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 431,
             "bytes": 163574,
-            "gitBlobSha": "b901f98e100fab66eeb966ed928fe45a87c1fa63"
+            "gitBlobSha": "b901f98e100fab66eeb966ed928fe45a87c1fa63",
+            "usedBy": [
+              "2026-09-29-pfp-stair-pain"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-09"
           },
           {
             "path": "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 903,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 729,
             "bytes": 1901,
-            "gitBlobSha": "0cb0bce2b6ae3a9c6488bc52188e5b995f800f03"
+            "gitBlobSha": "0cb0bce2b6ae3a9c6488bc52188e5b995f800f03",
+            "usedBy": [
+              "2026-09-29-pfp-stair-pain"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-09"
           }
         ],
         "duplicateGitBlobs": [
@@ -1742,7 +1773,8 @@
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-09"
     },
     {
       "id": "2026-10-05-ankle-giving-way",
@@ -2834,13 +2866,14 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-08",
+      "previewDisplayed": "2026-12-09",
       "liveHttpsVerified": true,
       "duplicatePaths": [
         "assets/briefs/2026-10-06-patellar-load-anatomy.webp"
       ],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Realistic shared anterior-knee orientation, but not PFP-specific; retropatellar/trochlear surfaces and flexion-dependent contact are not distinct, the inferior-pole legend marker is not clearly visible, and the exact blob is reused in the patellar-tendinopathy article."
+      "issueSummary": "Readable AI-generated anterior-knee orientation, but not PFP-specific: retropatellar/trochlear surfaces and flexion-dependent contact are not distinct, the legend's orange inferior-pole marker is absent, and the exact blob is reused in the patellar-tendinopathy article.",
+      "reviewPacketRefreshed": "2026-12-09"
     },
     {
       "path": "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
@@ -2849,11 +2882,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-08",
+      "previewDisplayed": "2026-12-09",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Accurate categories but no true conditional order, arrows or priority for extensor-loss/locking/effusion red flags versus PFP, tendon and Hoffa patterns."
+      "issueSummary": "Readable categories but no true conditional order, arrows, thresholds or priority for acute extensor loss/locking/major effusion before PFP, tendon and Hoffa patterns.",
+      "reviewPacketRefreshed": "2026-12-09"
     },
     {
       "path": "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
@@ -2862,11 +2896,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-08",
+      "previewDisplayed": "2026-12-09",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
-      "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent standardized squat/15-cm step-down comparison; retain AI-reenactment, non-diagnostic and dynamic-alignment-is-not-causation caveats."
+      "preliminaryRecommendation": "revise_recommended",
+      "issueSummary": "Useful squat/15-cm supported step-down comparison, but revise to disclose the photorealistic AI reenactment, keep stance side and heel-tap endpoint explicit, and standardize height, speed, support, repetitions and pain recording across baseline/retest.",
+      "reviewPacketRefreshed": "2026-12-09"
     },
     {
       "path": "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
@@ -8518,6 +8553,131 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current low-back-reassessment article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article contexts, the current 119-file asset inventory and current SLR/cauda-equina/imaging guidance. Figure 1 remains revise-recommended because it is a shared generic lumbar map with schematic cauda-equina roots and incomplete deep safety anatomy. Figure 2 is changed from approve-recommended to revise-recommended because the undisclosed AI reenactment and under-specified heel/toe walking, SLR and lifting conditions can mislead technique or interpretation despite a useful overall sequence. Figure 3 remains revise-recommended because it is a list without conditional branches or prioritized urgent screening. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-09",
+      "articleContext": "2026-09-29-pfp-stair-pain",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+        "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
+        "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp": [
+            "2026-09-29-pfp-stair-pain"
+          ],
+          "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp": [
+            "2026-09-29-pfp-stair-pain"
+          ],
+          "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg": [
+            "2026-09-29-pfp-stair-pain"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp": true,
+          "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp": true,
+          "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg": true
+        },
+        "articleGitBlobSha": "b1aefb6861dea66a4776ab708e41bee27322d49f"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+          "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-06-patellar-load-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
+          "gitBlobSha": "b901f98e100fab66eeb966ed928fe45a87c1fa63",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
+          "gitBlobSha": "0cb0bce2b6ae3a9c6488bc52188e5b995f800f03",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 833,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 538,
+          "bytes": 157668,
+          "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258",
+          "usedBy": [
+            "2026-09-29-pfp-stair-pain"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-06-patellar-load-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "path": "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 431,
+          "bytes": 163574,
+          "gitBlobSha": "b901f98e100fab66eeb966ed928fe45a87c1fa63",
+          "usedBy": [
+            "2026-09-29-pfp-stair-pain"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "path": "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 903,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 729,
+          "bytes": 1901,
+          "gitBlobSha": "0cb0bce2b6ae3a9c6488bc52188e5b995f800f03",
+          "usedBy": [
+            "2026-09-29-pfp-stair-pain"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-09"
+        }
+      ],
+      "evidenceSources": [
+        "https://bjsm.bmj.com/content/early/2024/10/14/bjsports-2024-108110",
+        "https://pubmed.ncbi.nlm.nih.gov/12297253/",
+        "https://pubmed.ncbi.nlm.nih.gov/15013084/",
+        "https://pubmed.ncbi.nlm.nih.gov/20811165/",
+        "https://pubmed.ncbi.nlm.nih.gov/33099135/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current patellofemoral-stair-pain article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and current PFP assessment/rehabilitation evidence. Figure 1 remains revise-recommended because it is a shared general anterior-knee AI model rather than a PFP-specific patellofemoral-articulation view and the orange inferior-pole legend marker is absent. Figure 2 is changed from approve-recommended to revise-recommended because the photorealistic AI reenactment is not disclosed on the plate and the stance side, heel-tap endpoint and retest conditions need tighter standardization. Figure 3 remains revise-recommended because it is a stacked summary without prioritized urgent screening or conditional branches. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
