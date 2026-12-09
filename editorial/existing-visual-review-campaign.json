@@ -1846,40 +1846,61 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-10",
+      "lastReviewBatchAt": "2026-12-10",
       "preliminaryRecommendation": {
         "figure1": "approve_recommended",
         "figure2": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: approve recommended as a realistic 3D posterolateral-location orientation. It correctly relates the Achilles tendon and calcaneal insertion to soleus, sural nerve, small saphenous vein, Kager fat pad, retrocalcaneal bursa and superficial calcaneal bursa. Keep the current AI-generated/location-only disclaimer; this single posterolateral view does not establish an individually safe needling corridor and does not show the full medial neurovascular bundle.",
-          "Figure 2: revise recommended. The sequence usefully separates pain location, dorsiflexion, single-leg heel-rise capacity, rupture warning, 24-hour load response and keep/change criteria, but the named Thompson-type rupture screen is only an abstract arrow and does not show prone patient position, knee flexion, calf squeeze, observed plantarflexion or side comparison. The long KEEP/CHANGE strings extend beyond their colored boxes and are visibly clipped on the live/mobile-scaled rendering. Replace with wrapped text and a real exam-position panel; retain the decision sequence and explicitly separate midportion from insertional loading."
+          "Figure 1: approve recommended only as an AI-generated posterolateral orientation model. The Achilles tendon and calcaneal insertion, gastrocnemius, sural nerve, small saphenous vein, Kager fat pad, retrocalcaneal bursa and superficial calcaneal bursa are shown in broadly coherent relative positions, and the image is readable at the live 646-pixel article width. Retain the AI-generated/location-only disclaimer. It is not patient imaging, does not show the full medial tibial neurovascular bundle, and must not be treated as a safe needling corridor or procedural depth map.",
+          "Figure 2: revise recommended. The sequence correctly includes pain location, ankle dorsiflexion, single-leg heel-rise capacity, a rupture screen, 24-hour load response and keep/change criteria, but several panels are schematic rather than executable: knee-to-wall omits the foot/wall/knee arrangement and measurement method; heel rise omits stance side, knee position, balance support, tempo and endpoint; the Thompson-type screen does not show prone positioning, knee flexion, calf squeeze, observed plantarflexion or side comparison. Most importantly, both KEEP and CHANGE sentences visibly overflow and are clipped at the right edge in the original SVG and live-scaled rendering. Wrap the text, separate midportion from insertional loading, and route acute rupture signs before loading progression."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-10",
+        "checkedOn": "2026-12-10",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-28-achilles-function",
+        "articleGitBlobSha": "bfe1acaf89dd67c85ce26b69b3f4bef8a96593c9",
         "pathsMatchArticleSrcHref": true,
+        "allCurrentArticleBodiesScanned": 32,
         "images": [
           {
             "path": "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 431,
             "bytes": 133678,
-            "gitBlobSha": "f068070df79a3a436c65cb7e70a4f4fbd21db573"
+            "gitBlobSha": "f068070df79a3a436c65cb7e70a4f4fbd21db573",
+            "usedBy": [
+              "2026-09-28-achilles-function"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-10"
           },
           {
             "path": "assets/briefs/2026-09-28-achilles-reassessment.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 1080,
+            "liveRenderedWidth": 646,
+            "liveRenderedHeight": 872,
             "bytes": 5870,
-            "gitBlobSha": "99224c895ee9f767ff3ab48e144aac95d4fad4a1"
+            "gitBlobSha": "99224c895ee9f767ff3ab48e144aac95d4fad4a1",
+            "usedBy": [
+              "2026-09-28-achilles-function"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-28-achilles-reassessment.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-10"
           }
         ],
         "duplicateGitBlobs": []
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-10"
     },
     {
       "id": "2026-09-24-tmd-myalgia-opening",
@@ -2840,11 +2861,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-10",
+      "previewDisplayed": "2026-12-10",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Realistic posterolateral Achilles orientation with coherent tendon, calcaneal insertion, sural nerve/small saphenous vein, Kager fat pad and bursal relationships; location-only, not a safe-needling map."
+      "issueSummary": "Broadly coherent AI-generated posterolateral Achilles orientation with tendon/insertion, sural nerve-small saphenous vein, Kager fat pad and bursal relationships; approve only as location orientation, not patient imaging or a needling-safety map.",
+      "reviewPacketRefreshed": "2026-12-10"
     },
     {
       "path": "assets/briefs/2026-09-28-achilles-reassessment.svg",
@@ -2853,11 +2875,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-10",
+      "previewDisplayed": "2026-12-10",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Useful reassessment sequence, but the Thompson-type screen lacks actual patient/examiner posture and squeeze/plantarflexion comparison, and long KEEP/CHANGE text visibly overflows its boxes on the live rendering."
+      "issueSummary": "Useful reassessment sequence, but knee-to-wall, heel-rise and Thompson-type panels lack executable posture/measurement details, and both KEEP/CHANGE sentences visibly overflow and are clipped in the SVG and live rendering.",
+      "reviewPacketRefreshed": "2026-12-10"
     },
     {
       "path": "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
@@ -8678,6 +8701,100 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current patellofemoral-stair-pain article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and current PFP assessment/rehabilitation evidence. Figure 1 remains revise-recommended because it is a shared general anterior-knee AI model rather than a PFP-specific patellofemoral-articulation view and the orange inferior-pole legend marker is absent. Figure 2 is changed from approve-recommended to revise-recommended because the photorealistic AI reenactment is not disclosed on the plate and the stance side, heel-tap endpoint and retest conditions need tighter standardization. Figure 3 remains revise-recommended because it is a stacked summary without prioritized urgent screening or conditional branches. All three reviewStatus values remain pending_user_review, all userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-10",
+      "articleContext": "2026-09-28-achilles-function",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
+        "assets/briefs/2026-09-28-achilles-reassessment.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp": [
+            "2026-09-28-achilles-function"
+          ],
+          "assets/briefs/2026-09-28-achilles-reassessment.svg": [
+            "2026-09-28-achilles-function"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp": true,
+          "assets/briefs/2026-09-28-achilles-reassessment.svg": true
+        },
+        "articleGitBlobSha": "bfe1acaf89dd67c85ce26b69b3f4bef8a96593c9"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
+          "gitBlobSha": "f068070df79a3a436c65cb7e70a4f4fbd21db573",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-28-achilles-reassessment.svg",
+          "gitBlobSha": "99224c895ee9f767ff3ab48e144aac95d4fad4a1",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 431,
+          "bytes": 133678,
+          "gitBlobSha": "f068070df79a3a436c65cb7e70a4f4fbd21db573",
+          "usedBy": [
+            "2026-09-28-achilles-function"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-10"
+        },
+        {
+          "path": "assets/briefs/2026-09-28-achilles-reassessment.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1080,
+          "liveRenderedWidth": 646,
+          "liveRenderedHeight": 872,
+          "bytes": 5870,
+          "gitBlobSha": "99224c895ee9f767ff3ab48e144aac95d4fad4a1",
+          "usedBy": [
+            "2026-09-28-achilles-function"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-28-achilles-reassessment.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-10"
+        }
+      ],
+      "evidenceSources": [
+        "https://doi.org/10.2519/jospt.2024.0302",
+        "https://www.orthopt.org/uploads/content_files/files/Achilles_Pain_revision_2024.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/25243736/",
+        "https://pubmed.ncbi.nlm.nih.gov/9548122/",
+        "https://pubmed.ncbi.nlm.nih.gov/33125967/",
+        "https://pubmed.ncbi.nlm.nih.gov/40347594/"
+      ],
+      "recommendations": {
+        "figure1": "approve_recommended",
+        "figure2": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The two current Achilles-function article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and the 2024 midportion Achilles tendinopathy CPG plus rupture/heel-rise evidence. Figure 1 remains approve-recommended only as an AI-generated location-orientation model with the current non-needling disclaimer; it is not patient imaging and does not establish a safe procedural corridor. Figure 2 remains revise-recommended because its knee-to-wall, heel-rise and Thompson-type panels omit essential posture and measurement details, and both KEEP/CHANGE strings visibly overflow and are clipped. Both reviewStatus values remain pending_user_review, both userApproval values remain null, and public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
