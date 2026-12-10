@@ -1382,20 +1382,20 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-04",
+      "lastReviewBatchAt": "2026-12-11",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
-        "figure2": "approve_recommended",
+        "figure2": "revise_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the realistic 3D-style posterior view clearly identifies the ischial tuberosity, gluteus maximus, piriformis, ischial bursa, proximal hamstring tendons and sciatic nerve, and the sitting-pressure inset is clinically relevant. However, a single posterior view does not demonstrate the key anterolateral semimembranosus footprint versus the posterolateral conjoined-tendon footprint in depth, and the nearby inferior-gluteal neurovascular structures/safety boundary are not identified despite visible unlabeled vessels. Revise before treating it as verified procedural anatomy; retain the explicit no-needling-path warning.",
-          "Figure 2: sitting location/time, prone resisted knee flexion with pelvic stabilization, and a tolerated bridge are clinically coherent for comparing familiar pain, strength and function. The rupture/large-weakness stop warning and neurologic screen reminder are appropriate. Approve recommended as an AI educational reenactment, not a patient photograph; the full lumbar/neurologic screen and progressive loading criteria remain text-based and must be documented separately.",
-          "Figure 3: the four diagnostic-weighting categories agree with the article but are a stacked list rather than a conditional pathway. Revise with visible branch conditions and actions: acute pop/bruising/major weakness to urgent imaging/orthopaedic assessment; distal radiation or neurologic change to lumbar/nerve evaluation; concordant sitting-plus-hamstring loading to staged management; discordant or negative ultrasound to operator/image-quality review and MRI only when it changes management."
+          "Figure 1: the AI-generated posterior 3D-style map is useful for locating the ischial tuberosity, proximal hamstring tendons, ischial bursa, gluteus maximus, piriformis and sciatic nerve, and the sitting-pressure inset matches the symptom context. Revise before approval: explicitly separate the anterolateral semimembranosus footprint from the posterolateral semitendinosus–biceps femoris long-head conjoint footprint; add a clear left/right and posterior-view marker; identify that the visible vessels are schematic and add the inferior-gluteal neurovascular safety boundary. It must remain an orientation model, not patient imaging or a procedural route.",
+          "Figure 2: the three-panel comparison usefully links sitting tolerance, resisted knee flexion and a bridge task, with appropriate stop and neurologic-screen reminders. Revise before approval because the middle panel does not clearly show the patient position, pelvic stabilization, exact resistance contact and direction, tested side, or whether familiar pain and force are compared bilaterally; the red arrow is visually ambiguous. Label it as an AI educational reenactment and add a consistent outcome line for familiar pain, force/asymmetry, task dose and 12–24-hour response. Do not present a single maneuver as diagnostic.",
+          "Figure 3: the four clinical categories agree with the article, but the graphic is a stacked summary rather than a true decision pathway. Revise with visible condition-to-action arrows and explicit branches: acute pop/bruising/major weakness → urgent imaging/orthopaedic assessment; distal radiation or neurologic change → lumbar/nerve evaluation; concordant sitting plus hamstring-loading pattern without neurologic deficit → graded compression/load management; discordant course or negative ultrasound despite substantial suspicion → operator/image-quality review and MRI only when it will change management. Add a terminal reassessment node and make the mobile reading order unambiguous."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-04",
+        "checkedOn": "2026-12-11",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-27-hamstring-sitting",
         "pathsMatchArticleSrcHref": true,
         "images": [
@@ -1404,24 +1404,33 @@
             "complete": true,
             "naturalWidth": 949,
             "naturalHeight": 1000,
+            "renderedWidth": 646,
+            "renderedHeight": 681,
             "bytes": 204952,
-            "gitBlobSha": "0eb35dc37eac3c05f42cb26229e01494c6e90ce0"
+            "gitBlobSha": "0eb35dc37eac3c05f42cb26229e01494c6e90ce0",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 800,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 110514,
-            "gitBlobSha": "71b677585539fc59b99ed6c51225cbe800c9ba2b"
+            "gitBlobSha": "71b677585539fc59b99ed6c51225cbe800c9ba2b",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-09-27-hamstring-sitting-decision.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 801,
+            "renderedWidth": 646,
+            "renderedHeight": 647,
             "bytes": 1646,
-            "gitBlobSha": "34197ced854429f3c2c7147f077f34c004b72345"
+            "gitBlobSha": "34197ced854429f3c2c7147f077f34c004b72345",
+            "renderedBlank": false
           }
         ],
         "duplicateGitBlobs": []
@@ -2795,11 +2804,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-04",
+      "previewDisplayed": "2026-12-11",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Realistic posterior anatomy and sitting-pressure context are useful, but tendon-footprint depth and inferior-gluteal neurovascular safety boundaries are not adequately distinguished."
+      "issueSummary": "Useful AI-generated posterior orientation map, but tendon-footprint depth/laterality, view/side marker and inferior-gluteal neurovascular safety boundary are insufficient for approval."
     },
     {
       "path": "assets/briefs/2026-09-27-hamstring-sitting-decision.svg",
@@ -2808,11 +2817,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-04",
+      "previewDisplayed": "2026-12-11",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Stacked list lacks conditional arrows, explicit rupture/neurologic triggers and result-to-action links."
+      "issueSummary": "Accurate summary categories, but no condition-to-action arrows, explicit urgent/neurologic triggers or terminal reassessment node; revise into a true decision pathway."
     },
     {
       "path": "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
@@ -2821,11 +2830,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-04",
+      "previewDisplayed": "2026-12-11",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
-      "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent AI educational reenactment of sitting tolerance, resisted knee flexion and bridge; full lumbar/neurologic screen and loading criteria remain text-based."
+      "preliminaryRecommendation": "revise_recommended",
+      "issueSummary": "Useful AI educational task comparison, but the resisted-knee-flexion panel has ambiguous stabilization, contact/resistance direction and tested-side/outcome labeling; revise before approval."
     },
     {
       "path": "assets/briefs/2026-09-28-achilles-anatomy-painmap.svg",
@@ -8795,6 +8804,130 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The two current Achilles-function article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and the 2024 midportion Achilles tendinopathy CPG plus rupture/heel-rise evidence. Figure 1 remains approve-recommended only as an AI-generated location-orientation model with the current non-needling disclaimer; it is not patient imaging and does not establish a safe procedural corridor. Figure 2 remains revise-recommended because its knee-to-wall, heel-rise and Thompson-type panels omit essential posture and measurement details, and both KEEP/CHANGE strings visibly overflow and are clipped. Both reviewStatus values remain pending_user_review, both userApproval values remain null, and public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-11",
+      "articleContext": "2026-09-27-hamstring-sitting",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp",
+        "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
+        "assets/briefs/2026-09-27-hamstring-sitting-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp": [
+            "2026-09-27-hamstring-sitting"
+          ],
+          "assets/briefs/2026-09-27-hamstring-sitting-exam.webp": [
+            "2026-09-27-hamstring-sitting"
+          ],
+          "assets/briefs/2026-09-27-hamstring-sitting-decision.svg": [
+            "2026-09-27-hamstring-sitting"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp": true,
+          "assets/briefs/2026-09-27-hamstring-sitting-exam.webp": true,
+          "assets/briefs/2026-09-27-hamstring-sitting-decision.svg": true
+        },
+        "articleGitBlobSha": "f78c3baf33d24790f3142260f9211ae578f0d5aa"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp",
+          "gitBlobSha": "0eb35dc37eac3c05f42cb26229e01494c6e90ce0",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
+          "gitBlobSha": "71b677585539fc59b99ed6c51225cbe800c9ba2b",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-27-hamstring-sitting-decision.svg",
+          "gitBlobSha": "34197ced854429f3c2c7147f077f34c004b72345",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 949,
+          "naturalHeight": 1000,
+          "renderedWidth": 646,
+          "renderedHeight": 681,
+          "bytes": 204952,
+          "gitBlobSha": "0eb35dc37eac3c05f42cb26229e01494c6e90ce0",
+          "renderedBlank": false,
+          "usedBy": [
+            "2026-09-27-hamstring-sitting"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "path": "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 110514,
+          "gitBlobSha": "71b677585539fc59b99ed6c51225cbe800c9ba2b",
+          "renderedBlank": false,
+          "usedBy": [
+            "2026-09-27-hamstring-sitting"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
+          "checkedOn": "2026-12-11"
+        },
+        {
+          "path": "assets/briefs/2026-09-27-hamstring-sitting-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 801,
+          "renderedWidth": 646,
+          "renderedHeight": 647,
+          "bytes": 1646,
+          "gitBlobSha": "34197ced854429f3c2c7147f077f34c004b72345",
+          "renderedBlank": false,
+          "usedBy": [
+            "2026-09-27-hamstring-sitting"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-27-hamstring-sitting-decision.svg",
+          "checkedOn": "2026-12-11"
+        }
+      ],
+      "evidenceSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12657663/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129629/",
+        "https://pubmed.ncbi.nlm.nih.gov/22219215/",
+        "https://bjsm.bmj.com/content/57/5/254",
+        "https://pubmed.ncbi.nlm.nih.gov/25896274/",
+        "https://pubmed.ncbi.nlm.nih.gov/17200309/",
+        "https://pubmed.ncbi.nlm.nih.gov/24929658/",
+        "https://pubmed.ncbi.nlm.nih.gov/42234473/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current proximal-hamstring article originals were re-presented and checked against the live article, their exact Git blobs, all 32 current article bodies, the current 119-file asset inventory, cadaveric footprint/neurovascular anatomy, diagnostic-provocation evidence, the London hamstring consensus, and current rehabilitation trials/commentary. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Figure 1 needs clearer footprint/laterality and neurovascular-boundary labeling; Figure 2 needs unambiguous resisted-knee-flexion setup and outcome labeling; Figure 3 needs true condition-to-action branching. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
