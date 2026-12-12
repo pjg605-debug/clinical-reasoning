@@ -1532,46 +1532,84 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-06",
+      "lastReviewBatchAt": "2026-12-13",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "approve_recommended",
         "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the realistic 3D rendering gives useful orientation for the rotator cuff, glenohumeral capsule, subacromial bursa, long-head biceps tendon and nearby axillary/suprascapular nerves. However, it is a generic shoulder/cuff anatomy plate rather than an adhesive-capsulitis-specific verified view: the rotator interval, coracohumeral ligament, capsular thickening/contracture and axillary recess are not distinguished, visible vessels are unlabeled, and the exact same Git blob is reused in the 2026-09-18 shoulder and 2026-10-10 cuff-imaging articles. Revise or explicitly approve it as a shared general-orientation plate, not disease-specific anatomy.",
-          "Figure 2: active elevation, supine passive external rotation with proximal stabilization, and seated resisted external rotation are recognizable and match the article's active-versus-passive-versus-strength separation. Approve recommended as an overview, provided it is labeled as an AI educational reenactment and not treated as a standardized goniometric technique: the figure itself does not show bilateral identical-position measurement, goniometer placement, scapular substitution/end-feel or the pain-versus-resistance stopping reason. The exact same Git blob is also used in the 2026-10-10 cuff-imaging article.",
-          "Figure 3: the four management categories are clinically appropriate, but they are stacked without decision arrows or priority. Revise to a true pathway that screens fever/hot joint/rapid deterioration first, then trauma with major weakness, then progressive neurologic deficit, and only then weighs global passive restriction with external-rotation loss against OA/other causes and selects imaging when it changes management."
+          "Figure 1: revise recommended. The realistic AI-generated educational rendering is a useful general shoulder orientation plate, not a patient image or diagnostic study. It labels cuff tendons, capsule, subacromial bursa, long-head biceps and nearby nerves, but it does not distinguish adhesive-capsulitis-specific rotator-interval, coracohumeral-ligament or axillary-recess capsular pathology. The leader labelled '상완골두' also ends on the lateral proximal humerus/greater-tuberosity region rather than the articular humeral head, and visible vessels are not identified. The exact Git blob is reused in three different shoulder contexts, so this usage should be revised or explicitly approved only as a shared general-orientation plate.",
+          "Figure 2: approve recommended only as a high-level AI educational reenactment. Active elevation, supine passive external rotation with a proximal stabilizing hand, and seated resisted external rotation are recognizable and support the article's separation of active movement, passive restriction and strength. It is not a standardized bilateral goniometric method: it does not show matched active/passive movement in the same plane, goniometer placement, identical bilateral setup, scapular substitution/end-feel, or whether pain versus mechanical resistance stopped the movement. The exact Git blob is also used in the 2026-10-10 cuff-imaging article, where the clinical interpretation differs.",
+          "Figure 3: revise recommended. The four management categories are legible and broadly consistent with the article, but this is a vertical list rather than a decision pathway. Add explicit priority/arrows: fever, hot joint or rapid deterioration to same-day assessment; trauma plus major objective weakness to tear evaluation; progressive neurologic deficit to prompt neurologic referral; then weigh global passive restriction, especially external-rotation loss, against OA and other causes, using radiographs or advanced imaging only when it helps exclude alternative pathology or changes management."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-06",
+        "checkedOn": "2026-12-13",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-25-shoulder-passive-rom",
+        "articleGitBlobSha": "9c34308f0e1a1d960fff580bbdf7c048baa9d443",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "srcAndHrefConfirmedForAllThree": true,
+          "articleBlobSha": "9c34308f0e1a1d960fff580bbdf7c048baa9d443"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 164174,
-            "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de"
+            "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+            "usedBy": [
+              "2026-09-25-shoulder-passive-rom"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+              "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-13"
           },
           {
             "path": "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 800,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 123256,
-            "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494"
+            "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+            "usedBy": [
+              "2026-09-25-shoulder-passive-rom"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-13"
           },
           {
             "path": "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 835,
+            "renderedWidth": 646,
+            "renderedHeight": 674,
             "bytes": 1723,
-            "gitBlobSha": "4a0857fe5c1b5734cf1b1440076f3f0b4a3a467d"
+            "gitBlobSha": "4a0857fe5c1b5734cf1b1440076f3f0b4a3a467d",
+            "usedBy": [
+              "2026-09-25-shoulder-passive-rom"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-13"
           }
         ],
         "duplicateGitBlobs": [
@@ -1583,9 +1621,9 @@
               "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
             ],
             "usageContexts": [
-              "2026-09-18-shoulder: persistent night pain/arm pain after rotator-cuff treatment",
+              "2026-09-18-shoulder: residual night/arm pain and shoulder-versus-cervical-neural differentiation",
               "2026-09-25-shoulder-passive-rom: adhesive-capsulitis hypothesis with persistent passive external-rotation loss",
-              "2026-10-10-cuff-imaging-weight: weighting MRI cuff-tear findings against symptoms and function"
+              "2026-10-10-cuff-imaging-weight: weighting cuff imaging against symptoms and function"
             ]
           },
           {
@@ -1595,12 +1633,13 @@
               "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
             ],
             "usageContexts": [
-              "2026-09-25-shoulder-passive-rom: separating active elevation, passive external rotation and resisted external rotation",
-              "2026-10-10-cuff-imaging-weight: separating passive restriction from resisted cuff weakness when weighting imaging"
+              "2026-09-25-shoulder-passive-rom: separating active movement, passive restriction and resisted strength",
+              "2026-10-10-cuff-imaging-weight: separating passive restriction from cuff weakness when interpreting MRI findings"
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-13"
     },
     {
       "id": "2026-10-06-patellar-load",
@@ -2730,14 +2769,14 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-06",
+      "previewDisplayed": "2026-12-13",
       "liveHttpsVerified": true,
       "duplicatePaths": [
         "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
         "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
       ],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Realistic general shoulder anatomy, but not adhesive-capsulitis-specific; rotator interval/coracohumeral ligament/capsular contracture and axillary recess are not distinguished, and the blob is reused across three contexts."
+      "issueSummary": "Useful shared AI shoulder orientation, but not adhesive-capsulitis-specific; the humeral-head leader points to the lateral proximal humerus/greater-tuberosity region, disease-specific capsule/rotator-interval/CHL/axillary-recess features are absent, visible vessels are unlabeled, and the exact blob is reused across three shoulder contexts."
     },
     {
       "path": "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
@@ -2746,11 +2785,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-06",
+      "previewDisplayed": "2026-12-13",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Accurate categories but no true conditional order, arrows or priority for infection, trauma, neurologic deficit and passive-restriction branches."
+      "issueSummary": "Legible categories but no true condition-to-action order, arrows or priority for infection, trauma-related weakness, neurologic deficit and global passive-restriction branches."
     },
     {
       "path": "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
@@ -2759,13 +2798,13 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-06",
+      "previewDisplayed": "2026-12-13",
       "liveHttpsVerified": true,
       "duplicatePaths": [
         "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
       ],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent active/passive/resisted overview; retain AI-reenactment and standardized bilateral/goniometric-measurement caveats."
+      "issueSummary": "Clinically coherent active/passive/resisted overview; approval is recommended only as an AI educational reenactment, not standardized bilateral goniometry, because matched planes, measurement, substitution/end-feel and stopping reason are not shown."
     },
     {
       "path": "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp",
@@ -9064,6 +9103,136 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current carpal-tunnel article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory, the 2024 AAOS CTS guideline, the 2026 Tinel meta-analysis and median palmar-cutaneous-branch anatomy. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Figure 1 needs a CTS-specific replacement because it mixes an unrelated radial-wrist panel and exactly duplicates that article's blob; Figure 2 needs a corrected sensory map and clearer test-method labeling; Figure 3 remains approve-recommended only. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-13",
+      "articleContext": "2026-09-25-shoulder-passive-rom",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+        "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+        "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg"
+      ],
+      "inventoryClassification": "current_inserted_article_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp": [
+            "2026-09-25-shoulder-passive-rom"
+          ],
+          "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp": [
+            "2026-09-25-shoulder-passive-rom"
+          ],
+          "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg": [
+            "2026-09-25-shoulder-passive-rom"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp": true,
+          "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp": true,
+          "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg": true
+        },
+        "articleGitBlobSha": "9c34308f0e1a1d960fff580bbdf7c048baa9d443"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+          "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+            "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+          "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
+          "gitBlobSha": "4a0857fe5c1b5734cf1b1440076f3f0b4a3a467d",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 164174,
+          "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "usedBy": [
+            "2026-09-25-shoulder-passive-rom"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+            "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "path": "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 123256,
+          "gitBlobSha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+          "usedBy": [
+            "2026-09-25-shoulder-passive-rom"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-13"
+        },
+        {
+          "path": "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 835,
+          "renderedWidth": 646,
+          "renderedHeight": 674,
+          "bytes": 1723,
+          "gitBlobSha": "4a0857fe5c1b5734cf1b1440076f3f0b4a3a467d",
+          "usedBy": [
+            "2026-09-25-shoulder-passive-rom"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-13"
+        }
+      ],
+      "evidenceSources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12231400/",
+        "https://pubmed.ncbi.nlm.nih.gov/40602400/",
+        "https://pubmed.ncbi.nlm.nih.gov/41581632/",
+        "https://pubmed.ncbi.nlm.nih.gov/40241075/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "approve_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The three current adhesive-capsulitis article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory, and current frozen-shoulder diagnostic and imaging guidance. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Figure 1 requires correction or explicit approval only as shared general orientation; Figure 2 remains approve-recommended only as a non-standardized AI overview; Figure 3 needs true prioritized condition-to-action branching. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
