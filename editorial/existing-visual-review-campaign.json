@@ -1973,38 +1973,80 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-11",
+      "lastReviewBatchAt": "2026-12-14",
       "preliminaryRecommendation": {
-        "figure1": "revise_recommended",
+        "figure1": "approve_recommended",
         "figure2": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: this AI-generated 3D plate is useful for general right-lateral orientation of the masseter, temporalis, condyle, articular disc/capsule, parotid gland, facial nerve and facial artery, and the article correctly labels it as location-only rather than a needling route. However, the large-panel Korean label '관절궁' points to the zygomatic arch and should be corrected to 관골궁/광대활. For a TMD myalgia/opening-limitation context, the plate also omits the lateral-pterygoid/disc relationship, auriculotemporal nerve and maxillary-artery/deep vascular boundary. Revise before treating it as a structure-specific or safety-complete anatomy figure. The exact Git blob is reused in the 2026-10-08 TMD article, so both contexts require the same user disposition.",
-          "Figure 2: the sequence correctly separates pain-free opening from maximum opening, checks deviation/noise/open and closed lock, asks whether masseter/temporalis and TMJ provocation reproduces familiar pain, and ends with red-flag referral. Revise recommended because the palpation and measurement panels are symbolic rather than an actual patient/examiner posture with clear hand/ruler placement, and the 800×1120 SVG uses a 14 px minimum source font that scales to about 5.6 px at 320 px inline mobile width. Preserve the clinical sequence but rebuild as mobile-readable stacked panels with explicit posture, hand placement and inter-incisal measurement landmarks."
+          "Figure 1: approve recommended only as a shared AI-generated general-orientation plate, not as a patient image, diagnostic study or procedural safety map. Fresh inspection shows the large-panel label is correctly '관골궁'; the earlier campaign note that read it as '관절궁' was inaccurate and is superseded. The right-lateral view and insets plausibly distinguish temporalis, masseter, condyle, disc, capsule, parotid gland, facial nerve and facial artery. However, the lateral-pterygoid/disc relationship, auriculotemporal nerve and deep maxillary-artery variability are not shown, so the explicit non-needling limitation must remain. The exact blob is reused in the 2026-10-08 TMD article, whose chewing-function context needs separate user review.",
+          "Figure 2: revise recommended. The sequence is clinically coherent with bDC/DC-TMD principles: separate muscle, joint and mimicking pain; measure pain-free and maximum opening; assess deviation/noise/lock; reproduce familiar pain over masseter/temporalis and TMJ; then screen red flags. But it is a symbolic infographic rather than a demonstrated patient/examiner technique. It does not show the maxillary/mandibular incisor landmarks, zero-based ruler placement, examiner hand position or palpation force/time. Its 800×1120 portrait layout and small source text become difficult to read at narrow mobile inline widths. Preserve the sequence but rebuild as mobile-readable stacked panels with explicit measurement and hand-position landmarks.",
+          "Uninserted candidate Figure 3: exclude/archive recommended, not approval. This 800×1120 legacy differential SVG is not referenced by any of the 32 current article bodies and is superseded by the current 3D orientation and examination-sequence figures. It has useful familiar-pain and red-flag concepts, but duplicates the article's logic, mixes Korean and English, and its deep lateral-pterygoid safety panel is only schematic. The final dark-blue panel contains very low-contrast small text, making the non-procedural safety warning especially hard to read. Keep it out of the live article unless rebuilt; it remains pending explicit user exclusion."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-11",
+        "checkedOn": "2026-12-14",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-24-tmd-myalgia-opening",
+        "articleGitBlobSha": "a73242369884db3f4d406a8b44424b16b4ef6135",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "srcAndHrefConfirmedForCurrentTwo": true,
+          "articleBlobSha": "a73242369884db3f4d406a8b44424b16b4ef6135"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 194796,
-            "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2"
+            "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+            "usedBy": [
+              "2026-09-24-tmd-myalgia-opening"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-14"
           },
           {
             "path": "assets/briefs/2026-09-24-tmd-exam-sequence.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 1120,
+            "renderedWidth": 646,
+            "renderedHeight": 904,
             "bytes": 6159,
-            "gitBlobSha": "f6f55b2a082332f594c45e3021dfb6afd8f4c3b8"
+            "gitBlobSha": "f6f55b2a082332f594c45e3021dfb6afd8f4c3b8",
+            "usedBy": [
+              "2026-09-24-tmd-myalgia-opening"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-exam-sequence.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-14"
           }
         ],
+        "uninsertedCandidate": {
+          "path": "assets/briefs/2026-09-24-tmd-differential.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1120,
+          "bytes": 7037,
+          "gitBlobSha": "966ff771fdf2d16624096936f95c6f552a65398d",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-differential.svg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-14"
+        },
         "duplicateGitBlobs": [
           {
             "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
@@ -2018,7 +2060,8 @@
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-14"
     },
     {
       "id": "2026-09-23-gtps-lateral-hip",
@@ -2711,12 +2754,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-19",
+      "previewDisplayed": "2026-12-14",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-24-tmd-myalgia-opening",
       "visualType": "clinical differential / examination map",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Legacy SVG displayed from the live GitHub Pages asset. It is not referenced by the current article body; the article now uses a 3D virtual-anatomy visual and examination sequence. The familiar-pain distinction between temporalis/masseter myalgia and TMJ arthralgia is directionally aligned with DC/TMD, and the red-flag section is useful. The 800x1120 page is text-heavy at mobile inline width, uses mixed Korean/English, and the deep lateral-pterygoid panel is only schematic—not procedural anatomy. Archive/exclude is recommended unless rebuilt with standardized DC/TMD wording and a clearer non-procedural safety label.",
+      "preliminaryVisualNotes": "Legacy uninserted Figure 3: exclude/archive recommended. It is referenced by none of the 32 current article bodies and is superseded by the current anatomy and examination figures. The familiar-pain and red-flag concepts are useful, but the deep lateral-pterygoid panel is schematic and the final safety text has very low contrast at mobile size. Keep out of the live article unless rebuilt; explicit user exclusion is still pending.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -2729,7 +2772,8 @@
         "renderedWidth": 800,
         "renderedHeight": 1120,
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-differential.svg"
-      }
+      },
+      "liveHttpsVerified": true
     },
     {
       "path": "assets/briefs/2026-09-24-tmd-exam-sequence.svg",
@@ -2738,12 +2782,14 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-11",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The familiar-pain, pain-free/max-opening, joint-lock/noise and red-flag sequence is clinically coherent, but the exam panels are symbolic rather than an actual patient/examiner posture with explicit hand/ruler landmarks. At 320 px inline mobile width, the SVG's 14 px minimum source font scales to about 5.6 px. Rebuild as mobile-readable stacked panels while preserving the sequence.",
+      "previewDisplayed": "2026-12-14",
+      "preliminaryVisualNotes": "Figure 2: revise recommended. The familiar-pain, pain-free/maximum-opening, lock/noise and red-flag sequence aligns with bDC/DC-TMD, but the panels are symbolic and omit actual examiner posture, hand placement, incisor/ruler landmarks and palpation force/time. The 800×1120 portrait layout becomes text-heavy at narrow mobile width. Rebuild as mobile-readable stacked technique panels.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-24-tmd-myalgia-opening"
-      ]
+      ],
+      "liveHttpsVerified": true,
+      "preliminaryRecommendation": "revise_recommended"
     },
     {
       "path": "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
@@ -2752,15 +2798,17 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-11",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. Useful AI-generated right-lateral orientation plate, but the '관절궁' label should be 관골궁/광대활; the plate omits the lateral-pterygoid/disc relationship, auriculotemporal nerve and maxillary-artery/deep vascular boundary. It is not a clinical image or a needling map. The exact Git blob is reused in the 2026-10-08 TMD article, so both contexts remain pending explicit user disposition.",
+      "previewDisplayed": "2026-12-14",
+      "preliminaryVisualNotes": "Figure 1: approve recommended only as a shared AI-generated general-orientation plate. Fresh inspection confirms the label is correctly '관골궁', superseding the earlier inaccurate '관절궁' note. The surface and joint orientation is plausible, but the lateral-pterygoid/disc relationship, auriculotemporal nerve and deep maxillary-artery variability are not shown; retain the non-patient, non-diagnostic and non-needling limitation. Exact Git blob reuse spans the 2026-09-24 and 2026-10-08 TMD contexts.",
       "duplicatePaths": [
         "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp"
       ],
       "usedBy": [
         "2026-09-24-tmd-myalgia-opening",
         "2026-10-08-tmd-chewing"
-      ]
+      ],
+      "liveHttpsVerified": true,
+      "preliminaryRecommendation": "approve_recommended"
     },
     {
       "path": "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
@@ -9233,6 +9281,125 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The three current adhesive-capsulitis article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory, and current frozen-shoulder diagnostic and imaging guidance. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Figure 1 requires correction or explicit approval only as shared general orientation; Figure 2 remains approve-recommended only as a non-standardized AI overview; Figure 3 needs true prioritized condition-to-action branching. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-14",
+      "articleContext": "2026-09-24-tmd-myalgia-opening",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+        "assets/briefs/2026-09-24-tmd-exam-sequence.svg",
+        "assets/briefs/2026-09-24-tmd-differential.svg"
+      ],
+      "inventoryClassification": "two_current_inserted_figures_plus_one_legacy_uninserted_candidate",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp": [
+            "2026-09-24-tmd-myalgia-opening"
+          ],
+          "assets/briefs/2026-09-24-tmd-exam-sequence.svg": [
+            "2026-09-24-tmd-myalgia-opening"
+          ],
+          "assets/briefs/2026-09-24-tmd-differential.svg": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp": true,
+          "assets/briefs/2026-09-24-tmd-exam-sequence.svg": true,
+          "assets/briefs/2026-09-24-tmd-differential.svg": false
+        },
+        "articleGitBlobSha": "a73242369884db3f4d406a8b44424b16b4ef6135"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+          "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-24-tmd-exam-sequence.svg",
+          "gitBlobSha": "f6f55b2a082332f594c45e3021dfb6afd8f4c3b8",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-24-tmd-differential.svg",
+          "gitBlobSha": "966ff771fdf2d16624096936f95c6f552a65398d",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 194796,
+          "gitBlobSha": "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+          "usedBy": [
+            "2026-09-24-tmd-myalgia-opening"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-14"
+        },
+        {
+          "path": "assets/briefs/2026-09-24-tmd-exam-sequence.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1120,
+          "renderedWidth": 646,
+          "renderedHeight": 904,
+          "bytes": 6159,
+          "gitBlobSha": "f6f55b2a082332f594c45e3021dfb6afd8f4c3b8",
+          "usedBy": [
+            "2026-09-24-tmd-myalgia-opening"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-exam-sequence.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-14"
+        },
+        {
+          "path": "assets/briefs/2026-09-24-tmd-differential.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1120,
+          "bytes": 7037,
+          "gitBlobSha": "966ff771fdf2d16624096936f95c6f552a65398d",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-differential.svg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-14"
+        }
+      ],
+      "evidenceSources": [
+        "https://journals.sagepub.com/doi/10.1177/20501684261442675",
+        "https://www.nih.gov/node/21206",
+        "https://pubmed.ncbi.nlm.nih.gov/9720090/",
+        "https://pubmed.ncbi.nlm.nih.gov/41615306/"
+      ],
+      "recommendations": {
+        "figure1": "approve_recommended",
+        "figure2": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Two current TMD article originals and one associated legacy uninserted candidate were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the live 119-file asset directory, bDC/DC-TMD examination guidance, and deep TMJ neurovascular anatomy. All three reviewStatus values remain pending_user_review and all userApproval values remain null. The earlier '관절궁' concern was corrected because the actual unchanged image says '관골궁'. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
