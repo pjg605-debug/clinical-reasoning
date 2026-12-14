@@ -2075,38 +2075,82 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-12",
+      "lastReviewBatchAt": "2026-12-15",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated 3D plate is useful as a broad orientation aid and its lateral inset identifies the gluteus medius/minimus tendons, a bursal layer and the greater trochanter. However, most of the plate is an anterior hip-joint/femoral neurovascular view rather than a GTPS-specific lateral view, and the two views are not explicitly oriented. It collapses the complex trochanteric bursal anatomy into one generic '점액낭' and omits the iliotibial band/fascia lata, facet-specific gluteal insertions and the superior gluteal nerve course, so it is not a complete lateral safety map. Revise or explicitly approve only as a general multi-view orientation plate. The exact Git blob is reused in the 2026-10-04 hip-OA/activity article, so both contexts require disposition.",
-          "Figure 2: the sequence appropriately combines greater-trochanter palpation, 30-second single-leg stance, resisted abduction/external derotation, hip ROM/FABER-FADIR, lumbar-neurologic screening and repeatable functional outcomes, and it correctly warns against diagnosing from one test. Revise recommended because external derotation and FABER/FADIR are represented by generic stick-limb arrows rather than an actual patient/examiner posture with hand position, force direction and sidedness. The 800×980 SVG uses a 12 px minimum source font, which scales to about 4.8 px at 320 px inline mobile width. Preserve the clinical sequence and action criteria, but rebuild as mobile-readable stacked panels with real examination positions."
+          "Figure 1: revise recommended. The AI-generated plate is visually clear and the small lateral inset broadly identifies the gluteus medius/minimus tendons, a bursal layer and the greater trochanter. However, most of the canvas is an anterior hip-joint/femoral neurovascular view (femoral nerve, artery, vein and iliopsoas), not the lateral peritrochanteric compartment that explains GTPS. The two views are not explicitly oriented, the multiple facet-specific tendon insertions and bursae are collapsed into generic labels, and the iliotibial band/fascia lata and superior-gluteal-nerve course are absent. Rebuild as an explicitly oriented lateral, layered GTPS plate; retain the AI-generated/non-patient/non-diagnostic/non-needling disclaimer. The exact blob is reused under a different path in the 2026-10-04 hip-OA/activity article, so that context needs separate user disposition.",
+          "Figure 2: revise recommended. The sequence appropriately combines greater-trochanter palpation, 30-second single-leg stance, resisted abduction/external derotation, hip ROM/FABER-FADIR, lumbar-neurologic screening and repeatable functional outcomes, and correctly avoids single-test confirmation. But the drawings are symbolic: external derotation and FABER/FADIR do not show a real patient/examiner posture, hip/knee angles, stabilizing hand, resistance direction, tested side or familiar-pain endpoint. At 320 px inline width, its 12 px source text scales to about 4.8 px. Preserve the clinical bundle and action branches, but rebuild as mobile-readable stacked technique panels with actual posture and hand placement.",
+          "Legacy uninserted Figure 3: exclude/archive recommended, not approval. It correctly communicates that the peritrochanteric region has layers, distinguishes lateral/inguinal/radiating pain patterns and explains why side-lying compression may be reduced with knee support. However, it is referenced by none of the 32 current article bodies, duplicates concepts already covered by the current figures and article, and its simplified tendon/bursa/IT-band drawing is not realistic depth anatomy or a procedural safety map. Keep it out of the live article unless rebuilt and revalidated; explicit user exclusion remains pending."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-12",
+        "checkedOn": "2026-12-15",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-23-gtps-lateral-hip",
+        "articleGitBlobSha": "62527aabab4072ccf447b576ac25020b2becdc4c",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "srcAndHrefConfirmedForCurrentTwo": true,
+          "articleBlobSha": "62527aabab4072ccf447b576ac25020b2becdc4c"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 160430,
-            "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5"
+            "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+            "usedBy": [
+              "2026-09-23-gtps-lateral-hip"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-04-hip-activity-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-15"
           },
           {
             "path": "assets/briefs/2026-09-23-gtps-exam-sequence.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 980,
+            "renderedWidth": 646,
+            "renderedHeight": 791,
             "bytes": 6632,
-            "gitBlobSha": "9340b478b93d094ebdbd430a4d392b0d1e240d6a"
+            "gitBlobSha": "9340b478b93d094ebdbd430a4d392b0d1e240d6a",
+            "usedBy": [
+              "2026-09-23-gtps-lateral-hip"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-exam-sequence.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-15"
           }
         ],
+        "uninsertedCandidate": {
+          "path": "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 920,
+          "renderedWidth": 800,
+          "renderedHeight": 920,
+          "bytes": 5906,
+          "gitBlobSha": "d8814b3967531957917c5b077b8482957ae41d7b",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-anatomy-painmap.svg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-15"
+        },
         "duplicateGitBlobs": [
           {
             "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
@@ -2115,12 +2159,13 @@
               "assets/briefs/2026-10-04-hip-activity-anatomy.webp"
             ],
             "usageContexts": [
-              "2026-09-23-gtps-lateral-hip: persistent lateral-hip pain with side-lying and abductor loading",
-              "2026-10-04-hip-activity: hip osteoarthritis and the gap between clinic exercise and real-world walking activity"
+              "2026-09-23-gtps-lateral-hip: persistent side-lying, stair and single-leg-standing lateral hip pain",
+              "2026-10-04-hip-activity: hip-OA activity and walking-function context"
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-15"
     },
     {
       "id": "2026-09-22-walking-leg-pain-stenosis",
@@ -2696,12 +2741,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-19",
+      "previewDisplayed": "2026-12-15",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-23-gtps-lateral-hip",
       "visualType": "schematic anatomy / pain-pattern map",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Legacy SVG displayed from the live GitHub Pages asset. It is not referenced by the current article body; the article now uses a 3D virtual-anatomy visual and examination sequence. The layered message (gluteus medius/minimus tendons, bursa and IT band, not one tender point) is clinically appropriate, and the non-needling warning is appropriate. However, the simplified lateral-hip drawing is not realistic depth anatomy and its tendon/bursa relationships should not be used for procedural safety. Archive/exclude is recommended unless rebuilt and revalidated.",
+      "preliminaryVisualNotes": "Legacy uninserted Figure 3: exclude/archive recommended, not approval. It correctly communicates that the peritrochanteric region has layers, distinguishes lateral/inguinal/radiating pain patterns and explains why side-lying compression may be reduced with knee support. However, it is referenced by none of the 32 current article bodies, duplicates concepts already covered by the current figures and article, and its simplified tendon/bursa/IT-band drawing is not realistic depth anatomy or a procedural safety map. Keep it out of the live article unless rebuilt and revalidated; explicit user exclusion remains pending.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -2709,12 +2754,16 @@
         "assets/briefs/2026-09-23-gtps-exam-sequence.svg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-19",
+        "checkedOn": "2026-12-15",
         "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 920,
         "renderedWidth": 800,
         "renderedHeight": 920,
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-anatomy-painmap.svg"
-      }
+      },
+      "liveHttpsVerified": true,
+      "usedByExactPath": []
     },
     {
       "path": "assets/briefs/2026-09-23-gtps-exam-sequence.svg",
@@ -2723,10 +2772,15 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-12",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The clinical bundle and result-dependent actions are coherent, but the external-derotation and FABER/FADIR panels are symbolic rather than real examination postures with explicit hand position, force direction and sidedness. At 320 px inline mobile width, the SVG's 12 px minimum source font scales to about 4.8 px. Preserve the content but rebuild as mobile-readable stacked technique panels.",
+      "previewDisplayed": "2026-12-15",
+      "preliminaryVisualNotes": "Figure 2: revise recommended. The sequence appropriately combines greater-trochanter palpation, 30-second single-leg stance, resisted abduction/external derotation, hip ROM/FABER-FADIR, lumbar-neurologic screening and repeatable functional outcomes, and correctly avoids single-test confirmation. But the drawings are symbolic: external derotation and FABER/FADIR do not show a real patient/examiner posture, hip/knee angles, stabilizing hand, resistance direction, tested side or familiar-pain endpoint. At 320 px inline width, its 12 px source text scales to about 4.8 px. Preserve the clinical bundle and action branches, but rebuild as mobile-readable stacked technique panels with actual posture and hand placement.",
       "duplicatePaths": [],
       "usedBy": [
+        "2026-09-23-gtps-lateral-hip"
+      ],
+      "preliminaryRecommendation": "revise_recommended",
+      "liveHttpsVerified": true,
+      "usedByExactPath": [
         "2026-09-23-gtps-lateral-hip"
       ]
     },
@@ -2737,13 +2791,21 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-12",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. The lateral inset is useful for gluteus medius/minimus tendon and greater-trochanter orientation, but most of the image is an unlabeled-orientation anterior joint/femoral neurovascular view. It simplifies multiple trochanteric bursae to one generic bursa and omits the IT band/fascia lata, facet-specific tendon insertions and superior gluteal nerve course. It is an AI educational plate, not a patient image, cadaver photograph or complete needling-safety map. Exact Git-blob reuse with the 2026-10-04 hip-OA/activity article remains pending joint disposition.",
+      "previewDisplayed": "2026-12-15",
+      "preliminaryVisualNotes": "Figure 1: revise recommended. The AI-generated plate is visually clear and the small lateral inset broadly identifies the gluteus medius/minimus tendons, a bursal layer and the greater trochanter. However, most of the canvas is an anterior hip-joint/femoral neurovascular view (femoral nerve, artery, vein and iliopsoas), not the lateral peritrochanteric compartment that explains GTPS. The two views are not explicitly oriented, the multiple facet-specific tendon insertions and bursae are collapsed into generic labels, and the iliotibial band/fascia lata and superior-gluteal-nerve course are absent. Rebuild as an explicitly oriented lateral, layered GTPS plate; retain the AI-generated/non-patient/non-diagnostic/non-needling disclaimer. The exact blob is reused under a different path in the 2026-10-04 hip-OA/activity article, so that context needs separate user disposition.",
       "duplicatePaths": [
         "assets/briefs/2026-10-04-hip-activity-anatomy.webp"
       ],
       "usedBy": [
         "2026-09-23-gtps-lateral-hip",
+        "2026-10-04-hip-activity"
+      ],
+      "preliminaryRecommendation": "revise_recommended",
+      "liveHttpsVerified": true,
+      "usedByExactPath": [
+        "2026-09-23-gtps-lateral-hip"
+      ],
+      "duplicateBlobUsageContexts": [
         "2026-10-04-hip-activity"
       ]
     },
@@ -9400,6 +9462,130 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Two current TMD article originals and one associated legacy uninserted candidate were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the live 119-file asset directory, bDC/DC-TMD examination guidance, and deep TMJ neurovascular anatomy. All three reviewStatus values remain pending_user_review and all userApproval values remain null. The earlier '관절궁' concern was corrected because the actual unchanged image says '관골궁'. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-15",
+      "articleContext": "2026-09-23-gtps-lateral-hip",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+        "assets/briefs/2026-09-23-gtps-exam-sequence.svg",
+        "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg"
+      ],
+      "inventoryClassification": "two_current_inserted_figures_plus_one_legacy_uninserted_candidate",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp": [
+            "2026-09-23-gtps-lateral-hip"
+          ],
+          "assets/briefs/2026-09-23-gtps-exam-sequence.svg": [
+            "2026-09-23-gtps-lateral-hip"
+          ],
+          "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp": true,
+          "assets/briefs/2026-09-23-gtps-exam-sequence.svg": true,
+          "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg": false
+        },
+        "articleGitBlobSha": "62527aabab4072ccf447b576ac25020b2becdc4c"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+          "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-04-hip-activity-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-10-04-hip-activity"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-23-gtps-exam-sequence.svg",
+          "gitBlobSha": "9340b478b93d094ebdbd430a4d392b0d1e240d6a",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg",
+          "gitBlobSha": "d8814b3967531957917c5b077b8482957ae41d7b",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 160430,
+          "gitBlobSha": "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+          "usedBy": [
+            "2026-09-23-gtps-lateral-hip"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-04-hip-activity-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "path": "assets/briefs/2026-09-23-gtps-exam-sequence.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 980,
+          "renderedWidth": 646,
+          "renderedHeight": 791,
+          "bytes": 6632,
+          "gitBlobSha": "9340b478b93d094ebdbd430a4d392b0d1e240d6a",
+          "usedBy": [
+            "2026-09-23-gtps-lateral-hip"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-exam-sequence.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-15"
+        },
+        {
+          "path": "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 920,
+          "renderedWidth": 800,
+          "renderedHeight": 920,
+          "bytes": 5906,
+          "gitBlobSha": "d8814b3967531957917c5b077b8482957ae41d7b",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-anatomy-painmap.svg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-15"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37561820/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234389/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8298339/",
+        "https://pubmed.ncbi.nlm.nih.gov/23822627/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Two current GTPS article originals and one associated legacy uninserted candidate were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the live 119-file asset directory, GTPS test-cluster evidence and peritrochanteric anatomy. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
