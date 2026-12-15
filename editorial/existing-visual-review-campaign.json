@@ -2180,46 +2180,101 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-13",
+      "lastReviewBatchAt": "2026-12-16",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "figure3": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated 3D plate is a useful general orientation to lumbar vertebral bodies/discs, the spinal canal, cauda equina, exiting nerve roots, ligamentum flavum, facet joints and posterior paraspinal muscle. Revise recommended because it is not stenosis-specific: it does not show the dural sac/epidural space, central versus lateral-recess/foraminal narrowing, level-specific neural compression or the extension/flexion-dependent change relevant to neurogenic claudication. It must remain a general educational model rather than a patient image, diagnostic scan or needling-safety map. The exact Git blob is reused in the 2026-09-30 and 2026-10-09 low-back-pain articles, so all three contexts require the same user disposition.",
-          "Figure 2: the content is clinically coherent and appropriately states that the corridor walk is a repeatable functional outcome rather than a stand-alone diagnostic test. It separates back and leg symptoms, standardizes walking conditions, records first-symptom time/distance and recovery, compares standing rest with sitting/flexion, and prompts post-walk neurologic recheck. Revise recommended because it lacks explicit stop/assist criteria for progressive weakness, unsafe gait, cardiopulmonary symptoms or fall risk, and the 1200×850 SVG uses a 14 px minimum source font that scales to about 3.7 px at 320 px inline mobile width. Preserve the sequence but rebuild as mobile-readable stacked panels with safety-stop criteria.",
-          "Figure 3: the decision message accurately separates low-certainty short-term pain/function signals from the absence of clear walking-distance benefit in the 2026 network meta-analysis, and it does not present acupuncture as definitively superior. Revise recommended because the exact effect-size and certainty text is too small for the intended inline/mobile use: the 1200×650 SVG uses a 15 px minimum source font, about 4.0 px at 320 px width. Rebuild as mobile-readable cards, retain the substantial-uncertainty caveat, and keep walking distance as an independent outcome."
+          "Figure 1: the AI-generated 3D plate gives a clear general L3-S1 orientation, but the cauda equina is rendered as oversized bead-like nodules rather than fine root fascicles and the image does not show the dural sac/epidural space, central versus lateral-recess/foraminal narrowing, level-specific compression, or flexion/extension-dependent change relevant to neurogenic claudication. Revise recommended. It must remain a general educational model rather than a patient image, diagnostic scan or needling-safety/depth map. The exact Git blob is reused in the 2026-09-30 and 2026-10-09 low-back-pain articles, so all three contexts require a consistent user disposition.",
+          "Figure 2: the repeatable walking-outcome sequence is clinically coherent and explicitly not a stand-alone diagnostic test. It separates back and leg symptoms, standardizes conditions, records first-symptom time/distance and recovery, compares standing rest with sitting/flexion, and prompts a post-walk neurologic recheck. Revise recommended because it lacks explicit stop/assist criteria for progressive weakness or foot drop, unsafe gait/fall risk, and cardiopulmonary warning symptoms. The four horizontal cards also make the smallest text too small at phone-width inline display; rebuild as mobile-readable stacked panels.",
+          "Figure 3: the effect estimates are correctly copied from the 2026 network meta-analysis: acupuncture versus placebo short-term pain MD -10.02 and function MD -14.39, both low-certainty, while no intervention clearly improved walking distance and all estimates had substantial uncertainty. Revise recommended because the 1200×650 SVG places the exact effect-size/certainty text in small type at phone width. Rebuild as mobile-readable cards, retain the substantial-uncertainty/inconclusive caveat, and keep walking distance as an independent outcome.",
+          "Legacy uninserted candidate: the differential distinguishes neurogenic claudication, radicular pain, vascular claudication and hip/peripheral musculoskeletal patterns and includes progressive weakness, saddle sensory change and bladder/bowel escalation. It is not referenced by any of the 32 current article bodies. Exclude/archive recommended unless rebuilt as a mobile-first decision aid; its four-column text and simplified symptom silhouette are too dense to identify a condition safely on a phone."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-13",
+        "checkedOn": "2026-12-16",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-22-walking-leg-pain-stenosis",
+        "articleGitBlobSha": "d8baaa243e1b65b68f5b388a77f235c7cfcf0ffe",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "srcAndHrefConfirmedForAllThree": true,
+          "legacyCandidateReferenced": false,
+          "articleBlobSha": "d8baaa243e1b65b68f5b388a77f235c7cfcf0ffe"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "directLiveOriginalRenderedWidth": 1000,
+            "directLiveOriginalRenderedHeight": 667,
             "bytes": 200650,
-            "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1"
+            "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1",
+            "usedBy": [
+              "2026-09-22-walking-leg-pain-stenosis"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+              "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-16"
           },
           {
             "path": "assets/briefs/2026-09-22-lss-walk-test.svg",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 850,
+            "directLiveOriginalRenderedWidth": 1200,
+            "directLiveOriginalRenderedHeight": 850,
             "bytes": 7274,
-            "gitBlobSha": "0a3ee86b5f6651671a9a0f02aa4003c9f987dd2b"
+            "gitBlobSha": "0a3ee86b5f6651671a9a0f02aa4003c9f987dd2b",
+            "usedBy": [
+              "2026-09-22-walking-leg-pain-stenosis"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-walk-test.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-16"
           },
           {
             "path": "assets/briefs/2026-09-22-lss-outcomes.svg",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 650,
+            "directLiveOriginalRenderedWidth": 1200,
+            "directLiveOriginalRenderedHeight": 650,
             "bytes": 3951,
-            "gitBlobSha": "62f969f61df8017044a0a3c855ca5ede507ebe33"
+            "gitBlobSha": "62f969f61df8017044a0a3c855ca5ede507ebe33",
+            "usedBy": [
+              "2026-09-22-walking-leg-pain-stenosis"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-outcomes.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "path": "assets/briefs/2026-09-22-lss-painmap.svg",
+            "complete": true,
+            "naturalWidth": 1200,
+            "naturalHeight": 860,
+            "directLiveOriginalRenderedWidth": 1200,
+            "directLiveOriginalRenderedHeight": 860,
+            "bytes": 7133,
+            "gitBlobSha": "b51939c9f101eb26554b0d832a052b4d6f60c8a7",
+            "usedBy": [],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-painmap.svg",
+            "renderedBlank": false,
+            "inventoryRole": "legacy_uninserted_candidate",
+            "checkedOn": "2026-12-16"
           }
         ],
         "duplicateGitBlobs": [
@@ -2237,7 +2292,8 @@
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-16"
     },
     {
       "id": "2026-09-21-acute-neck-arm-tingling",
@@ -2666,8 +2722,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-13",
-      "preliminaryVisualNotes": "Figure 3: revise recommended. It accurately separates low-certainty short-term pain/function signals from the absence of clear walking-distance improvement, but the 1200×650 SVG's 15 px minimum source font scales to about 4.0 px at 320 px mobile width. Rebuild as mobile-readable cards and retain the substantial-uncertainty caveat.",
+      "previewDisplayed": "2026-12-16",
+      "preliminaryVisualNotes": "Figure 3: revise recommended after direct original-size review on 2026-12-16. The 2026 NMA effect sizes and low-certainty/no-clear-walking-distance-benefit message match the primary abstract, but the exact estimates and certainty caveat are too small at phone-width inline display. Rebuild as mobile-readable cards and retain the substantial-uncertainty/inconclusive caveat.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-22-walking-leg-pain-stenosis"
@@ -2680,12 +2736,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-19",
+      "previewDisplayed": "2026-12-16",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-22-walking-leg-pain-stenosis",
       "visualType": "clinical differential / claudication map",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Legacy SVG displayed from the live GitHub Pages asset. It is not referenced by the current article body; the article now uses virtual anatomy, a walk-test sequence and outcomes visual. Its walking/standing versus sitting/flexion distinction and vascular differential are clinically useful, but the four-column layout is crowded at mobile width and the symptom silhouettes are too simplified to identify disease. Archive/exclude is recommended unless rebuilt as a mobile-first decision aid with explicit pulse/vascular and cauda-equina escalation wording.",
+      "preliminaryVisualNotes": "Legacy uninserted candidate: exclude/archive recommended after direct original-size review on 2026-12-16. Its four-way differential and red-flag escalation are useful, but it is not referenced by any current article body, the four-column text is dense on mobile, and the simplified symptom silhouette cannot identify a condition. Rebuild mobile-first before any future insertion.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -2694,11 +2750,14 @@
         "assets/briefs/2026-09-22-lss-outcomes.svg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-19",
+        "checkedOn": "2026-12-16",
         "complete": true,
-        "renderedWidth": 1200,
-        "renderedHeight": 860,
-        "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-painmap.svg"
+        "naturalWidth": 1200,
+        "naturalHeight": 860,
+        "directLiveOriginalRenderedWidth": 1200,
+        "directLiveOriginalRenderedHeight": 860,
+        "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-painmap.svg",
+        "renderedBlank": false
       }
     },
     {
@@ -2708,8 +2767,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-13",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The repeatable walking-outcome sequence is clinically coherent and explicitly non-diagnostic, but it needs explicit stop/assist criteria for progressive weakness, unsafe gait, cardiopulmonary symptoms and fall risk. At 320 px inline mobile width, the SVG's 14 px minimum source font scales to about 3.7 px. Rebuild as mobile-readable stacked panels.",
+      "previewDisplayed": "2026-12-16",
+      "preliminaryVisualNotes": "Figure 2: revise recommended after direct original-size review on 2026-12-16. The repeatable walking-outcome sequence is clinically coherent and explicitly non-diagnostic, but it needs explicit stop/assist criteria for progressive weakness or foot drop, unsafe gait/fall risk and cardiopulmonary warning symptoms. Rebuild the four horizontal cards as mobile-readable stacked panels.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-22-walking-leg-pain-stenosis"
@@ -2722,8 +2781,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-13",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. Useful AI-generated general lumbar orientation, but it is not LSS-specific and does not show the dural sac/epidural space, central/lateral-recess/foraminal narrowing, level-specific compression or extension/flexion-dependent change. It is not a patient image, diagnostic scan or needling-safety map. Exact Git-blob reuse with the 2026-09-30 and 2026-10-09 low-back-pain articles remains pending joint disposition.",
+      "previewDisplayed": "2026-12-16",
+      "preliminaryVisualNotes": "Figure 1: revise recommended after direct original-size review on 2026-12-16. The AI-generated plate is a useful general L3-S1 orientation, but it is not stenosis-specific; the cauda equina is bead-like and it omits the dural sac/epidural space, compartment-specific narrowing, level-specific compression and dynamic flexion/extension context. It is not a patient image, diagnostic scan or needling-safety/depth map. Exact Git-blob reuse with the 2026-09-30 and 2026-10-09 articles remains pending a consistent user disposition.",
       "duplicatePaths": [
         "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
         "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
@@ -9586,6 +9645,160 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Two current GTPS article originals and one associated legacy uninserted candidate were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the live 119-file asset directory, GTPS test-cluster evidence and peritrochanteric anatomy. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-16",
+      "articleContext": "2026-09-22-walking-leg-pain-stenosis",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+        "assets/briefs/2026-09-22-lss-walk-test.svg",
+        "assets/briefs/2026-09-22-lss-outcomes.svg",
+        "assets/briefs/2026-09-22-lss-painmap.svg"
+      ],
+      "inventoryClassification": "three_current_inserted_figures_plus_one_legacy_uninserted_candidate",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp": [
+            "2026-09-22-walking-leg-pain-stenosis"
+          ],
+          "assets/briefs/2026-09-22-lss-walk-test.svg": [
+            "2026-09-22-walking-leg-pain-stenosis"
+          ],
+          "assets/briefs/2026-09-22-lss-outcomes.svg": [
+            "2026-09-22-walking-leg-pain-stenosis"
+          ],
+          "assets/briefs/2026-09-22-lss-painmap.svg": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp": true,
+          "assets/briefs/2026-09-22-lss-walk-test.svg": true,
+          "assets/briefs/2026-09-22-lss-outcomes.svg": true,
+          "assets/briefs/2026-09-22-lss-painmap.svg": false
+        },
+        "articleGitBlobSha": "d8baaa243e1b65b68f5b388a77f235c7cfcf0ffe"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+          "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+            "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-09-30-lbp-reweight",
+            "2026-10-09-acute-lbp-imaging"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-09-22-lss-walk-test.svg",
+          "gitBlobSha": "0a3ee86b5f6651671a9a0f02aa4003c9f987dd2b",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-22-lss-outcomes.svg",
+          "gitBlobSha": "62f969f61df8017044a0a3c855ca5ede507ebe33",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-22-lss-painmap.svg",
+          "gitBlobSha": "b51939c9f101eb26554b0d832a052b4d6f60c8a7",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "directLiveOriginalRenderedWidth": 1000,
+          "directLiveOriginalRenderedHeight": 667,
+          "bytes": 200650,
+          "gitBlobSha": "fb508718439455de29673d3d67f683f26c1bd4e1",
+          "usedBy": [
+            "2026-09-22-walking-leg-pain-stenosis"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+            "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "path": "assets/briefs/2026-09-22-lss-walk-test.svg",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 850,
+          "directLiveOriginalRenderedWidth": 1200,
+          "directLiveOriginalRenderedHeight": 850,
+          "bytes": 7274,
+          "gitBlobSha": "0a3ee86b5f6651671a9a0f02aa4003c9f987dd2b",
+          "usedBy": [
+            "2026-09-22-walking-leg-pain-stenosis"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-walk-test.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "path": "assets/briefs/2026-09-22-lss-outcomes.svg",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 650,
+          "directLiveOriginalRenderedWidth": 1200,
+          "directLiveOriginalRenderedHeight": 650,
+          "bytes": 3951,
+          "gitBlobSha": "62f969f61df8017044a0a3c855ca5ede507ebe33",
+          "usedBy": [
+            "2026-09-22-walking-leg-pain-stenosis"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-outcomes.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "path": "assets/briefs/2026-09-22-lss-painmap.svg",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 860,
+          "directLiveOriginalRenderedWidth": 1200,
+          "directLiveOriginalRenderedHeight": 860,
+          "bytes": 7133,
+          "gitBlobSha": "b51939c9f101eb26554b0d832a052b4d6f60c8a7",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-painmap.svg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-16"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41588546/",
+        "https://pubmed.ncbi.nlm.nih.gov/42099445/",
+        "https://pubmed.ncbi.nlm.nih.gov/33857615/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Three current lumbar-stenosis article originals and one associated legacy uninserted candidate were re-presented and checked at original size against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and the cited 2026 primary review abstracts. All four reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
