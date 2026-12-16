@@ -2307,40 +2307,85 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-14",
+      "lastReviewBatchAt": "2026-12-17",
       "preliminaryRecommendation": {
-        "figure1": "approve_recommended",
+        "figure1": "revise_recommended",
         "figure2": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: approve recommended only as an AI-generated general orientation plate. It clearly relates the C4–T1 vertebra/disc levels, spinal cord, exiting roots/brachial plexus, anterior and middle scalene region, vertebral artery, carotid artery, internal jugular vein and lung apex, and the caption explicitly says it is not a needling route. Conditions: retain the AI-educational label, do not present it as a patient image or diagnostic scan, and do not treat it as a complete safety map because the phrenic nerve, smaller neurovascular branches, fascial planes and individual anatomic variation are not shown. No needling depth or trajectory may be inferred.",
-          "Figure 2: revise recommended. Its core reasoning is appropriate: start with symptom distribution and neurologic screen, then interpret cervical ROM, Spurling and ULNT as a bundle rather than a single definitive test, and prioritize referral for progressive deficit. However, the drawings do not actually demonstrate examination technique. The Spurling panel omits the patient/examiner posture, sided extension/rotation/lateral flexion, hand placement and controlled axial load; the ULNT panel omits the ordered scapular/shoulder/elbow/forearm/wrist components and structural differentiation; the neuro screen uses abstract color bars rather than myotome/sensory/reflex landmarks. The 1200×760 SVG also uses a 15 px minimum source font, which scales to about 4.0 px at 320 px inline mobile width. Rebuild as mobile-readable stacked technique panels with real posture, hand placement, sidedness and a clear stop rule."
+          "Figure 1: revise recommended after direct original-size visual review. The AI-generated plate is a useful general orientation to C4-T1 vertebral/disc levels, spinal cord, roots/brachial plexus, anterior/middle scalenes, vertebral artery, carotid artery, internal jugular vein and lung apex. However, the title '주변 안전 구조' can overstate completeness: the view/side is not labelled and the phrenic nerve, subclavian vessels, smaller neural/vascular branches, fascial planes and individual variation are not shown. Keep the no-needling-route caption, relabel it as a partial orientation plate, and do not treat it as a patient image, diagnostic scan, complete safety map or source of needling depth/trajectory.",
+          "Figure 2: revise recommended. The bundle-first reasoning matches the 2026 review, but the four drawings are symbolic rather than actual examination technique. The Spurling panel does not show patient/examiner posture, tested side, controlled extension/rotation/lateral flexion, hand placement or which test variant is used; its two red bars can be mistaken for bilateral pressure. The ULNT panel omits the ordered scapular/shoulder/elbow/forearm/wrist components and structural differentiation. The neuro screen lacks C5-T1 myotome, sensory and reflex landmarks. At the live article's 646×409 rendering, the smallest explanatory text is already difficult to read. Rebuild as mobile-first stacked technique panels with a clear stop rule and retain the very-low-certainty caveat.",
+          "Legacy uninserted candidate: exclude/archive recommended unless rebuilt. Its local-neck-pain versus radicular-pain/radiculopathy distinction and escalation cues are directionally appropriate, but the C5-C8 leader lines are schematic rather than dermatome territories, the three-column layout is crowded, and the header/footer use dark text on dark blue backgrounds with very poor contrast even at the 1200×900 original size. It is not referenced by any of the 32 current article bodies."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-14",
+        "checkedOn": "2026-12-17",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-21-acute-neck-arm-tingling",
+        "articleGitBlobSha": "d6e7059696183a0235e953dfca13bad380b8fda2",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "srcAndHrefConfirmedForBothCurrentFigures": true,
+          "legacyCandidateReferenced": false,
+          "articleBlobSha": "d6e7059696183a0235e953dfca13bad380b8fda2"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 166766,
-            "gitBlobSha": "57f0a8f955ec0dc3478163788ffc7bec043c9c47"
+            "gitBlobSha": "57f0a8f955ec0dc3478163788ffc7bec043c9c47",
+            "usedBy": [
+              "2026-09-21-acute-neck-arm-tingling"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-17"
           },
           {
             "path": "assets/briefs/2026-09-21-neck-exam-sequence.svg",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 760,
+            "renderedWidth": 646,
+            "renderedHeight": 409,
             "bytes": 6009,
-            "gitBlobSha": "1b896797a3e1109a29032bd94eeb9fa08ea83c56"
+            "gitBlobSha": "1b896797a3e1109a29032bd94eeb9fa08ea83c56",
+            "usedBy": [
+              "2026-09-21-acute-neck-arm-tingling"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-exam-sequence.svg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "path": "assets/briefs/2026-09-21-neck-painmap.svg",
+            "complete": true,
+            "naturalWidth": 1200,
+            "naturalHeight": 900,
+            "directLiveOriginalRenderedWidth": 1200,
+            "directLiveOriginalRenderedHeight": 900,
+            "bytes": 6234,
+            "gitBlobSha": "5978160ee474a34cd1e8d203b0b941c227e5175d",
+            "usedBy": [],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-painmap.svg",
+            "renderedBlank": false,
+            "inventoryRole": "legacy_uninserted_candidate",
+            "checkedOn": "2026-12-17",
+            "accessibilityIssue": "dark-on-dark header and footer text has very low contrast"
           }
         ],
         "duplicateGitBlobs": []
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-17"
     },
     {
       "id": "2026-09-20-knee-oa-posterior-pain",
@@ -2667,8 +2712,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-14",
-      "preliminaryVisualNotes": "Figure 1: approve recommended only as an AI-generated general orientation plate. It clearly shows the major cervical root/plexus and large-vessel/lung-apex relationships, and the caption states that it is not a needling route. Retain that limitation: the phrenic nerve, smaller branches, fascial planes and individual variation are not shown, so it is not a patient image, diagnostic scan or complete needling-safety map.",
+      "previewDisplayed": "2026-12-17",
+      "preliminaryVisualNotes": "Figure 1: revise recommended after direct original-size review on 2026-12-17. Useful AI-generated partial C4-T1/plexus/large-vessel/lung-apex orientation, but the title overstates completeness and the side/view, phrenic nerve, subclavian vessels, smaller branches, fascial planes and individual variation are not shown. Keep the no-needling-route warning; it is not a patient image, diagnostic scan or complete safety/depth map.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-21-acute-neck-arm-tingling"
@@ -2681,8 +2726,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-14",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The test-bundle message is clinically appropriate, but the Spurling, ULNT and neurologic-screen panels are symbolic rather than actual examination postures with examiner hand placement, sidedness, ordered limb components and stop rules. At 320 px inline mobile width, the SVG's 15 px minimum source font scales to about 4.0 px. Rebuild as mobile-readable stacked technique panels.",
+      "previewDisplayed": "2026-12-17",
+      "preliminaryVisualNotes": "Figure 2: revise recommended after direct live article review on 2026-12-17. The bundle-first message is clinically appropriate, but Spurling, ULNT and neuro-screen drawings are symbolic rather than reproducible examination postures with side, hand placement, ordered components, an identified test variant and stop rules. The live 646×409 rendering makes small explanatory text difficult to read; rebuild as stacked mobile-first panels.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-21-acute-neck-arm-tingling"
@@ -2695,12 +2740,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-19",
+      "previewDisplayed": "2026-12-17",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-21-acute-neck-arm-tingling",
       "visualType": "clinical branching / pain-pattern map",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Legacy SVG displayed from the live GitHub Pages asset. It is not referenced by the current article body; the article now uses the virtual-anatomy and neck-exam-sequence visuals. The local-versus-radicular split, neurological red flags and warning that a single dermatome does not confirm a root are directionally appropriate, but C5-C8 leader lines are schematic rather than anatomical territories and the three-column text is dense at mobile inline width. Keep only as a historical candidate or revise before any reuse; do not treat pain distribution alone as diagnostic.",
+      "preliminaryVisualNotes": "Legacy uninserted candidate: exclude/archive recommended after direct original-size review on 2026-12-17. It is absent from all 32 current article bodies. The clinical split is directionally useful, but C5-C8 lines are schematic rather than dermatomes, the three-column layout is dense, and the header/footer use dark text on dark blue with very poor contrast even at original size.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -2708,11 +2753,15 @@
         "assets/briefs/2026-09-21-neck-exam-sequence.svg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-19",
+        "checkedOn": "2026-12-17",
         "complete": true,
-        "renderedWidth": 1200,
-        "renderedHeight": 900,
-        "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-painmap.svg"
+        "naturalWidth": 1200,
+        "naturalHeight": 900,
+        "directLiveOriginalRenderedWidth": 1200,
+        "directLiveOriginalRenderedHeight": 900,
+        "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-painmap.svg",
+        "renderedBlank": false,
+        "accessibilityIssue": "dark-on-dark header and footer text has very low contrast"
       }
     },
     {
@@ -9799,6 +9848,122 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Three current lumbar-stenosis article originals and one associated legacy uninserted candidate were re-presented and checked at original size against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and the cited 2026 primary review abstracts. All four reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-17",
+      "articleContext": "2026-09-21-acute-neck-arm-tingling",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
+        "assets/briefs/2026-09-21-neck-exam-sequence.svg",
+        "assets/briefs/2026-09-21-neck-painmap.svg"
+      ],
+      "inventoryClassification": "two_current_inserted_figures_plus_one_legacy_uninserted_candidate",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp": [
+            "2026-09-21-acute-neck-arm-tingling"
+          ],
+          "assets/briefs/2026-09-21-neck-exam-sequence.svg": [
+            "2026-09-21-acute-neck-arm-tingling"
+          ],
+          "assets/briefs/2026-09-21-neck-painmap.svg": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp": true,
+          "assets/briefs/2026-09-21-neck-exam-sequence.svg": true,
+          "assets/briefs/2026-09-21-neck-painmap.svg": false
+        },
+        "articleGitBlobSha": "d6e7059696183a0235e953dfca13bad380b8fda2"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
+          "gitBlobSha": "57f0a8f955ec0dc3478163788ffc7bec043c9c47",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-21-neck-exam-sequence.svg",
+          "gitBlobSha": "1b896797a3e1109a29032bd94eeb9fa08ea83c56",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-09-21-neck-painmap.svg",
+          "gitBlobSha": "5978160ee474a34cd1e8d203b0b941c227e5175d",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 166766,
+          "gitBlobSha": "57f0a8f955ec0dc3478163788ffc7bec043c9c47",
+          "usedBy": [
+            "2026-09-21-acute-neck-arm-tingling"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "path": "assets/briefs/2026-09-21-neck-exam-sequence.svg",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 760,
+          "renderedWidth": 646,
+          "renderedHeight": 409,
+          "bytes": 6009,
+          "gitBlobSha": "1b896797a3e1109a29032bd94eeb9fa08ea83c56",
+          "usedBy": [
+            "2026-09-21-acute-neck-arm-tingling"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-exam-sequence.svg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "path": "assets/briefs/2026-09-21-neck-painmap.svg",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 900,
+          "directLiveOriginalRenderedWidth": 1200,
+          "directLiveOriginalRenderedHeight": 900,
+          "bytes": 6234,
+          "gitBlobSha": "5978160ee474a34cd1e8d203b0b941c227e5175d",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-painmap.svg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-17",
+          "accessibilityIssue": "dark-on-dark header and footer text has very low contrast"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41572363/",
+        "https://pubmed.ncbi.nlm.nih.gov/41680685/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "uninsertedCandidate": "exclude_or_archive_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Two current acute-neck-pain article originals and one associated legacy uninserted candidate were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and the cited 2026 primary studies. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
