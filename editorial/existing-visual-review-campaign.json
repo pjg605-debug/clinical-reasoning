@@ -2399,36 +2399,67 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-15",
+      "lastReviewBatchAt": "2026-12-18",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
-        "figure2": "revise_recommended",
+        "figure2": "replace_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the AI-generated posterior-knee plate gives a useful general orientation and correctly warns that it is not a needling route. However, it is not a patient image or diagnostic study, does not show the common fibular nerve or anatomical variation, and its two-panel composition does not unambiguously communicate the superficial-to-deep tibial-nerve → popliteal-vein → popliteal-artery relationship. The exact Git blob is also reused in meniscus-root-rehabilitation and ACL-return contexts. Revise recommended before treating it as a content-specific anatomy or complete safety map.",
-          "Figure 2: revise/replace required. Its Foucher-sign panel and lower branch state that posterior fullness increases with knee flexion, which reverses the recognized finding: a Baker cyst is generally firm/more evident in extension and softens or decreases around 45° flexion. The Garrick panel also omits the complete resisted-internal-rotation/passive-external-rotation sequence and does not disclose that diagnostic accuracy has not been established. The DVT/PE red-flag branch is directionally useful, but these errors make the full sheet unsafe to approve unchanged."
+          "Figure 1: revise recommended after repeat inspection of the actual 1000×667 original and the 646×431 live rendering. The AI-generated posterior-knee plate is useful as a broad orientation and explicitly says it is not needling-route guidance. However, it is not a patient image or diagnostic study; it omits the common fibular nerve and anatomical variation, and the superficial-to-deep tibial-nerve → popliteal-vein → popliteal-artery relationship is not communicated unambiguously. The identical Git blob is reused under two other filenames for meniscus-root rehabilitation and ACL return-to-sport contexts, so all three usage contexts must be reviewed before any shared blob is accepted. Relabel as a partial orientation plate or rebuild before approval as anatomy/safety content.",
+          "Figure 2: replacement recommended. The first panel and its lower decision branch state that posterior fullness increases with knee flexion, reversing Foucher's sign: a Baker cyst is more tense/prominent in extension and softens or relaxes near 45° flexion. The Garrick panel shows only an inward-foot-rotation cue and omits the complete supine 90° hip/knee position with resisted internal rotation plus passive external rotation; it also omits that diagnostic accuracy/reliability is unestablished. The DVT/PE red-flag branch is directionally useful, but it does not make the sheet safe to approve unchanged."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-15",
+        "checkedOn": "2026-12-18",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-20-knee-oa-posterior-pain",
+        "articleGitBlobSha": "d7a8c1f2893879c849c6e5f9b0be8412f8a26b4b",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "srcAndHrefConfirmedForBothCurrentFigures": true,
+          "articleBlobSha": "d7a8c1f2893879c849c6e5f9b0be8412f8a26b4b"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 151992,
-            "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd"
+            "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+            "usedBy": [
+              "2026-09-20-knee-oa-posterior-pain"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+              "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+            ],
+            "duplicateUsageContexts": [
+              "2026-10-01-meniscus-root-rehab",
+              "2026-10-02-acl-return-control"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-18"
           },
           {
             "path": "assets/briefs/knee-exams-v4.jpg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 1131,
+            "renderedWidth": 646,
+            "renderedHeight": 913,
             "bytes": 159157,
-            "gitBlobSha": "45bade41fc25cf9ab6008a66f325d9074e10b819"
+            "gitBlobSha": "45bade41fc25cf9ab6008a66f325d9074e10b819",
+            "usedBy": [
+              "2026-09-20-knee-oa-posterior-pain"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/knee-exams-v4.jpg",
+            "renderedBlank": false,
+            "checkedOn": "2026-12-18"
           }
         ],
         "duplicateGitBlobs": [
@@ -2440,13 +2471,14 @@
               "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
             ],
             "usageContexts": [
-              "2026-09-20-knee-oa-posterior-pain: posterior-knee pain, Baker cyst/fluid, popliteus and neurovascular safety",
-              "2026-10-01-meniscus-root-rehab: medial meniscus posterior-root repair and rehabilitation",
-              "2026-10-02-acl-return-control: ACL reconstruction and return-to-change-of-direction control"
+              "2026-09-20-knee-oa-posterior-pain",
+              "2026-10-01-meniscus-root-rehab",
+              "2026-10-02-acl-return-control"
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-18"
     },
     {
       "id": "2026-09-19-lateral-elbow",
@@ -2692,15 +2724,17 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-15",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. The AI-generated plate is acceptable only as a general posterior-knee orientation with the existing no-needling warning. It is not a patient image or diagnostic study; it omits the common fibular nerve and anatomical variation, and the superficial-to-deep neurovascular relationship is not unambiguous. The exact Git blob is reused across three different knee contexts.",
+      "previewDisplayed": "2026-12-18",
+      "preliminaryVisualNotes": "Figure 1: revise recommended after repeat inspection of the actual 1000×667 original and the 646×431 live rendering. The AI-generated posterior-knee plate is useful as a broad orientation and explicitly says it is not needling-route guidance. However, it is not a patient image or diagnostic study; it omits the common fibular nerve and anatomical variation, and the superficial-to-deep tibial-nerve → popliteal-vein → popliteal-artery relationship is not communicated unambiguously. The identical Git blob is reused under two other filenames for meniscus-root rehabilitation and ACL return-to-sport contexts, so all three usage contexts must be reviewed before any shared blob is accepted. Relabel as a partial orientation plate or rebuild before approval as anatomy/safety content.",
       "duplicatePaths": [
         "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
         "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
         "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
       ],
       "usedBy": [
-        "2026-09-20-knee-oa-posterior-pain",
+        "2026-09-20-knee-oa-posterior-pain"
+      ],
+      "duplicateUsageContexts": [
         "2026-10-01-meniscus-root-rehab",
         "2026-10-02-acl-return-control"
       ]
@@ -4295,8 +4329,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-15",
-      "preliminaryVisualNotes": "Figure 2: revise/replace required. The Foucher-sign panel reverses the recognized behavior of a Baker cyst by depicting/stating increased posterior fullness with knee flexion; it should be more evident/firm in extension and soften or decrease near 45° flexion. The Garrick panel also omits the complete resisted internal-rotation/passive external-rotation sequence and the test's unestablished diagnostic accuracy. The DVT/PE red-flag branch is useful but does not rescue these errors.",
+      "previewDisplayed": "2026-12-18",
+      "preliminaryVisualNotes": "Figure 2: replacement recommended. The first panel and its lower decision branch state that posterior fullness increases with knee flexion, reversing Foucher's sign: a Baker cyst is more tense/prominent in extension and softens or relaxes near 45° flexion. The Garrick panel shows only an inward-foot-rotation cue and omits the complete supine 90° hip/knee position with resisted internal rotation plus passive external rotation; it also omits that diagnostic accuracy/reliability is unestablished. The DVT/PE red-flag branch is directionally useful, but it does not make the sheet safe to approve unchanged.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-20-knee-oa-posterior-pain"
@@ -9964,6 +9998,112 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Two current acute-neck-pain article originals and one associated legacy uninserted candidate were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and the cited 2026 primary studies. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-18",
+      "articleContext": "2026-09-20-knee-oa-posterior-pain",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+        "assets/briefs/knee-exams-v4.jpg"
+      ],
+      "inventoryClassification": "two_current_inserted_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp": [
+            "2026-09-20-knee-oa-posterior-pain"
+          ],
+          "assets/briefs/knee-exams-v4.jpg": [
+            "2026-09-20-knee-oa-posterior-pain"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp": true,
+          "assets/briefs/knee-exams-v4.jpg": true
+        },
+        "articleGitBlobSha": "d7a8c1f2893879c849c6e5f9b0be8412f8a26b4b"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+          "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+            "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-10-01-meniscus-root-rehab",
+            "2026-10-02-acl-return-control"
+          ]
+        },
+        {
+          "path": "assets/briefs/knee-exams-v4.jpg",
+          "gitBlobSha": "45bade41fc25cf9ab6008a66f325d9074e10b819",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 151992,
+          "gitBlobSha": "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+          "usedBy": [
+            "2026-09-20-knee-oa-posterior-pain"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+            "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-10-01-meniscus-root-rehab",
+            "2026-10-02-acl-return-control"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "path": "assets/briefs/knee-exams-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "renderedWidth": 646,
+          "renderedHeight": 913,
+          "bytes": 159157,
+          "gitBlobSha": "45bade41fc25cf9ab6008a66f325d9074e10b819",
+          "usedBy": [
+            "2026-09-20-knee-oa-posterior-pain"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/knee-exams-v4.jpg",
+          "renderedBlank": false,
+          "checkedOn": "2026-12-18"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/3579388/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK526084/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8894959/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK541078/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "replace_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "The two current posterior-knee article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory, the original Foucher-sign study, and current popliteus examination/anatomy sources. Both reviewStatus values remain pending_user_review and both userApproval values remain null. Figure 2 contains a clinically reversed Foucher-sign instruction and remains replacement-recommended. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
