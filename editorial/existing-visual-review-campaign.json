@@ -2492,36 +2492,117 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-16",
+      "lastReviewBatchAt": "2026-12-19",
       "preliminaryRecommendation": {
-        "figure1": "approve_recommended",
+        "figure1": "revise_recommended",
         "figure2": "revise_recommended",
+        "uninsertedPainMap": "exclude_or_archive_recommended",
+        "uninsertedComposite": "exclude_or_archive_recommended",
+        "corruptUninsertedCandidate": "exclude_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: approve recommended only as an AI-generated general orientation plate. The lateral-epicondyle/common-extensor origin, ECRB, radial nerve division, superficial sensory branch, deep branch traversing the supinator and continuation as PIN are directionally coherent, and the existing caption correctly says it is not a needling route. It is not a patient image, diagnostic study or complete safety map; individual nerve/vessel variation and fascial depth are simplified. The exact Git blob is reused in the 2026-10-11 elbow-function article, so both usage contexts require explicit review.",
-          "Figure 2: revise recommended. The one-finger palpation, Cozen, middle-finger extension, resisted supination and bilateral finger/thumb-extension motor screen are recognizable and generally plausible. However, Maudsley and resisted-supination findings are presented in a way that may be read as a radial-tunnel diagnosis despite substantial diagnostic heterogeneity and unclear validity of the traditional Maudsley test. The five dense columns also become too small to read at mobile inline width. Rebuild as stacked mobile panels and state explicitly that pain location plus a test bundle raises or lowers a hypothesis rather than confirming RTS/PIN pathology."
+          "Figure 1: revise recommended after repeat visual inspection. The AI-generated 1000×667 plate gives a coherent general map of the lateral epicondyle/common extensor origin, ECRB, radial-nerve division, superficial branch, deep branch through the supinator and continuation as PIN, with a no-needling-route warning. However, the superficial inset can be misread as true cutaneous depth, fascial planes and recurrent-vessel/nerve variations are simplified, and the exact Git blob is reused in the 2026-10-11 elbow-function article. Relabel it as a partial orientation model and make depth/variation limitations explicit before approval.",
+          "Figure 2: revise recommended. The one-finger localization, Cozen, resisted middle-finger extension, resisted supination and bilateral finger/thumb-extension motor screen are recognizable. Nevertheless, Maudsley and resisted-supination findings are easy to overread as confirmation of radial tunnel syndrome even though systematic reviews show heterogeneous diagnostic definitions and unclear validity of the traditional Maudsley test. The 5-column 800×1131 sheet renders at 646×913 in the article, where the smallest Korean text is difficult to read. Rebuild as stacked mobile-first panels and state that the bundle only raises or lowers hypotheses.",
+          "Legacy pain-map v4: exclude/archive recommended unless rebuilt. It is absent from all 32 current article bodies. Its separation of lateral epicondyle pain, 2–5 cm distal radial-tunnel pain, PIN-pattern motor deficit and cervical referral is directionally useful, but it is a crowded AI-generated composite, pain location alone cannot diagnose compression, and it is redundant with the current anatomy and examination figures.",
+          "Legacy composite v2: exclude/archive recommended. It is absent from all 32 current article bodies. The anatomy/exam/differential content is broadly recognizable but very dense, mixes a fictional patient, anatomy, provocative tests and decision branches in one page, and presents Maudsley/resisted-supination findings with more certainty than the heterogeneous RTS literature supports.",
+          "Legacy WebP: exclude recommended. The 11,244-byte file is absent from all 32 current article bodies. Its live URL reports nominal 600×848 dimensions but repeated direct visual inspection shows a completely blank image; prior decoder inspection reported insufficient image data. File existence and HTTP delivery therefore do not establish visual integrity."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-16",
+        "checkedOn": "2026-12-19",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-19-lateral-elbow",
+        "articleGitBlobSha": "9485456a48af9db4ceabea324fde8bcf10f546bd",
         "pathsMatchArticleSrcHref": true,
+        "articleBodyScan": {
+          "articlesScanned": 32,
+          "currentFigureSrcAndHrefConfirmed": true,
+          "legacyCandidatesReferenced": false,
+          "articleBlobSha": "9485456a48af9db4ceabea324fde8bcf10f546bd"
+        },
         "images": [
           {
             "path": "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 148222,
-            "gitBlobSha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b"
+            "gitBlobSha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b",
+            "usedBy": [
+              "2026-09-19-lateral-elbow"
+            ],
+            "duplicatePaths": [
+              "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp"
+            ],
+            "duplicateUsageContexts": [
+              "2026-10-11-elbow-function-update"
+            ],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+            "renderedBlank": false,
+            "inventoryRole": "current_inserted_figure",
+            "checkedOn": "2026-12-19"
           },
           {
             "path": "assets/briefs/elbow-exams-v4.jpg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 1131,
+            "renderedWidth": 646,
+            "renderedHeight": 913,
             "bytes": 164462,
-            "gitBlobSha": "8473d3f9ccb5a31203758933713e9f7e8b6deed7"
+            "gitBlobSha": "8473d3f9ccb5a31203758933713e9f7e8b6deed7",
+            "usedBy": [
+              "2026-09-19-lateral-elbow"
+            ],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/elbow-exams-v4.jpg",
+            "renderedBlank": false,
+            "inventoryRole": "current_inserted_figure",
+            "checkedOn": "2026-12-19"
+          },
+          {
+            "path": "assets/briefs/elbow-painmap-v4.jpg",
+            "complete": true,
+            "naturalWidth": 800,
+            "naturalHeight": 1131,
+            "bytes": 164728,
+            "gitBlobSha": "f0f61ef6f7072746e6eaeb76054c375f93438b17",
+            "usedBy": [],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/elbow-painmap-v4.jpg",
+            "renderedBlank": false,
+            "inventoryRole": "legacy_uninserted_candidate",
+            "checkedOn": "2026-12-19"
+          },
+          {
+            "path": "assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
+            "complete": true,
+            "naturalWidth": 800,
+            "naturalHeight": 1131,
+            "bytes": 189089,
+            "gitBlobSha": "6ee3299e614dc34dd052b3d288d70e69098b76ea",
+            "usedBy": [],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
+            "renderedBlank": false,
+            "inventoryRole": "legacy_uninserted_candidate",
+            "checkedOn": "2026-12-19"
+          },
+          {
+            "path": "assets/briefs/lateral-elbow-radial-tunnel.webp",
+            "complete": true,
+            "naturalWidth": 600,
+            "naturalHeight": 848,
+            "bytes": 11244,
+            "gitBlobSha": "3f09ef1f07ab61d41c31f3206a0e74d9f6d68cf1",
+            "usedBy": [],
+            "duplicatePaths": [],
+            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/lateral-elbow-radial-tunnel.webp",
+            "renderedBlank": true,
+            "inventoryRole": "corrupt_legacy_uninserted_candidate",
+            "decoderCheck": "prior ImageMagick inspection: insufficient image data",
+            "checkedOn": "2026-12-19"
           }
         ],
         "duplicateGitBlobs": [
@@ -2532,12 +2613,13 @@
               "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp"
             ],
             "usageContexts": [
-              "2026-09-19-lateral-elbow: residual distal deep forearm pain, radial tunnel/PIN differential and cervical screen",
-              "2026-10-11-elbow-function-update: residual grip and forearm-function limitation after lateral-elbow pain improvement"
+              "2026-09-19-lateral-elbow",
+              "2026-10-11-elbow-function-update"
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-19"
     },
     {
       "id": "2026-09-18-shoulder",
@@ -2706,14 +2788,23 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-16",
-      "preliminaryVisualNotes": "Figure 1: approve recommended only as an AI-generated general orientation plate. The lateral epicondyle/common extensor origin, ECRB and radial-nerve superficial/deep branching through the supinator to PIN are directionally coherent. Retain the existing non-needling limitation: it is not a patient image, diagnostic study or complete safety map, and individual nerve/vessel variation and fascial depth are simplified. The exact Git blob is reused in two different elbow contexts.",
+      "previewDisplayed": "2026-12-19",
+      "preliminaryVisualNotes": "Figure 1: revise recommended after repeat visual inspection. The AI-generated 1000×667 plate gives a coherent general map of the lateral epicondyle/common extensor origin, ECRB, radial-nerve division, superficial branch, deep branch through the supinator and continuation as PIN, with a no-needling-route warning. However, the superficial inset can be misread as true cutaneous depth, fascial planes and recurrent-vessel/nerve variations are simplified, and the exact Git blob is reused in the 2026-10-11 elbow-function article. Relabel it as a partial orientation model and make depth/variation limitations explicit before approval.",
       "duplicatePaths": [
-        "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
         "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp"
       ],
       "usedBy": [
-        "2026-09-19-lateral-elbow",
+        "2026-09-19-lateral-elbow"
+      ],
+      "liveVerification": {
+        "checkedOn": "2026-12-19",
+        "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+        "complete": true,
+        "naturalWidth": 1000,
+        "naturalHeight": 667,
+        "renderedBlank": false
+      },
+      "duplicateUsageContexts": [
         "2026-10-11-elbow-function-update"
       ]
     },
@@ -4231,12 +4322,20 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-16",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The five examination postures are generally recognizable, but Maudsley and resisted-supination findings can be overread as confirmation of radial tunnel syndrome despite heterogeneous definitions and unclear validity. At mobile inline width the dense five-column Korean text becomes too small. Rebuild as stacked mobile panels and frame each maneuver as hypothesis weighting, not diagnosis.",
+      "previewDisplayed": "2026-12-19",
+      "preliminaryVisualNotes": "Figure 2: revise recommended. The one-finger localization, Cozen, resisted middle-finger extension, resisted supination and bilateral finger/thumb-extension motor screen are recognizable. Nevertheless, Maudsley and resisted-supination findings are easy to overread as confirmation of radial tunnel syndrome even though systematic reviews show heterogeneous diagnostic definitions and unclear validity of the traditional Maudsley test. The 5-column 800×1131 sheet renders at 646×913 in the article, where the smallest Korean text is difficult to read. Rebuild as stacked mobile-first panels and state that the bundle only raises or lowers hypotheses.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-19-lateral-elbow"
-      ]
+      ],
+      "liveVerification": {
+        "checkedOn": "2026-12-19",
+        "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/elbow-exams-v4.jpg",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 1131,
+        "renderedBlank": false
+      }
     },
     {
       "path": "assets/briefs/elbow-painmap-v3.jpg",
@@ -4272,12 +4371,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-20",
+      "previewDisplayed": "2026-12-19",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-19-lateral-elbow",
       "visualType": "pain-location differential map / later legacy version",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Live original displayed. It is absent from all 32 current article bodies. This is the clearest of the two pain-map versions and correctly distinguishes distal radial-tunnel tenderness, PIN-pattern motor deficit and cervical referral as separate hypotheses. However, it remains a crowded AI-generated educational composite, uses provocative tests with limited diagnostic certainty and is redundant with the current article's anatomy plus exam figures. Archive/exclude is recommended unless the user specifically wants a revised mobile-first differential map.",
+      "preliminaryVisualNotes": "Legacy pain-map v4: exclude/archive recommended unless rebuilt. It is absent from all 32 current article bodies. Its separation of lateral epicondyle pain, 2–5 cm distal radial-tunnel pain, PIN-pattern motor deficit and cervical referral is directionally useful, but it is a crowded AI-generated composite, pain location alone cannot diagnose compression, and it is redundant with the current anatomy and examination figures.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4285,11 +4384,12 @@
         "assets/briefs/elbow-exams-v4.jpg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-20",
+        "checkedOn": "2026-12-19",
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/elbow-painmap-v4.jpg",
         "complete": true,
         "naturalWidth": 800,
-        "naturalHeight": 1131
+        "naturalHeight": 1131,
+        "renderedBlank": false
       }
     },
     {
@@ -4403,12 +4503,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-20",
+      "previewDisplayed": "2026-12-19",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-19-lateral-elbow",
       "visualType": "anatomy + examination + decision sequence / legacy composite",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Live original displayed. It is absent from all 32 current article bodies. The posterior interosseous nerve, supinator/arcade region, lateral epicondyle versus more distal tenderness, motor screening and cervical differential are broadly recognizable. The page is excessively dense for mobile use and presents Maudsley/resisted-supination findings with more certainty than the heterogeneous radial-tunnel literature supports. Archive/exclude is recommended; revise substantially before any reuse.",
+      "preliminaryVisualNotes": "Legacy composite v2: exclude/archive recommended. It is absent from all 32 current article bodies. The anatomy/exam/differential content is broadly recognizable but very dense, mixes a fictional patient, anatomy, provocative tests and decision branches in one page, and presents Maudsley/resisted-supination findings with more certainty than the heterogeneous RTS literature supports.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4416,11 +4516,12 @@
         "assets/briefs/elbow-exams-v4.jpg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-20",
+        "checkedOn": "2026-12-19",
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
         "complete": true,
         "naturalWidth": 800,
-        "naturalHeight": 1131
+        "naturalHeight": 1131,
+        "renderedBlank": false
       }
     },
     {
@@ -4430,12 +4531,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-20",
+      "previewDisplayed": "2026-12-19",
       "inventoryRole": "corrupt_legacy_uninserted_candidate",
       "associatedArticle": "2026-09-19-lateral-elbow",
       "visualType": "legacy infographic / corrupt binary",
       "preliminaryRecommendation": "exclude_recommended",
-      "preliminaryVisualNotes": "The live URL loaded with nominal 600x848 dimensions but rendered as a completely blank image. The downloaded 11,244-byte WebP has the expected RIFF/WEBP header, yet ImageMagick reported 'insufficient image data' and could not decode it. It is absent from all 32 current article bodies, so there is no current article breakage. Mark as a corrupt legacy candidate and recommend exclusion; do not treat file existence or HTTP delivery as visual integrity.",
+      "preliminaryVisualNotes": "Legacy WebP: exclude recommended. The 11,244-byte file is absent from all 32 current article bodies. Its live URL reports nominal 600×848 dimensions but repeated direct visual inspection shows a completely blank image; prior decoder inspection reported insufficient image data. File existence and HTTP delivery therefore do not establish visual integrity.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4443,13 +4544,12 @@
         "assets/briefs/elbow-exams-v4.jpg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-20",
+        "checkedOn": "2026-12-19",
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/lateral-elbow-radial-tunnel.webp",
         "complete": true,
         "naturalWidth": 600,
         "naturalHeight": 848,
-        "renderedBlank": true,
-        "decoderCheck": "ImageMagick: insufficient image data"
+        "renderedBlank": true
       },
       "technicalIssue": "corrupt_or_truncated_webp"
     },
@@ -10104,6 +10204,180 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "The two current posterior-knee article originals were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory, the original Foucher-sign study, and current popliteus examination/anatomy sources. Both reviewStatus values remain pending_user_review and both userApproval values remain null. Figure 2 contains a clinically reversed Foucher-sign instruction and remains replacement-recommended. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-19",
+      "articleContext": "2026-09-19-lateral-elbow",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+        "assets/briefs/elbow-exams-v4.jpg",
+        "assets/briefs/elbow-painmap-v4.jpg",
+        "assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
+        "assets/briefs/lateral-elbow-radial-tunnel.webp"
+      ],
+      "inventoryClassification": "two_current_inserted_figures_plus_three_legacy_uninserted_candidates",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp": [
+            "2026-09-19-lateral-elbow"
+          ],
+          "assets/briefs/elbow-exams-v4.jpg": [
+            "2026-09-19-lateral-elbow"
+          ],
+          "assets/briefs/elbow-painmap-v4.jpg": [],
+          "assets/briefs/lateral-elbow-radial-tunnel-v2.jpg": [],
+          "assets/briefs/lateral-elbow-radial-tunnel.webp": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp": true,
+          "assets/briefs/elbow-exams-v4.jpg": true,
+          "assets/briefs/elbow-painmap-v4.jpg": false,
+          "assets/briefs/lateral-elbow-radial-tunnel-v2.jpg": false,
+          "assets/briefs/lateral-elbow-radial-tunnel.webp": false
+        },
+        "articleGitBlobSha": "9485456a48af9db4ceabea324fde8bcf10f546bd"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437"
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+          "gitBlobSha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-10-11-elbow-function-update"
+          ]
+        },
+        {
+          "path": "assets/briefs/elbow-exams-v4.jpg",
+          "gitBlobSha": "8473d3f9ccb5a31203758933713e9f7e8b6deed7",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/elbow-painmap-v4.jpg",
+          "gitBlobSha": "f0f61ef6f7072746e6eaeb76054c375f93438b17",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
+          "gitBlobSha": "6ee3299e614dc34dd052b3d288d70e69098b76ea",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/lateral-elbow-radial-tunnel.webp",
+          "gitBlobSha": "3f09ef1f07ab61d41c31f3206a0e74d9f6d68cf1",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 148222,
+          "gitBlobSha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b",
+          "usedBy": [
+            "2026-09-19-lateral-elbow"
+          ],
+          "duplicatePaths": [
+            "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-10-11-elbow-function-update"
+          ],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+          "renderedBlank": false,
+          "inventoryRole": "current_inserted_figure",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "path": "assets/briefs/elbow-exams-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "renderedWidth": 646,
+          "renderedHeight": 913,
+          "bytes": 164462,
+          "gitBlobSha": "8473d3f9ccb5a31203758933713e9f7e8b6deed7",
+          "usedBy": [
+            "2026-09-19-lateral-elbow"
+          ],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/elbow-exams-v4.jpg",
+          "renderedBlank": false,
+          "inventoryRole": "current_inserted_figure",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "path": "assets/briefs/elbow-painmap-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "bytes": 164728,
+          "gitBlobSha": "f0f61ef6f7072746e6eaeb76054c375f93438b17",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/elbow-painmap-v4.jpg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "path": "assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "bytes": 189089,
+          "gitBlobSha": "6ee3299e614dc34dd052b3d288d70e69098b76ea",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/lateral-elbow-radial-tunnel-v2.jpg",
+          "renderedBlank": false,
+          "inventoryRole": "legacy_uninserted_candidate",
+          "checkedOn": "2026-12-19"
+        },
+        {
+          "path": "assets/briefs/lateral-elbow-radial-tunnel.webp",
+          "complete": true,
+          "naturalWidth": 600,
+          "naturalHeight": 848,
+          "bytes": 11244,
+          "gitBlobSha": "3f09ef1f07ab61d41c31f3206a0e74d9f6d68cf1",
+          "usedBy": [],
+          "duplicatePaths": [],
+          "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/lateral-elbow-radial-tunnel.webp",
+          "renderedBlank": true,
+          "inventoryRole": "corrupt_legacy_uninserted_candidate",
+          "decoderCheck": "prior ImageMagick inspection: insufficient image data",
+          "checkedOn": "2026-12-19"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38782802/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896270/",
+        "https://pubmed.ncbi.nlm.nih.gov/10633899/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382896/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "uninsertedPainMap": "exclude_or_archive_recommended",
+        "uninsertedComposite": "exclude_or_archive_recommended",
+        "corruptCandidate": "exclude_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Two current lateral-elbow article originals and three associated legacy uninserted candidates were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and current RTS/PIN evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. The 11,244-byte legacy WebP still renders completely blank and is exclusion-recommended. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
