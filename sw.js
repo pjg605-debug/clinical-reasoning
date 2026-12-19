@@ -1,4 +1,4 @@
-const VERSION="clinical-reasoning-v44";
+const VERSION="clinical-reasoning-v45";
 const CORE=[
   "./assets/briefs/2026-10-18-bfr-rehab-procedure-approved.webp",
   "./assets/briefs/2026-10-18-bfr-rehab-exam.webp",
@@ -137,7 +137,7 @@ const CORE=[
   "./assets/briefs/plantar-painmap-v4.jpg","./assets/briefs/plantar-exams-v4.jpg",
   "./assets/briefs/shoulder-painmap-v4.jpg","./assets/briefs/shoulder-exams-v4.jpg",
   "./assets/briefs/elbow-painmap-v4.jpg","./assets/briefs/elbow-exams-v4.jpg",
-  "./assets/briefs/knee-painmap-v4.jpg","./assets/briefs/knee-exams-v4.jpg"
+  "./assets/briefs/knee-painmap-v4.jpg"
 ];
 
 self.addEventListener("install",event=>{
