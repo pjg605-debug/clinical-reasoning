@@ -2633,36 +2633,98 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-17",
+      "lastReviewBatchAt": "2026-12-20",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
+        "uninsertedPainMap": "exclude_or_archive_recommended",
+        "uninsertedComposite": "exclude_or_archive_recommended",
+        "corruptCandidate": "exclude_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: revise recommended. The AI-generated posterior/anterior/cross-sectional shoulder orientation is useful for locating the cuff, bursa, glenoid and nearby nerves, and the existing caption correctly says it is not a needling route. However, the leader labelled '상완골두' terminates on the lateral proximal humeral bone/greater-tuberosity region rather than the articular humeral head, which can teach an incorrect landmark. The diagram also simplifies neurovascular depth and individual variation, so it is not a complete safety map, patient image or diagnostic study. The exact Git blob is reused in three distinct shoulder contexts, so all three usages need explicit review.",
-          "Figure 2: revise recommended. Active-versus-passive ROM, resisted external rotation, scapular-plane elevation, Spurling and a supine ULNT1 sequence are recognizable and broadly consistent with a shoulder-versus-cervical-neural screen. However, the dense 800×1131 Korean text is too small at mobile inline width, and Spurling/ULNT1 must be framed as adjuncts to history and bedside neurological examination rather than diagnostic confirmation; published diagnostic evidence is sparse and very low certainty. Rebuild as stacked mobile panels, retain symptom reproduction/side-to-side comparison, and explicitly separate a positive maneuver from a diagnosis."
+          "Figure 1: revise recommended. The AI-generated 3D plate is useful for broad cuff/bursa/nerve orientation, but the '상완골두' leader lands on the lateral proximal humerus/greater-tuberosity region rather than the articular humeral head. The visible neurovascular structures, fascial planes and individual variation are simplified. The exact Git blob is reused in three shoulder articles, so approval must cover all three contexts or remain context-specific.",
+          "Figure 2: revise recommended. Active/passive ROM, resisted external rotation, scapular-plane elevation, Spurling and ULNT1 are recognizable, but the five-panel 800×1131 Korean layout is too dense at mobile inline width. Spurling and ULNT findings must be presented as probability-modifying adjuncts to history and neurological examination, not diagnostic confirmation; the 2026 systematic review judged the evidence sparse and very low certainty.",
+          "Legacy pain-map v4: exclude or archive recommended. The 800×1131 map is uninserted and uses colored regions that can be misread as structure-specific or root-specific diagnosis. Distal pain alone is not sufficient to attribute symptoms to the cervical spine, and the map does not require concordant sensory, motor, reflex and shoulder findings.",
+          "Legacy composite v2: exclude or archive recommended. The uninserted 800×1131 synthetic composite contains a fictional case, anatomy, tests and branching on one dense page. Several single-still maneuvers and compact labels may be mistaken for complete technique or confirmation. Rebuild only with explicit synthetic provenance, staged maneuvers and uncertainty wording.",
+          "Corrupt legacy WebP: exclude recommended. The 15,009-byte file reports 680×961 and HTTP delivery succeeds, but the live original renders as a uniform blank gray image; the prior decoder check reported insufficient image data. File existence and browser-reported dimensions do not establish visual integrity."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-17",
+        "checkedOn": "2026-12-20",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-18-shoulder",
         "pathsMatchArticleSrcHref": true,
+        "articleGitBlobSha": "ee79c88e1e0b20919682026f382d4957e700c513",
+        "fullArticleBodiesScanned": 32,
         "images": [
           {
             "path": "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 164174,
-            "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de"
+            "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+            "usedBy": [
+              "2026-09-18-shoulder"
+            ],
+            "inventoryRole": "current_inserted_figure",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/shoulder-exams-v4.jpg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 1131,
+            "directOriginalRenderedWidth": 662,
+            "directOriginalRenderedHeight": 936,
             "bytes": 160503,
-            "gitBlobSha": "4ec00c3b8786ad6f1dbc7fee024337a12caf6dd2"
+            "gitBlobSha": "4ec00c3b8786ad6f1dbc7fee024337a12caf6dd2",
+            "usedBy": [
+              "2026-09-18-shoulder"
+            ],
+            "inventoryRole": "current_inserted_figure",
+            "renderedBlank": false
+          },
+          {
+            "path": "assets/briefs/shoulder-painmap-v4.jpg",
+            "complete": true,
+            "naturalWidth": 800,
+            "naturalHeight": 1131,
+            "directOriginalRenderedWidth": 662,
+            "directOriginalRenderedHeight": 936,
+            "bytes": 166465,
+            "gitBlobSha": "0804a200791626fc9d3f401cf4e3fede634ea53d",
+            "usedBy": [],
+            "inventoryRole": "legacy_uninserted_candidate",
+            "renderedBlank": false
+          },
+          {
+            "path": "assets/briefs/shoulder-cervical-differential-v2.jpg",
+            "complete": true,
+            "naturalWidth": 800,
+            "naturalHeight": 1131,
+            "directOriginalRenderedWidth": 662,
+            "directOriginalRenderedHeight": 936,
+            "bytes": 190253,
+            "gitBlobSha": "c76ee6bb1a18e0489dbb7c2957bb2c86dad0c9a4",
+            "usedBy": [],
+            "inventoryRole": "legacy_uninserted_candidate",
+            "renderedBlank": false
+          },
+          {
+            "path": "assets/briefs/shoulder-cervical-differential.webp",
+            "complete": true,
+            "naturalWidth": 680,
+            "naturalHeight": 961,
+            "directOriginalRenderedWidth": 662,
+            "directOriginalRenderedHeight": 936,
+            "bytes": 15009,
+            "gitBlobSha": "0827989b82ee28a0866e3d013b6a8700fbdf729c",
+            "usedBy": [],
+            "inventoryRole": "corrupt_legacy_uninserted_candidate",
+            "renderedBlank": true,
+            "decoderCheck": "prior ImageMagick inspection: insufficient image data"
           }
         ],
         "duplicateGitBlobs": [
@@ -2674,13 +2736,14 @@
               "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
             ],
             "usageContexts": [
-              "2026-09-18-shoulder: residual night pain and distal arm pain; shoulder-loading versus cervical-neural differentiation",
-              "2026-09-25-shoulder-passive-rom: adhesive-capsulitis hypothesis and persistent passive external-rotation restriction",
-              "2026-10-10-cuff-imaging-weight: rotator-cuff imaging findings and reweighting the source of persistent symptoms"
+              "2026-09-18-shoulder",
+              "2026-09-25-shoulder-passive-rom",
+              "2026-10-10-cuff-imaging-weight"
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-20"
     },
     {
       "id": "2026-09-18-plantar",
@@ -2768,8 +2831,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-17",
-      "preliminaryVisualNotes": "Figure 1: revise recommended. The shared AI orientation plate broadly depicts cuff/bursa/nerve relationships, but the '상완골두' leader lands on the lateral proximal humerus/greater-tuberosity region rather than the articular head. Correct that label and preserve the explicit non-needling, non-diagnostic limitation. Neurovascular depth and anatomic variation remain simplified. Exact Git blob reuse spans three different shoulder articles.",
+      "previewDisplayed": "2026-12-20",
+      "preliminaryVisualNotes": "Figure 1: revise recommended. The AI-generated 3D plate is useful for broad cuff/bursa/nerve orientation, but the '상완골두' leader lands on the lateral proximal humerus/greater-tuberosity region rather than the articular humeral head. The visible neurovascular structures, fascial planes and individual variation are simplified. The exact Git blob is reused in three shoulder articles, so approval must cover all three contexts or remain context-specific.",
       "duplicatePaths": [
         "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
         "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
@@ -2779,7 +2842,8 @@
         "2026-09-18-shoulder",
         "2026-09-25-shoulder-passive-rom",
         "2026-10-10-cuff-imaging-weight"
-      ]
+      ],
+      "preliminaryRecommendation": "revise_recommended"
     },
     {
       "path": "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
@@ -4788,12 +4852,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-23",
+      "previewDisplayed": "2026-12-20",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-18-shoulder",
       "visualType": "anatomy_exam_differential_pathway",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Uninserted 800x1131 composite predecessor. It clearly separates shoulder and cervical hypotheses and shows active/passive ROM, resisted external rotation, scaption, Spurling, ULNT1 and a neurologic screen, but the synthetic anatomy and photographed-looking figures are educational composites rather than patient imaging or verified clinical photographs. The very dense mobile layout and single-still maneuvers can be mistaken for technique or diagnostic confirmation. Spurling and ULNT1 should modify probability only; the current evidence for cervical-radiculopathy physical tests is sparse and low/very-low certainty. Archive/exclude this predecessor unless rebuilt with explicit synthetic-illustration provenance, full maneuver sequences, readable labels and uncertainty wording.",
+      "preliminaryVisualNotes": "Legacy composite v2: exclude or archive recommended. The uninserted 800×1131 synthetic composite contains a fictional case, anatomy, tests and branching on one dense page. Several single-still maneuvers and compact labels may be mistaken for complete technique or confirmation. Rebuild only with explicit synthetic provenance, staged maneuvers and uncertainty wording.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4818,12 +4882,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-23",
+      "previewDisplayed": "2026-12-20",
       "inventoryRole": "corrupt_legacy_uninserted_candidate",
       "associatedArticle": "2026-09-18-shoulder",
       "visualType": "anatomy_exam_differential_pathway",
       "preliminaryRecommendation": "exclude_recommended",
-      "preliminaryVisualNotes": "Uninserted nonzero WebP that reports 680x961 in Chrome but renders as a uniform blank gray image. Independent ImageMagick decoding fails with 'insufficient image data'; the 15,009-byte RIFF/VP8 payload is technically corrupt or truncated. Exclude this candidate; file existence and browser-reported dimensions do not establish a valid visual.",
+      "preliminaryVisualNotes": "Corrupt legacy WebP: exclude recommended. The 15,009-byte file reports 680×961 and HTTP delivery succeeds, but the live original renders as a uniform blank gray image; the prior decoder check reported insufficient image data. File existence and browser-reported dimensions do not establish visual integrity.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4880,12 +4944,13 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-17",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The five shoulder/cervical screening postures are recognizable, but the text is too dense for mobile inline use. Rebuild as stacked panels and state that Spurling and ULNT1 only reweight a cervical-radiculopathy hypothesis alongside history and neurological examination; they do not confirm it.",
+      "previewDisplayed": "2026-12-20",
+      "preliminaryVisualNotes": "Figure 2: revise recommended. Active/passive ROM, resisted external rotation, scapular-plane elevation, Spurling and ULNT1 are recognizable, but the five-panel 800×1131 Korean layout is too dense at mobile inline width. Spurling and ULNT findings must be presented as probability-modifying adjuncts to history and neurological examination, not diagnostic confirmation; the 2026 systematic review judged the evidence sparse and very low certainty.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-18-shoulder"
-      ]
+      ],
+      "preliminaryRecommendation": "revise_recommended"
     },
     {
       "path": "assets/briefs/shoulder-painmap-v3.jpg",
@@ -4924,12 +4989,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-23",
+      "previewDisplayed": "2026-12-20",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-18-shoulder",
       "visualType": "pain_map_anatomy_exam_differential",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Uninserted 800x1131 higher-resolution pain-map predecessor, but it preserves the same conceptual overreach as v3. Red and green regions may be read as structure-specific or nerve-root-specific diagnosis even though shoulder and cervical presentations overlap and physical tests lack stand-alone precision. The structural-tear panel and red-flag wording are useful, yet the visual still needs explicit synthetic-illustration provenance, clearer neurologic-exam requirements, non-diagnostic uncertainty language and a mobile redesign. Archive/exclude this superseded variant unless rebuilt and re-reviewed.",
+      "preliminaryVisualNotes": "Legacy pain-map v4: exclude or archive recommended. The 800×1131 map is uninserted and uses colored regions that can be misread as structure-specific or root-specific diagnosis. Distal pain alone is not sufficient to attribute symptoms to the cervical spine, and the map does not require concordant sensory, motor, reflex and shoulder findings.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -10378,6 +10443,173 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Two current lateral-elbow article originals and three associated legacy uninserted candidates were re-presented and checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file asset inventory and current RTS/PIN evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. The 11,244-byte legacy WebP still renders completely blank and is exclusion-recommended. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-20",
+      "articleContext": "2026-09-18-shoulder",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+        "assets/briefs/shoulder-exams-v4.jpg",
+        "assets/briefs/shoulder-painmap-v4.jpg",
+        "assets/briefs/shoulder-cervical-differential-v2.jpg",
+        "assets/briefs/shoulder-cervical-differential.webp"
+      ],
+      "inventoryClassification": "two_current_inserted_figures_plus_three_legacy_uninserted_candidates",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp": [
+            "2026-09-18-shoulder"
+          ],
+          "assets/briefs/shoulder-exams-v4.jpg": [
+            "2026-09-18-shoulder"
+          ],
+          "assets/briefs/shoulder-painmap-v4.jpg": [],
+          "assets/briefs/shoulder-cervical-differential-v2.jpg": [],
+          "assets/briefs/shoulder-cervical-differential.webp": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp": true,
+          "assets/briefs/shoulder-exams-v4.jpg": true,
+          "assets/briefs/shoulder-painmap-v4.jpg": false,
+          "assets/briefs/shoulder-cervical-differential-v2.jpg": false,
+          "assets/briefs/shoulder-cervical-differential.webp": false
+        },
+        "articleGitBlobSha": "ee79c88e1e0b20919682026f382d4957e700c513"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
+        "reviewStatusCounts": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+          "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+            "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-09-25-shoulder-passive-rom",
+            "2026-10-10-cuff-imaging-weight"
+          ]
+        },
+        {
+          "path": "assets/briefs/shoulder-exams-v4.jpg",
+          "gitBlobSha": "4ec00c3b8786ad6f1dbc7fee024337a12caf6dd2",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/shoulder-painmap-v4.jpg",
+          "gitBlobSha": "0804a200791626fc9d3f401cf4e3fede634ea53d",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/shoulder-cervical-differential-v2.jpg",
+          "gitBlobSha": "c76ee6bb1a18e0489dbb7c2957bb2c86dad0c9a4",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/shoulder-cervical-differential.webp",
+          "gitBlobSha": "0827989b82ee28a0866e3d013b6a8700fbdf729c",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 164174,
+          "gitBlobSha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "usedBy": [
+            "2026-09-18-shoulder"
+          ],
+          "inventoryRole": "current_inserted_figure",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/shoulder-exams-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "directOriginalRenderedWidth": 662,
+          "directOriginalRenderedHeight": 936,
+          "bytes": 160503,
+          "gitBlobSha": "4ec00c3b8786ad6f1dbc7fee024337a12caf6dd2",
+          "usedBy": [
+            "2026-09-18-shoulder"
+          ],
+          "inventoryRole": "current_inserted_figure",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/shoulder-painmap-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "directOriginalRenderedWidth": 662,
+          "directOriginalRenderedHeight": 936,
+          "bytes": 166465,
+          "gitBlobSha": "0804a200791626fc9d3f401cf4e3fede634ea53d",
+          "usedBy": [],
+          "inventoryRole": "legacy_uninserted_candidate",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/shoulder-cervical-differential-v2.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "directOriginalRenderedWidth": 662,
+          "directOriginalRenderedHeight": 936,
+          "bytes": 190253,
+          "gitBlobSha": "c76ee6bb1a18e0489dbb7c2957bb2c86dad0c9a4",
+          "usedBy": [],
+          "inventoryRole": "legacy_uninserted_candidate",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/shoulder-cervical-differential.webp",
+          "complete": true,
+          "naturalWidth": 680,
+          "naturalHeight": 961,
+          "directOriginalRenderedWidth": 662,
+          "directOriginalRenderedHeight": 936,
+          "bytes": 15009,
+          "gitBlobSha": "0827989b82ee28a0866e3d013b6a8700fbdf729c",
+          "usedBy": [],
+          "inventoryRole": "corrupt_legacy_uninserted_candidate",
+          "renderedBlank": true,
+          "decoderCheck": "prior ImageMagick inspection: insufficient image data"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41680685/",
+        "https://pubmed.ncbi.nlm.nih.gov/40165544/",
+        "https://academic.oup.com/ptj/article/105/2/pzae133/7750188"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "uninsertedPainMap": "exclude_or_archive_recommended",
+        "uninsertedComposite": "exclude_or_archive_recommended",
+        "corruptCandidate": "exclude_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Two current shoulder-article originals and three associated legacy uninserted candidates were physically opened and re-presented, then checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file inventory and current shoulder/cervical examination evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. The 15,009-byte WebP still renders as a uniform blank gray image and remains exclusion-recommended. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
