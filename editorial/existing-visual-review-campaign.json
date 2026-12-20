@@ -2757,36 +2757,52 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-18",
+      "lastReviewBatchAt": "2026-12-21",
       "preliminaryRecommendation": {
-        "figure1": "approve_recommended",
+        "figure1": "revise_recommended",
         "figure2": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: approve recommended only as an AI-generated general orientation plate. The medial/plantar right-foot view broadly shows the plantar fascia, calcaneal tubercle, heel fat pad, Achilles tendon, tibial nerve division, medial/lateral plantar nerves and an inferior-calcaneal/Baxter-nerve branch in directionally plausible relationships. It is not a patient image, diagnostic study or complete safety map: the first branch of the lateral plantar nerve normally courses laterally in relation to the deep fascia of abductor hallucis, while individual branching and depth vary and are simplified here. The existing caption correctly states that it is not a needling route. The exact Git blob is reused in the 2026-10-07 plantar-load article, so both contexts require explicit review.",
-          "Figure 2: revise recommended. The seated Windlass/Jack test, double-to-single heel raise, tibial-nerve/tarsal-tunnel percussion and mediolateral calcaneal squeeze postures are recognizable. However, the dense 800×1131 Korean text is too small at mobile inline width, the heel-raise panel does not specify repetitions/height/endurance needed for functional comparison, and wording such as '가능성 높음' can overstate single-test diagnostic value. Tarsal-tunnel literature lacks standardized diagnostic criteria and has low-quality, heterogeneous accuracy evidence. Rebuild as stacked mobile panels and frame Windlass, Tinel and calcaneal squeeze as hypothesis-weighting findings alongside symptom location, load history, neurological examination and imaging when indicated."
+          "Figure 1: revise recommended. This is an AI-generated right-foot medial/plantar orientation plate, not a clinical photograph or diagnostic image. The plantar fascia, calcaneal tubercle, heel fat pad, Achilles tendon, posterior tibial artery, tibial nerve and medial/lateral plantar branches are broadly recognizable. However, the labelled inferior-calcaneal branch does not adequately show the variable deep course of the first branch of the lateral plantar nerve in relation to the deep fascia of abductor hallucis, quadratus plantae and the medial calcaneal tubercle. It must not be used as a procedural safety map. The exact Git blob is reused under a second filename in the 2026-10-07 plantar-load article, so both contexts require explicit user review.",
+          "Figure 2: revise recommended. Windlass/Jack, double-to-single heel raise, tibial-nerve/tarsal-tunnel percussion and calcaneal squeeze postures are recognizable, but the 800×1131 page is text-dense at the live 646-pixel inline width. The heel-raise panel omits repetitions, height, endurance and side-to-side criteria, while repeated wording such as '가능성 높음' can imply confirmation by one test. Windlass has high specificity but low sensitivity in the cited comparative study, and biomechanical work shows that Windlass and dorsiflexion-eversion maneuvers load multiple plantar neural and fascial structures. Rebuild as stacked mobile panels and present every test as a hypothesis-weighting finding combined with symptom pattern, load history, neurological examination and imaging/referral when indicated."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-18",
+        "checkedOn": "2026-12-21",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-09-18-plantar",
         "pathsMatchArticleSrcHref": true,
+        "fullArticleBodyScanCount": 32,
+        "articleGitBlobSha": "d415f5290ba72e0274ac3f6e1cecb0ad2efe0d25",
         "images": [
           {
             "path": "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 667,
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "bytes": 170484,
-            "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17"
+            "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17",
+            "usedBy": [
+              "2026-09-18-plantar"
+            ],
+            "inventoryRole": "current_inserted_figure",
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/plantar-exams-v4.jpg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 1131,
+            "renderedWidth": 646,
+            "renderedHeight": 913,
             "bytes": 152040,
-            "gitBlobSha": "60ffdd9c2c4217bcaa067b8325b3205918a21e7f"
+            "gitBlobSha": "60ffdd9c2c4217bcaa067b8325b3205918a21e7f",
+            "usedBy": [
+              "2026-09-18-plantar"
+            ],
+            "inventoryRole": "current_inserted_figure",
+            "renderedBlank": false
           }
         ],
         "duplicateGitBlobs": [
@@ -2802,7 +2818,8 @@
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-21"
     }
   ],
   "assets": [
@@ -2813,8 +2830,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-18",
-      "preliminaryVisualNotes": "Figure 1: approve recommended only as a shared AI-generated general orientation plate. The plantar fascia, calcaneal tubercle, heel fat pad, Achilles tendon and tibial/plantar nerve branching are directionally plausible. Baxter/inferior-calcaneal nerve origin, course through the abductor-hallucis region, depth and individual variation are simplified, so this is not a diagnostic image or needling safety map. Exact Git blob reuse spans two plantar-pain contexts.",
+      "previewDisplayed": "2026-12-21",
+      "preliminaryVisualNotes": "Figure 1: revise recommended after direct reinspection. The AI-generated 1000×667 right medial/plantar plate is useful for broad orientation, but the inferior-calcaneal/Baxter branch is simplified and its variable deep course relative to abductor hallucis, quadratus plantae and the medial calcaneal tubercle is not adequately represented. It is not a patient image, diagnostic study or needling safety map. Exact Git blob reuse spans the 2026-09-18 and 2026-10-07 plantar contexts.",
       "duplicatePaths": [
         "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
         "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp"
@@ -4654,8 +4671,8 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-18",
-      "preliminaryVisualNotes": "Figure 2: revise recommended. The four examination postures are recognizable, but the page is too dense for mobile inline use and single-test labels can be read as diagnostic confirmation. Rebuild as stacked panels, quantify single-leg heel-raise performance, and describe Windlass/Tinel/calcaneal squeeze as hypothesis weighting rather than proof.",
+      "previewDisplayed": "2026-12-21",
+      "preliminaryVisualNotes": "Figure 2: revise recommended after direct reinspection. The four postures are recognizable, but the 800×1131 panel is dense at the live 646-pixel inline width; heel raise lacks repetitions, height, endurance and side comparison; and '가능성 높음' wording overstates single-test certainty. Split into stacked mobile panels and frame Windlass, Tinel-type provocation and calcaneal squeeze as hypothesis-weighting findings.",
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-18-plantar"
@@ -4668,12 +4685,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-22",
+      "previewDisplayed": "2026-12-21",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-18-plantar",
       "visualType": "anatomy_exam_differential_pathway",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Uninserted 800x1131 composite. It usefully distinguishes plantar fascia, Baxter/inferior-calcaneal nerve, Achilles region and heel pad/bone hypotheses and includes a non-needling warning. However, the synthetic patient/anatomy plates are not real clinical photographs or diagnostic imaging; deep nerve course is simplified, dynamic maneuvers are compressed into small stills, and the pathway can be read as if pain location plus one test establishes the cause. Mobile density is high. Archive/exclude this legacy composite; any reuse should split anatomy, tests and decision logic into corrected, source-labelled panels.",
+      "preliminaryVisualNotes": "Uninserted legacy 800×1131 synthetic composite rechecked against all 32 article bodies: it is referenced by none. It is not a real patient photograph or diagnostic image; the deep nerve course is simplified, dynamic maneuvers are compressed into small stills, and the five-step pathway can be read as if pain location plus one test establishes diagnosis. Archive/exclude; any reuse should separate corrected anatomy, examination and decision logic into source-labelled mobile panels.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4681,7 +4698,7 @@
         "assets/briefs/plantar-exams-v4.jpg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-22",
+        "checkedOn": "2026-12-21",
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/plantar-heel-differential-v2.jpg",
         "complete": true,
         "bytes": 161964,
@@ -4698,12 +4715,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-22",
+      "previewDisplayed": "2026-12-21",
       "inventoryRole": "corrupt_legacy_uninserted_candidate",
       "associatedArticle": "2026-09-18-plantar",
       "visualType": "anatomy_exam_differential_pathway",
       "preliminaryRecommendation": "exclude_recommended",
-      "preliminaryVisualNotes": "Uninserted nonzero WebP that reports 680x961 in Chrome but renders as a uniform blank gray image. Independent ImageMagick decoding fails with 'insufficient image data'; the 15,008-byte RIFF/VP8 payload is technically corrupt or truncated. Exclude this candidate; file existence and browser-reported dimensions are not evidence of a valid visual.",
+      "preliminaryVisualNotes": "Uninserted legacy 15,008-byte WebP rechecked live. Chrome reports 680×961 but the page displays a uniform blank gray field; the model image decoder cannot process it and prior ImageMagick inspection reported 'insufficient image data'. File existence and nominal dimensions do not make it a valid visual. Exclude this corrupt or truncated candidate.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4711,7 +4728,7 @@
         "assets/briefs/plantar-exams-v4.jpg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-22",
+        "checkedOn": "2026-12-21",
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/plantar-heel-differential.webp",
         "complete": true,
         "bytes": 15008,
@@ -4719,7 +4736,7 @@
         "naturalWidth": 680,
         "naturalHeight": 961,
         "renderedBlank": true,
-        "decoderCheck": "ImageMagick identify failed: insufficient image data",
+        "decoderCheck": "model decoder failed; prior ImageMagick identify failed: insufficient image data",
         "technicalIssue": "corrupt_or_truncated_webp"
       }
     },
@@ -4760,12 +4777,12 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-22",
+      "previewDisplayed": "2026-12-21",
       "inventoryRole": "legacy_uninserted_candidate",
       "associatedArticle": "2026-09-18-plantar",
       "visualType": "pain_location_and_differential_map",
       "preliminaryRecommendation": "exclude_or_archive_recommended",
-      "preliminaryVisualNotes": "Uninserted 800x1131 higher-resolution pain map. Readability improves, but it still encourages diagnosis by pain location, presents Baxter/inferior-calcaneal nerve as a simplified target rather than a variable deep course, and merges heel-pad syndrome with calcaneal bone-stress pain. The suggested Windlass, neurologic screen, heel raise and calcaneal squeeze should modify hypotheses within a history, neurologic exam and imaging pathway, not confirm a diagnosis. Archive/exclude as a legacy candidate; revise categories and uncertainty language before reuse.",
+      "preliminaryVisualNotes": "Uninserted legacy 800×1131 pain map rechecked against all 32 article bodies: it is referenced by none. It encourages diagnosis by location, depicts Baxter/inferior-calcaneal neural pain with an oversimplified deep course, and combines heel-pad syndrome with calcaneal bone-stress pain. Location and a single test cannot establish a cause. Archive/exclude unless rebuilt with separate uncertainty-labelled categories.",
       "duplicatePaths": [],
       "usedBy": [],
       "currentBodyReferences": [
@@ -4773,7 +4790,7 @@
         "assets/briefs/plantar-exams-v4.jpg"
       ],
       "liveVerification": {
-        "checkedOn": "2026-11-22",
+        "checkedOn": "2026-12-21",
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/plantar-painmap-v4.jpg",
         "complete": true,
         "bytes": 134629,
@@ -10610,6 +10627,167 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Two current shoulder-article originals and three associated legacy uninserted candidates were physically opened and re-presented, then checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file inventory and current shoulder/cervical examination evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. The 15,009-byte WebP still renders as a uniform blank gray image and remains exclusion-recommended. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-21",
+      "articleContext": "2026-09-18-plantar",
+      "previewsDisplayed": [
+        "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
+        "assets/briefs/plantar-exams-v4.jpg",
+        "assets/briefs/plantar-painmap-v4.jpg",
+        "assets/briefs/plantar-heel-differential-v2.jpg",
+        "assets/briefs/plantar-heel-differential.webp"
+      ],
+      "inventoryClassification": "two_current_inserted_figures_plus_three_legacy_uninserted_candidates",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp": [
+            "2026-09-18-plantar"
+          ],
+          "assets/briefs/plantar-exams-v4.jpg": [
+            "2026-09-18-plantar"
+          ],
+          "assets/briefs/plantar-painmap-v4.jpg": [],
+          "assets/briefs/plantar-heel-differential-v2.jpg": [],
+          "assets/briefs/plantar-heel-differential.webp": []
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp": true,
+          "assets/briefs/plantar-exams-v4.jpg": true,
+          "assets/briefs/plantar-painmap-v4.jpg": false,
+          "assets/briefs/plantar-heel-differential-v2.jpg": false,
+          "assets/briefs/plantar-heel-differential.webp": false
+        },
+        "articleGitBlobSha": "d415f5290ba72e0274ac3f6e1cecb0ad2efe0d25"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
+        "reviewStatusCounts": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
+          "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17",
+          "duplicatePaths": [
+            "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-10-07-plantar-load-update"
+          ]
+        },
+        {
+          "path": "assets/briefs/plantar-exams-v4.jpg",
+          "gitBlobSha": "60ffdd9c2c4217bcaa067b8325b3205918a21e7f",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/plantar-painmap-v4.jpg",
+          "gitBlobSha": "101b01832fd5426e27edc36532022a279bebc60e",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/plantar-heel-differential-v2.jpg",
+          "gitBlobSha": "5b19be7f99ce36f42aa11673e9cda584a85c0cb2",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/plantar-heel-differential.webp",
+          "gitBlobSha": "4bcce5cab1adce64eae0381057e93f4552b17c83",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 667,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "bytes": 170484,
+          "gitBlobSha": "d93f8c6f18089098602503a4cf3ed9394e695a17",
+          "usedBy": [
+            "2026-09-18-plantar"
+          ],
+          "inventoryRole": "current_inserted_figure",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/plantar-exams-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "renderedWidth": 646,
+          "renderedHeight": 913,
+          "bytes": 152040,
+          "gitBlobSha": "60ffdd9c2c4217bcaa067b8325b3205918a21e7f",
+          "usedBy": [
+            "2026-09-18-plantar"
+          ],
+          "inventoryRole": "current_inserted_figure",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/plantar-painmap-v4.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "bytes": 134629,
+          "gitBlobSha": "101b01832fd5426e27edc36532022a279bebc60e",
+          "usedBy": [],
+          "inventoryRole": "legacy_uninserted_candidate",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/plantar-heel-differential-v2.jpg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 1131,
+          "bytes": 161964,
+          "gitBlobSha": "5b19be7f99ce36f42aa11673e9cda584a85c0cb2",
+          "usedBy": [],
+          "inventoryRole": "legacy_uninserted_candidate",
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/plantar-heel-differential.webp",
+          "complete": true,
+          "naturalWidth": 680,
+          "naturalHeight": 961,
+          "bytes": 15008,
+          "gitBlobSha": "4bcce5cab1adce64eae0381057e93f4552b17c83",
+          "usedBy": [],
+          "inventoryRole": "corrupt_legacy_uninserted_candidate",
+          "renderedBlank": true,
+          "decoderCheck": "model decoder failed; prior ImageMagick identify failed: insufficient image data"
+        }
+      ],
+      "evidenceSources": [
+        "https://www.orthopt.org/content/s/heel-pain-plantar-fasciitis-revision-2023",
+        "https://pubmed.ncbi.nlm.nih.gov/12793489/",
+        "https://pubmed.ncbi.nlm.nih.gov/17475147/",
+        "https://pubmed.ncbi.nlm.nih.gov/10431329/",
+        "https://pubmed.ncbi.nlm.nih.gov/37701055/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "uninsertedPainMap": "exclude_or_archive_recommended",
+        "uninsertedComposite": "exclude_or_archive_recommended",
+        "corruptCandidate": "exclude_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "Two current plantar-article originals and three associated legacy uninserted candidates were physically opened and re-presented, then checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file inventory and current clinical evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. The 15,008-byte WebP renders as a uniform blank gray field and remains exclusion-recommended. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
