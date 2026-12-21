@@ -1656,7 +1656,7 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-07",
+      "lastReviewBatchAt": "2026-12-22",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "approve_recommended",
@@ -1665,57 +1665,87 @@
         "figure5": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the realistic 3D view correctly places the patellar tendon between the inferior patellar pole and tibial tuberosity and shows Hoffa fat pad deep to the tendon, but it is primarily an anterior-knee differential plate and the exact same Git blob is reused in the 2026-09-29 patellofemoral-pain article. It does not isolate the proximal patellar-tendon footprint, quadriceps–patella–tendon extensor-chain depth, or verified adjacent safety boundaries. Revise to a patellar-tendinopathy-specific plate, or explicitly approve it only as shared general anterior-knee orientation.",
-          "Figure 2: familiar-pain mapping, a reproducible squat depth, resisted knee extension, and a supported step-down are recognizable and appropriately framed as a bundle rather than diagnostic confirmation. Approve recommended as an AI educational reenactment; retain the warnings that one palpation point or one provocative test does not establish the diagnosis, and do not treat the illustrated hand/ankle positions as a standardized strength measurement.",
-          "Figure 3: the four diagnostic-weighting categories match the article, but they are stacked without arrows, screening priority, or explicit if/then transitions. Revise to place acute extensor-mechanism failure/true locking first, then distinguish focal tendon-loading pain from diffuse patellofemoral pain and terminal-extension/Hoffa patterns, with each branch tied to the next action.",
-          "Figure 4: the longitudinal-versus-transverse probe orientation, anisotropy warning, and separation of imaging findings from symptoms are clinically coherent. Approve recommended as an AI educational orientation image, provided it remains explicitly labeled as not an actual patient US/MRI study and is never read as a diagnostic ultrasound example.",
-          "Figure 5: the sequence from resistance to impact to sport-specific loading is directionally appropriate, but it is a generic four-box list rather than a usable progression rule. Revise to show entry, advance, hold/regress and urgent-stop criteria, with repeatable function/load measures and same-day/next-morning response rather than a fixed universal pain threshold."
+          "Figure 1: revise recommended. The AI-generated 1000×833 general anterior-knee plate broadly places the patellar tendon between the inferior patellar pole and tibial tuberosity and shows Hoffa fat pad deep to it, but it is not patellar-tendinopathy-specific. The pain markers include peripatellar and joint-line examples, the proximal tendon footprint and quadriceps–patella–tendon extensor chain are not isolated, and no verified procedural safety boundary is shown. The exact Git blob is reused under a second filename in the 2026-09-29 patellofemoral-pain article, so both contexts require explicit user review.",
+          "Figure 2: approve recommended only as an AI educational reenactment. Familiar-pain localization, reproducible squat depth, resisted knee extension and a supported step-down are recognizable, and the plate correctly warns that one test does not confirm diagnosis. Retain caveats that illustrated hand/ankle positions are not standardized dynamometry, brace/footwear/support conditions must be kept constant when repeated, and acute injury or extensor failure requires a different pathway.",
+          "Figure 3: revise recommended. The four categories are clinically relevant, but the 800×835 SVG is a stacked list rather than a true decision flow. Acute extensor-mechanism failure or true locking is placed last instead of being screened first, and there are no arrows, if/then conditions or explicit actions for advance, hold or referral. Rebuild with safety triage first, then focal tendon-loading pain versus diffuse patellofemoral and terminal-extension/Hoffa patterns.",
+          "Figure 4: approve recommended only as an AI educational probe-orientation image. Long-axis and transverse placement, anisotropy rechecking and symptom/imaging correlation are coherent. The plate already states that it is not an actual patient US/MRI image; retain that label and do not present the synthetic external probe positioning or anatomy inset as a diagnostic ultrasound example.",
+          "Figure 5: revise recommended. The resistance-to-impact-to-sport sequence is directionally consistent with progressive tendon loading, but the 800×767 SVG lacks measurable entry, progression, hold/regress and urgent-stop rules. It relies on vague terms such as confidence and next-day response without specifying repeatable function/load measures. Direct live inspection also shows the top subtitle clipped at the right boundary, so the source layout itself needs correction."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-07",
+        "checkedOn": "2026-12-22",
         "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-06-patellar-load",
         "pathsMatchArticleSrcHref": true,
+        "fullArticleBodyScanCount": 32,
+        "articleGitBlobSha": "662a5b55513c63419f02c5747150a57546af42f6",
         "images": [
           {
             "path": "assets/briefs/2026-10-06-patellar-load-anatomy.webp",
             "complete": true,
             "naturalWidth": 1000,
             "naturalHeight": 833,
+            "renderedWidth": 646,
+            "renderedHeight": 538,
             "bytes": 157668,
-            "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258"
+            "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258",
+            "usedBy": [
+              "2026-10-06-patellar-load"
+            ],
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-10-06-patellar-load-exam.webp",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 1097,
+            "renderedWidth": 646,
+            "renderedHeight": 591,
             "bytes": 206026,
-            "gitBlobSha": "7d4367b73b63fbae8e030c62e578deafba9cf0c9"
+            "gitBlobSha": "7d4367b73b63fbae8e030c62e578deafba9cf0c9",
+            "usedBy": [
+              "2026-10-06-patellar-load"
+            ],
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-10-06-patellar-load-decision.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 835,
+            "directOriginalVerified": true,
             "bytes": 1773,
-            "gitBlobSha": "74385e12e097920765a6137728e118bd02264b76"
+            "gitBlobSha": "74385e12e097920765a6137728e118bd02264b76",
+            "usedBy": [
+              "2026-10-06-patellar-load"
+            ],
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 800,
+            "directOriginalVerified": true,
             "bytes": 144704,
-            "gitBlobSha": "4547da44a05f42eaa4f9735658e5c27fff6fb68a"
+            "gitBlobSha": "4547da44a05f42eaa4f9735658e5c27fff6fb68a",
+            "usedBy": [
+              "2026-10-06-patellar-load"
+            ],
+            "renderedBlank": false
           },
           {
             "path": "assets/briefs/2026-10-06-patellar-load-progression.svg",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 767,
+            "directOriginalVerified": true,
             "bytes": 1575,
-            "gitBlobSha": "51d2c78aa4623f3fe2cf4ebcffb5ae352174a09f"
+            "gitBlobSha": "51d2c78aa4623f3fe2cf4ebcffb5ae352174a09f",
+            "usedBy": [
+              "2026-10-06-patellar-load"
+            ],
+            "renderedBlank": false,
+            "layoutIssue": "top subtitle clipped at right SVG boundary"
           }
         ],
         "duplicateGitBlobs": [
@@ -1731,7 +1761,8 @@
             ]
           }
         ]
-      }
+      },
+      "reviewPacketRefreshed": "2026-12-22"
     },
     {
       "id": "2026-09-29-pfp-stair-pain",
@@ -3685,13 +3716,13 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-07",
+      "previewDisplayed": "2026-12-22",
       "liveHttpsVerified": true,
       "duplicatePaths": [
         "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp"
       ],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Realistic general anterior-knee orientation, but not patellar-tendinopathy-specific; the exact blob is reused in the patellofemoral-pain article and does not isolate the proximal tendon footprint or verified safety boundaries."
+      "issueSummary": "Direct reinspection confirms a realistic general anterior-knee orientation plate, but it is not patellar-tendinopathy-specific, does not isolate the proximal tendon footprint or extensor-chain depth, and the exact blob is reused in the patellofemoral-pain article. Revise or explicitly approve only as shared general orientation."
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-decision.svg",
@@ -3700,11 +3731,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-07",
+      "previewDisplayed": "2026-12-22",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Accurate categories but no true conditional order, arrows or priority for extensor-mechanism/locking red flags versus tendon, PFP and Hoffa branches."
+      "issueSummary": "Clinically relevant categories, but the SVG is a stacked list rather than a conditional decision flow. Put acute extensor failure/true locking first, then connect tendon, PFP and Hoffa patterns to explicit next actions."
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-exam.webp",
@@ -3713,11 +3744,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-07",
+      "previewDisplayed": "2026-12-22",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent familiar-pain/load-response bundle; retain AI-reenactment, non-diagnostic-test and non-standardized-strength-measurement caveats."
+      "issueSummary": "Approve recommended only as an AI educational reenactment. Familiar-pain mapping, repeatable squat depth, resisted extension and supported step-down are recognizable; retain non-diagnostic and non-standardized-measurement caveats and keep test conditions constant."
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
@@ -3726,11 +3757,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-07",
+      "previewDisplayed": "2026-12-22",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Coherent long-axis/transverse orientation and anisotropy warning; retain explicit not-real-patient US/MRI and non-diagnostic-example labeling."
+      "issueSummary": "Approve recommended as an AI educational probe-orientation image. Long/transverse comparison and anisotropy warning are coherent; retain explicit not-real-patient US/MRI and non-diagnostic-example labeling."
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-imaging.svg",
@@ -3772,11 +3803,11 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-07",
+      "previewDisplayed": "2026-12-22",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Directionally appropriate sequence but lacks entry, advance, hold/regress and urgent-stop criteria tied to repeatable function/load and next-morning response."
+      "issueSummary": "Directionally appropriate progression, but no measurable entry, advance, hold/regress or urgent-stop criteria. Direct live inspection also confirms the top subtitle is clipped at the right SVG boundary."
     },
     {
       "path": "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
@@ -10788,6 +10819,177 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "Two current plantar-article originals and three associated legacy uninserted candidates were physically opened and re-presented, then checked against the live article, exact Git blobs, all 32 current article bodies, the current 119-file inventory and current clinical evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. The 15,008-byte WebP renders as a uniform blank gray field and remains exclusion-recommended. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-22",
+      "articleContext": "2026-10-06-patellar-load",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-06-patellar-load-anatomy.webp",
+        "assets/briefs/2026-10-06-patellar-load-exam.webp",
+        "assets/briefs/2026-10-06-patellar-load-decision.svg",
+        "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
+        "assets/briefs/2026-10-06-patellar-load-progression.svg"
+      ],
+      "inventoryClassification": "five_current_inserted_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-06-patellar-load-anatomy.webp": [
+            "2026-10-06-patellar-load"
+          ],
+          "assets/briefs/2026-10-06-patellar-load-exam.webp": [
+            "2026-10-06-patellar-load"
+          ],
+          "assets/briefs/2026-10-06-patellar-load-decision.svg": [
+            "2026-10-06-patellar-load"
+          ],
+          "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp": [
+            "2026-10-06-patellar-load"
+          ],
+          "assets/briefs/2026-10-06-patellar-load-progression.svg": [
+            "2026-10-06-patellar-load"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-06-patellar-load-anatomy.webp": true,
+          "assets/briefs/2026-10-06-patellar-load-exam.webp": true,
+          "assets/briefs/2026-10-06-patellar-load-decision.svg": true,
+          "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp": true,
+          "assets/briefs/2026-10-06-patellar-load-progression.svg": true
+        },
+        "articleGitBlobSha": "662a5b55513c63419f02c5747150a57546af42f6"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
+        "reviewStatusCounts": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-anatomy.webp",
+          "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258",
+          "duplicatePaths": [
+            "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp"
+          ],
+          "duplicateUsageContexts": [
+            "2026-09-29-pfp-stair-pain"
+          ]
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-exam.webp",
+          "gitBlobSha": "7d4367b73b63fbae8e030c62e578deafba9cf0c9",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-decision.svg",
+          "gitBlobSha": "74385e12e097920765a6137728e118bd02264b76",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
+          "gitBlobSha": "4547da44a05f42eaa4f9735658e5c27fff6fb68a",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-progression.svg",
+          "gitBlobSha": "51d2c78aa4623f3fe2cf4ebcffb5ae352174a09f",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-anatomy.webp",
+          "complete": true,
+          "naturalWidth": 1000,
+          "naturalHeight": 833,
+          "renderedWidth": 646,
+          "renderedHeight": 538,
+          "bytes": 157668,
+          "gitBlobSha": "a2b2368ccf17915e40f788e56930477edbbad258",
+          "usedBy": [
+            "2026-10-06-patellar-load"
+          ],
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-exam.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 1097,
+          "renderedWidth": 646,
+          "renderedHeight": 591,
+          "bytes": 206026,
+          "gitBlobSha": "7d4367b73b63fbae8e030c62e578deafba9cf0c9",
+          "usedBy": [
+            "2026-10-06-patellar-load"
+          ],
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-decision.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 835,
+          "directOriginalVerified": true,
+          "bytes": 1773,
+          "gitBlobSha": "74385e12e097920765a6137728e118bd02264b76",
+          "usedBy": [
+            "2026-10-06-patellar-load"
+          ],
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "directOriginalVerified": true,
+          "bytes": 144704,
+          "gitBlobSha": "4547da44a05f42eaa4f9735658e5c27fff6fb68a",
+          "usedBy": [
+            "2026-10-06-patellar-load"
+          ],
+          "renderedBlank": false
+        },
+        {
+          "path": "assets/briefs/2026-10-06-patellar-load-progression.svg",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 767,
+          "directOriginalVerified": true,
+          "bytes": 1575,
+          "gitBlobSha": "51d2c78aa4623f3fe2cf4ebcffb5ae352174a09f",
+          "usedBy": [
+            "2026-10-06-patellar-load"
+          ],
+          "renderedBlank": false,
+          "layoutIssue": "top subtitle clipped at right SVG boundary"
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39045713/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11792096/",
+        "https://pubmed.ncbi.nlm.nih.gov/33219115/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528703/",
+        "https://pubmed.ncbi.nlm.nih.gov/37633230/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "approve_recommended",
+        "figure3": "revise_recommended",
+        "figure4": "approve_recommended",
+        "figure5": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "All five current patellar-load article originals were physically opened and re-presented, checked against the live article, exact Git blobs, all 32 current article bodies and current patellar-tendinopathy evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. Figure 5 has a source-level right-edge clipping defect in its subtitle. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
