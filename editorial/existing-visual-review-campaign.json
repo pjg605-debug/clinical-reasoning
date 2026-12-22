@@ -1879,50 +1879,79 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-09",
+      "lastReviewBatchAt": "2026-12-23",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "revise_recommended",
-        "figure3": "approve_recommended",
+        "figure3": "approve_with_minor_revision_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the realistic 3D lateral-ankle rendering usefully shows the ATFL and CFL, syndesmosis, peroneal tendons and sural nerve, and its inset correctly emphasizes that the CFL lies deep to the peroneal tendons. Revise before approval because the illustrated superficial fibular nerve appears to descend too close to the lateral-malleolar/peroneal corridor rather than clearly emerging and crossing the anterolateral ankle; nearby vessels are not identified. Keep it as location orientation only, not a verified safe needling map.",
-          "Figure 2: the knee-to-wall panel and supported single-leg reach are recognizable, but revise the anterior-drawer panel. With the toes pointing right, anterior translation should be shown along the foot's anterior axis while the distal tibia is stabilized and the calcaneus/talus complex is drawn forward; the current vertical arrow can be read as lifting the heel upward. Also state ankle position/end-feel and compare sides without treating one test as diagnostic.",
-          "Figure 3: approve recommended as a compact reassessment sequence, not as a stand-alone diagnostic or management algorithm. It coherently separates history, dorsiflexion/basic function, mechanical laxity, sensorimotor/dynamic function and competing lesions, consistent with using CAIT/validated self-report plus a functional-test battery. Preserve standardized directions/conditions for SEBT or Y-Balance and hop tasks, and keep urgent imaging/referral criteria in the surrounding article text."
+          "Figure 1: AI-generated lateral-ankle orientation model is useful, but the label '경비인대결합' points to a single anterior band and can be mistaken for the full syndesmotic complex; the superficial fibular nerve course is simplified. Relabel the specific band/complex and add clearer orientation/provenance before treating it as validated anatomy.",
+          "Figure 2: knee-to-wall and bilateral comparison are readable. In the anterior-drawer panel the arrow reads vertically rather than as anterior talar/calcaneal translation relative to the stabilized tibia, and the balance panel is not clearly a standardized Y-Balance/SEBT task. Redraw direction and name the task precisely.",
+          "Figure 3: the staged reassessment is consistent with multi-domain CAI assessment, but add patient-reported confidence/readiness and clarify that no single test or unlabeled cutoff determines return to sport."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-09",
-        "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-05-ankle-giving-way",
-        "pathsMatchArticleSrcHref": true,
+        "date": "2026-12-23",
+        "articleGitBlobSha": "678124e74cd2eab8974790e481e3311049d031c1",
+        "articlesScanned": 32,
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp": true,
+          "assets/briefs/2026-10-05-ankle-giving-way-exam.webp": true,
+          "assets/briefs/2026-10-05-cai-reassessment.svg": true
+        },
         "images": [
           {
             "path": "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp",
-            "complete": true,
-            "naturalWidth": 1000,
-            "naturalHeight": 800,
             "bytes": 150138,
-            "gitBlobSha": "bb7c0817741ef1e0c05f1b3850b9441da8d670a5"
+            "width": 1000,
+            "height": 800,
+            "gitBlobSha": "bb7c0817741ef1e0c05f1b3850b9441da8d670a5",
+            "usedBy": [
+              "2026-10-05-ankle-giving-way"
+            ],
+            "exactGitBlobDuplicatePaths": [],
+            "articleDomLinked": true,
+            "directOriginalVerified": true,
+            "inlineRenderedInCloudViewport": true,
+            "inlineLazyLoadNotTriggeredInCloudViewport": false,
+            "note": "Live article eager image rendered at 646×517; direct original opened successfully."
           },
           {
             "path": "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
-            "complete": true,
-            "naturalWidth": 1200,
-            "naturalHeight": 800,
             "bytes": 145938,
-            "gitBlobSha": "f6d732afbf251c69681205d2da40dd1f9d1620fa"
+            "width": 1200,
+            "height": 800,
+            "gitBlobSha": "f6d732afbf251c69681205d2da40dd1f9d1620fa",
+            "usedBy": [
+              "2026-10-05-ankle-giving-way"
+            ],
+            "exactGitBlobDuplicatePaths": [],
+            "articleDomLinked": true,
+            "directOriginalVerified": true,
+            "inlineRenderedInCloudViewport": false,
+            "inlineLazyLoadNotTriggeredInCloudViewport": true,
+            "note": "Article DOM src/href confirmed; direct live original opened successfully. Cloud audit viewport did not trigger the inline lazy loader."
           },
           {
             "path": "assets/briefs/2026-10-05-cai-reassessment.svg",
-            "complete": true,
-            "naturalWidth": 800,
-            "naturalHeight": 1120,
             "bytes": 5813,
-            "gitBlobSha": "99866e1597af7ad09537edb79cb1417d182361f2"
+            "width": 800,
+            "height": 1120,
+            "gitBlobSha": "99866e1597af7ad09537edb79cb1417d182361f2",
+            "usedBy": [
+              "2026-10-05-ankle-giving-way"
+            ],
+            "exactGitBlobDuplicatePaths": [],
+            "articleDomLinked": true,
+            "directOriginalVerified": true,
+            "inlineRenderedInCloudViewport": false,
+            "inlineLazyLoadNotTriggeredInCloudViewport": true,
+            "note": "Article DOM src/href confirmed; direct live original opened successfully. Cloud audit viewport did not trigger the inline lazy loader."
           }
-        ],
-        "duplicateGitBlobs": []
-      }
+        ]
+      },
+      "reviewPacketRefreshed": "2026-12-23"
     },
     {
       "id": "2026-09-28-achilles-function",
@@ -3646,11 +3675,26 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-09",
+      "previewDisplayed": "2026-12-23",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Knee-to-wall and supported reach are recognizable, but the anterior-drawer arrow is vertical rather than along anterior translation and can misteach the maneuver; ankle position and end-feel are also unspecified."
+      "issueSummary": "Knee-to-wall and supported reach are recognizable, but the anterior-drawer arrow is vertical rather than along anterior translation and can misteach the maneuver; ankle position and end-feel are also unspecified.",
+      "reviewNotes": "Figure 2: knee-to-wall and bilateral comparison are readable. In the anterior-drawer panel the arrow reads vertically rather than as anterior talar/calcaneal translation relative to the stabilized tibia, and the balance panel is not clearly a standardized Y-Balance/SEBT task. Redraw direction and name the task precisely.",
+      "verification": {
+        "date": "2026-12-23",
+        "bytes": 145938,
+        "width": 1200,
+        "height": 800,
+        "gitBlobSha": "f6d732afbf251c69681205d2da40dd1f9d1620fa",
+        "usedBy": [
+          "2026-10-05-ankle-giving-way"
+        ],
+        "exactGitBlobDuplicatePaths": [],
+        "articleSrcHrefConfirmed": true,
+        "directLiveOriginalVerified": true,
+        "publicMainModified": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp",
@@ -3659,11 +3703,26 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-09",
+      "previewDisplayed": "2026-12-23",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Realistic 3D orientation and useful CFL–peroneal depth inset, but the superficial fibular nerve course is not clearly anatomically faithful and vessels are unlabeled; not a safe-needling map."
+      "issueSummary": "Realistic 3D orientation and useful CFL–peroneal depth inset, but the superficial fibular nerve course is not clearly anatomically faithful and vessels are unlabeled; not a safe-needling map.",
+      "reviewNotes": "Figure 1: AI-generated lateral-ankle orientation model is useful, but the label '경비인대결합' points to a single anterior band and can be mistaken for the full syndesmotic complex; the superficial fibular nerve course is simplified. Relabel the specific band/complex and add clearer orientation/provenance before treating it as validated anatomy.",
+      "verification": {
+        "date": "2026-12-23",
+        "bytes": 150138,
+        "width": 1000,
+        "height": 800,
+        "gitBlobSha": "bb7c0817741ef1e0c05f1b3850b9441da8d670a5",
+        "usedBy": [
+          "2026-10-05-ankle-giving-way"
+        ],
+        "exactGitBlobDuplicatePaths": [],
+        "articleSrcHrefConfirmed": true,
+        "directLiveOriginalVerified": true,
+        "publicMainModified": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-05-cai-anatomy.svg",
@@ -3703,11 +3762,26 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-09",
+      "previewDisplayed": "2026-12-23",
       "liveHttpsVerified": true,
       "duplicatePaths": [],
-      "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent staged reassessment checklist; approve as a sequence aid only, with standardized functional-test conditions and referral/red-flag decisions retained in surrounding text."
+      "preliminaryRecommendation": "approve_with_minor_revision_recommended",
+      "issueSummary": "Clinically coherent staged reassessment checklist; approve as a sequence aid only, with standardized functional-test conditions and referral/red-flag decisions retained in surrounding text.",
+      "reviewNotes": "Figure 3: the staged reassessment is consistent with multi-domain CAI assessment, but add patient-reported confidence/readiness and clarify that no single test or unlabeled cutoff determines return to sport.",
+      "verification": {
+        "date": "2026-12-23",
+        "bytes": 5813,
+        "width": 800,
+        "height": 1120,
+        "gitBlobSha": "99866e1597af7ad09537edb79cb1417d182361f2",
+        "usedBy": [
+          "2026-10-05-ankle-giving-way"
+        ],
+        "exactGitBlobDuplicatePaths": [],
+        "articleSrcHrefConfirmed": true,
+        "directLiveOriginalVerified": true,
+        "publicMainModified": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-anatomy.webp",
@@ -10990,6 +11064,128 @@
       "userDecision": "pending",
       "mainModified": false,
       "note": "All five current patellar-load article originals were physically opened and re-presented, checked against the live article, exact Git blobs, all 32 current article bodies and current patellar-tendinopathy evidence. All five reviewStatus values remain pending_user_review and all userApproval values remain null. Figure 5 has a source-level right-edge clipping defect in its subtitle. Public main was not modified."
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-23",
+      "articleContext": "2026-10-05-ankle-giving-way",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp",
+        "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
+        "assets/briefs/2026-10-05-cai-reassessment.svg"
+      ],
+      "inventoryClassification": "three_current_inserted_figures",
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "usedBy": {
+          "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp": [
+            "2026-10-05-ankle-giving-way"
+          ],
+          "assets/briefs/2026-10-05-ankle-giving-way-exam.webp": [
+            "2026-10-05-ankle-giving-way"
+          ],
+          "assets/briefs/2026-10-05-cai-reassessment.svg": [
+            "2026-10-05-ankle-giving-way"
+          ]
+        },
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp": true,
+          "assets/briefs/2026-10-05-ankle-giving-way-exam.webp": true,
+          "assets/briefs/2026-10-05-cai-reassessment.svg": true
+        },
+        "articleGitBlobSha": "678124e74cd2eab8974790e481e3311049d031c1"
+      },
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
+        "reviewStatusCounts": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        }
+      },
+      "exactGitBlobDuplicates": [
+        {
+          "path": "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp",
+          "gitBlobSha": "bb7c0817741ef1e0c05f1b3850b9441da8d670a5",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
+          "gitBlobSha": "f6d732afbf251c69681205d2da40dd1f9d1620fa",
+          "duplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-05-cai-reassessment.svg",
+          "gitBlobSha": "99866e1597af7ad09537edb79cb1417d182361f2",
+          "duplicatePaths": []
+        }
+      ],
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp",
+          "bytes": 150138,
+          "width": 1000,
+          "height": 800,
+          "gitBlobSha": "bb7c0817741ef1e0c05f1b3850b9441da8d670a5",
+          "usedBy": [
+            "2026-10-05-ankle-giving-way"
+          ],
+          "exactGitBlobDuplicatePaths": [],
+          "articleDomLinked": true,
+          "directOriginalVerified": true,
+          "inlineRenderedInCloudViewport": true,
+          "inlineLazyLoadNotTriggeredInCloudViewport": false,
+          "note": "Live article eager image rendered at 646×517; direct original opened successfully."
+        },
+        {
+          "path": "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
+          "bytes": 145938,
+          "width": 1200,
+          "height": 800,
+          "gitBlobSha": "f6d732afbf251c69681205d2da40dd1f9d1620fa",
+          "usedBy": [
+            "2026-10-05-ankle-giving-way"
+          ],
+          "exactGitBlobDuplicatePaths": [],
+          "articleDomLinked": true,
+          "directOriginalVerified": true,
+          "inlineRenderedInCloudViewport": false,
+          "inlineLazyLoadNotTriggeredInCloudViewport": true,
+          "note": "Article DOM src/href confirmed; direct live original opened successfully. Cloud audit viewport did not trigger the inline lazy loader."
+        },
+        {
+          "path": "assets/briefs/2026-10-05-cai-reassessment.svg",
+          "bytes": 5813,
+          "width": 800,
+          "height": 1120,
+          "gitBlobSha": "99866e1597af7ad09537edb79cb1417d182361f2",
+          "usedBy": [
+            "2026-10-05-ankle-giving-way"
+          ],
+          "exactGitBlobDuplicatePaths": [],
+          "articleDomLinked": true,
+          "directOriginalVerified": true,
+          "inlineRenderedInCloudViewport": false,
+          "inlineLazyLoadNotTriggeredInCloudViewport": true,
+          "note": "Article DOM src/href confirmed; direct live original opened successfully. Cloud audit viewport did not trigger the inline lazy loader."
+        }
+      ],
+      "evidenceSources": [
+        "https://www.orthopt.org/uploads/content_files/files/jospt.2021.0302.pdf",
+        "https://bjsm.bmj.com/content/55/22/1270",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3917288/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "approve_with_minor_revision_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false,
+      "note": "All three current originals were physically opened and re-presented, checked against the live article, exact Git blobs, all 32 current article bodies and current ankle-instability evidence. All three reviewStatus values remain pending_user_review and all userApproval values remain null. Public main was not modified."
     }
   ],
   "mainUnchangedUntilAuthorized": true,
