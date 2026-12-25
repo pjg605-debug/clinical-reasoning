@@ -305,69 +305,72 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-27",
+      "lastReviewBatchAt": "2026-12-26",
       "preliminaryRecommendation": {
-        "figure1": "revise_recommended",
-        "figure2": "approve_recommended",
-        "figure3": "approve_recommended",
+        "figure1": "priority_replace_inset_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the 3D cutaway usefully shows the right femoral head weight-bearing dome, subchondral region, neck and a vascular course, and it explicitly says the image is for location understanding rather than a needling path. However, the inset labelled 'MRI 관상면' is a synthetic MRI-like rendering without source/provenance; it can be mistaken for an actual patient MRI and overstates confidence in the exact appearance/placement of marrow edema, necrotic segment and subchondral fracture. Revise or replace the inset, at minimum label it '합성 도해·실제 MRI 아님'; do not treat it as diagnostic imaging.",
-          "Figure 2: antalgic gait/right stance-time observation, passive internal rotation near 90° hip flexion with groin-pain reproduction, and bilateral log-roll comparison are clinically coherent. The image also states that the sequence is not a stand-alone confirmatory test. These findings only raise an intra-articular/hip hypothesis and do not diagnose osteonecrosis. Approve recommended.",
-          "Figure 3: the pathway appropriately starts with risk/red-flag screening, obtains AP plus frog-leg radiographs, uses noncontrast MRI when suspicion persists despite normal or suspicious radiographs, and separates pre-collapse early orthopaedic consultation from suspected subchondral fracture/collapse. CT can help define bony architecture when collapse is known or surgery is planned, but it is not mandatory for every case and should not be read as routine staging after adequate radiography/MRI. Approve recommended with this interpretation."
+          "Priority replacement of MRI-like inset: the 'MRI 관상면' label does not disclose that provenance/sequence was not established. Replace with a rights-cleared, de-identified and independently verified example, or a visibly schematic image labeled '교육용 모식도·실제 MRI 아님'. Distinguish necrotic extent, adjacent edema and subchondral fracture; illustrated vessel identity and depth are not anatomically validated. Retain no-needling-path warning.",
+          "Revise gait panel: the short horizontal bracket labeled '우측 지지시간' resembles a distance measure and a single frame cannot measure stance time. Show right and left stance phases on a time axis or a sequence, and clarify supported limb, knee/foot motion, gentle passive internal rotation direction and bilateral log-roll in the remaining panels. Preserve non-diagnostic warning. Photo provenance/license unverified.",
+          "Revise pathway: the urgent bypass is written in the footer but should be a distinct safety gate preceding routine AP/frog-leg imaging. Spell out noncontrast MRI when suspicion persists after normal or suspicious radiographs. Replace blanket 'CT 또는 MRI로 병기 확정' with problem-oriented cross-sectional evaluation for subchondral fracture/collapse when indicated, and separate ARCO III (subchondral/necrotic-zone fracture, possible depression) from IV (radiographic secondary osteoarthritis). Three-column small text may need zoom; mobile device untested."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-27",
-        "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-13-hip-osteonecrosis-mri",
+        "date": "2026-12-26",
         "articleGitBlobSha": "020308510d440e37805454dad5030dabc95a0c05",
-        "pathsMatchArticleSrcHref": true,
+        "articlesScanned": 32,
         "images": [
           {
             "path": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+            "bytes": 134658,
+            "gitBlobSha": "6dba523469195d3870317e488d9952033ac69e59",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 533,
-            "bytes": 134658,
-            "gitBlobSha": "6dba523469195d3870317e488d9952033ac69e59",
+            "renderedWidth": 646,
+            "renderedHeight": 430,
             "usedBy": [
               "2026-10-13-hip-osteonecrosis-mri"
             ],
-            "duplicatePaths": [],
-            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
-            "renderedBlank": false
+            "srcHrefMatch": true,
+            "exactGitBlobDuplicatePaths": []
           },
           {
             "path": "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+            "bytes": 78010,
+            "gitBlobSha": "4ea8f043adfee25223397234ae216cd39296d1c5",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 533,
-            "bytes": 78010,
-            "gitBlobSha": "4ea8f043adfee25223397234ae216cd39296d1c5",
+            "renderedWidth": 646,
+            "renderedHeight": 430,
             "usedBy": [
               "2026-10-13-hip-osteonecrosis-mri"
             ],
-            "duplicatePaths": [],
-            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
-            "renderedBlank": false
+            "srcHrefMatch": true,
+            "exactGitBlobDuplicatePaths": []
           },
           {
             "path": "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
+            "bytes": 3941,
+            "gitBlobSha": "de8554d38709e281e3202b1b60b1cf023f57a4e8",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 800,
-            "bytes": 3941,
-            "gitBlobSha": "de8554d38709e281e3202b1b60b1cf023f57a4e8",
+            "renderedWidth": 646,
+            "renderedHeight": 431,
             "usedBy": [
               "2026-10-13-hip-osteonecrosis-mri"
             ],
-            "duplicatePaths": [],
-            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
-            "renderedBlank": false
+            "srcHrefMatch": true,
+            "exactGitBlobDuplicatePaths": []
           }
-        ]
+        ],
+        "viewportNote": "All embedded figures loaded at 646 CSS px. Not a physical mobile test."
       },
-      "reviewPacketRefreshed": "2026-11-27"
+      "reviewPacketRefreshed": "2026-12-26"
     },
     {
       "id": "2026-10-12-meniscus-exam-mri",
@@ -4142,10 +4145,28 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-27",
+      "previewDisplayed": "2026-12-26",
       "preliminaryVisualNotes": "Figure 1: the 3D cutaway usefully shows the right femoral head weight-bearing dome, subchondral region, neck and a vascular course, and it explicitly says the image is for location understanding rather than a needling path. However, the inset labelled 'MRI 관상면' is a synthetic MRI-like rendering without source/provenance; it can be mistaken for an actual patient MRI and overstates confidence in the exact appearance/placement of marrow edema, necrotic segment and subchondral fracture. Revise or replace the inset, at minimum label it '합성 도해·실제 MRI 아님'; do not treat it as diagnostic imaging.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-27"
+      "reviewPacketRefreshed": "2026-12-26",
+      "preliminaryRecommendation": "priority_replace_inset_recommended",
+      "reviewNotes": "Priority replacement of MRI-like inset: the 'MRI 관상면' label does not disclose that provenance/sequence was not established. Replace with a rights-cleared, de-identified and independently verified example, or a visibly schematic image labeled '교육용 모식도·실제 MRI 아님'. Distinguish necrotic extent, adjacent edema and subchondral fracture; illustrated vessel identity and depth are not anatomically validated. Retain no-needling-path warning.",
+      "verification": {
+        "date": "2026-12-26",
+        "path": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+        "bytes": 134658,
+        "gitBlobSha": "6dba523469195d3870317e488d9952033ac69e59",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 533,
+        "renderedWidth": 646,
+        "renderedHeight": 430,
+        "usedBy": [
+          "2026-10-13-hip-osteonecrosis-mri"
+        ],
+        "srcHrefMatch": true,
+        "exactGitBlobDuplicatePaths": []
+      }
     },
     {
       "path": "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
@@ -4154,10 +4175,28 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-27",
+      "previewDisplayed": "2026-12-26",
       "preliminaryVisualNotes": "Figure 3: the pathway appropriately starts with risk/red-flag screening, obtains AP plus frog-leg radiographs, uses noncontrast MRI when suspicion persists despite normal or suspicious radiographs, and separates pre-collapse early orthopaedic consultation from suspected subchondral fracture/collapse. CT can help define bony architecture when collapse is known or surgery is planned, but it is not mandatory for every case and should not be read as routine staging after adequate radiography/MRI. Approve recommended with this interpretation.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-27"
+      "reviewPacketRefreshed": "2026-12-26",
+      "preliminaryRecommendation": "revise_recommended",
+      "reviewNotes": "Revise pathway: the urgent bypass is written in the footer but should be a distinct safety gate preceding routine AP/frog-leg imaging. Spell out noncontrast MRI when suspicion persists after normal or suspicious radiographs. Replace blanket 'CT 또는 MRI로 병기 확정' with problem-oriented cross-sectional evaluation for subchondral fracture/collapse when indicated, and separate ARCO III (subchondral/necrotic-zone fracture, possible depression) from IV (radiographic secondary osteoarthritis). Three-column small text may need zoom; mobile device untested.",
+      "verification": {
+        "date": "2026-12-26",
+        "path": "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
+        "bytes": 3941,
+        "gitBlobSha": "de8554d38709e281e3202b1b60b1cf023f57a4e8",
+        "complete": true,
+        "naturalWidth": 1200,
+        "naturalHeight": 800,
+        "renderedWidth": 646,
+        "renderedHeight": 431,
+        "usedBy": [
+          "2026-10-13-hip-osteonecrosis-mri"
+        ],
+        "srcHrefMatch": true,
+        "exactGitBlobDuplicatePaths": []
+      }
     },
     {
       "path": "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
@@ -4166,10 +4205,28 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-27",
+      "previewDisplayed": "2026-12-26",
       "preliminaryVisualNotes": "Figure 2: antalgic gait/right stance-time observation, passive internal rotation near 90° hip flexion with groin-pain reproduction, and bilateral log-roll comparison are clinically coherent. The image also states that the sequence is not a stand-alone confirmatory test. These findings only raise an intra-articular/hip hypothesis and do not diagnose osteonecrosis. Approve recommended.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-27"
+      "reviewPacketRefreshed": "2026-12-26",
+      "preliminaryRecommendation": "revise_recommended",
+      "reviewNotes": "Revise gait panel: the short horizontal bracket labeled '우측 지지시간' resembles a distance measure and a single frame cannot measure stance time. Show right and left stance phases on a time axis or a sequence, and clarify supported limb, knee/foot motion, gentle passive internal rotation direction and bilateral log-roll in the remaining panels. Preserve non-diagnostic warning. Photo provenance/license unverified.",
+      "verification": {
+        "date": "2026-12-26",
+        "path": "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+        "bytes": 78010,
+        "gitBlobSha": "4ea8f043adfee25223397234ae216cd39296d1c5",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 533,
+        "renderedWidth": 646,
+        "renderedHeight": 430,
+        "usedBy": [
+          "2026-10-13-hip-osteonecrosis-mri"
+        ],
+        "srcHrefMatch": true,
+        "exactGitBlobDuplicatePaths": []
+      }
     },
     {
       "path": "assets/briefs/2026-10-14-cervical-radiculopathy-anatomy.webp",
@@ -11492,6 +11549,101 @@
       },
       "userDecision": "pending",
       "mainModified": false
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-26",
+      "articleContext": "2026-10-13-hip-osteonecrosis-mri",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+        "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+        "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg"
+      ],
+      "inventoryClassification": "three_current_inserted_figures",
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "bodyInserted": 90,
+        "uninserted": 29,
+        "exactBlobDuplicateGroups": 11,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
+        "reviewStatusCounts": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        },
+        "recordedFinalStatesMatchRepositorySource": true
+      },
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "articleGitBlobSha": "020308510d440e37805454dad5030dabc95a0c05",
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp": true,
+          "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp": true,
+          "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg": true
+        }
+      },
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+          "bytes": 134658,
+          "gitBlobSha": "6dba523469195d3870317e488d9952033ac69e59",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 533,
+          "renderedWidth": 646,
+          "renderedHeight": 430,
+          "usedBy": [
+            "2026-10-13-hip-osteonecrosis-mri"
+          ],
+          "srcHrefMatch": true,
+          "exactGitBlobDuplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+          "bytes": 78010,
+          "gitBlobSha": "4ea8f043adfee25223397234ae216cd39296d1c5",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 533,
+          "renderedWidth": 646,
+          "renderedHeight": 430,
+          "usedBy": [
+            "2026-10-13-hip-osteonecrosis-mri"
+          ],
+          "srcHrefMatch": true,
+          "exactGitBlobDuplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
+          "bytes": 3941,
+          "gitBlobSha": "de8554d38709e281e3202b1b60b1cf023f57a4e8",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "renderedWidth": 646,
+          "renderedHeight": 431,
+          "usedBy": [
+            "2026-10-13-hip-osteonecrosis-mri"
+          ],
+          "srcHrefMatch": true,
+          "exactGitBlobDuplicatePaths": []
+        }
+      ],
+      "evidenceSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/31866252/",
+        "https://acsearch.acr.org/docs/69420/Narrative/",
+        "https://pubmed.ncbi.nlm.nih.gov/41967526/",
+        "https://www.aaos.org/globalassets/quality-and-practice-resources/external-quality-products/arco/arco-management-of-nontraumatic-osteonecrosis-ot-the-femoral-head.pdf"
+      ],
+      "recommendations": {
+        "figure1": "priority_replace_inset_recommended",
+        "figure2": "revise_recommended",
+        "figure3": "revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false
     }
   ],
   "mainUnchangedUntilAuthorized": true,
@@ -11520,7 +11672,7 @@
     }
   },
   "repositoryInventorySnapshot": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
     "articlesScanned": 32,
     "assetFileCount": 119,
