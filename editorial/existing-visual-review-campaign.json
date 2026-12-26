@@ -385,69 +385,72 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-11-28",
+      "lastReviewBatchAt": "2026-12-27",
       "preliminaryRecommendation": {
-        "figure1": "approve_recommended",
-        "figure2": "revise_recommended",
-        "figure3": "approve_recommended",
+        "figure1": "revise_recommended",
+        "figure2": "replace_panel_recommended",
+        "figure3": "priority_revise_recommended",
         "status": "advisory_only_user_decision_pending",
         "notes": [
-          "Figure 1: the 3D virtual-anatomy rendering correctly presents a right knee in anterior view with the fibular/lateral side on the viewer's left, separates the medial and lateral menisci, and shows the medial meniscus relationship to the medial collateral ligament in frontal and axial views. The caption appropriately says that anatomy or a single imaging sign does not establish the pain source. Approve recommended as an educational rendering, not a patient MRI or cadaver photograph.",
-          "Figure 2: the history/function panel and supported stop warning are useful, but the McMurray panel compresses full flexion, tibial rotation, varus/valgus stress and progressive extension into one still image. The Thessaly panel shows the weight-bearing foot on the forefoot/with the heel raised rather than clearly flat and planted, and does not clearly demonstrate repeated two-way body-and-knee rotation at about 20 degrees. Revise to a multi-step sequence before using it as a technique guide. Joint-line tenderness, McMurray and Thessaly are probability modifiers best interpreted together; no single test independently confirms a tear.",
-          "Figure 3: the pathway appropriately separates true locking, acute large effusion/extension block, and fracture or infection concern from concordant nonurgent examination and discordant osteoarthritis/patellofemoral/ligament/cartilage patterns. It frames noncontrast MRI as useful when it will change referral, surgery or loading decisions rather than as an automatic consequence of one positive special test. Approve recommended. For acute isolated tears AAOS identifies MRI as the preferred diagnostic imaging, and for chronic knee pain with suspected meniscal abnormality after radiographs ACR rates noncontrast MRI usually appropriate."
+          "Revise educational anatomy inset: frontal view uses the fibular side consistently for lateral, but axial view lacks anterior/posterior orientation and viewing direction; both menisci look nearly closed in the inset, obscuring the medial opening and horn/root attachment landmarks. Add orientation and distinguish fibrocartilage from hyaline articular cartilage; label this a virtual schematic, not MRI or a procedural depth atlas. Exact soft-tissue/neurovascular depth and production rights not independently verified.",
+          "Replace Thessaly panel if used for technique instruction: the single-leg stance foot and floor contact are not verifiable in the crop, and the rotation arrows do not clearly tie motion to the planted test leg. Show full foot/floor and supported side, clinical stopping condition and distinguish intermittent clicking from a fixed extension block. Clarify McMurray hand roles and motion relative to tibia and joint line. Preserve the no-single-test conclusion. Production source/license not independently verified.",
+          "Prioritize revision of urgent triage: current single YES box groups mechanical extension block, large acute effusion and suspected fracture/infection with an MRI line. Separate suspected infection (urgent evaluation and aspirate without waiting for meniscal MRI), acute trauma with suspected fracture (initial plain radiographs when indicated), and true mechanical block/displaced tear (prompt orthopedic evaluation). Preserve management-changing MRI branch and separate early reassessment if symptoms worsen from routine 4–6 week reassessment. Mobile small text not independently tested."
         ]
       },
       "liveVerification": {
-        "checkedOn": "2026-11-28",
-        "article": "https://pjg605-debug.github.io/clinical-reasoning/#2026-10-12-meniscus-exam-mri",
+        "date": "2026-12-27",
         "articleGitBlobSha": "6e47bbeb7507994e3b4b436b18e06c646c53c788",
-        "pathsMatchArticleSrcHref": true,
+        "articlesScanned": 32,
         "images": [
           {
             "path": "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+            "bytes": 65518,
+            "gitBlobSha": "da1a106d4a1b11289f4164b1ff8611189e03b7be",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 533,
-            "bytes": 65518,
-            "gitBlobSha": "da1a106d4a1b11289f4164b1ff8611189e03b7be",
+            "renderedWidth": 646,
+            "renderedHeight": 430,
             "usedBy": [
               "2026-10-12-meniscus-exam-mri"
             ],
-            "duplicatePaths": [],
-            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
-            "renderedBlank": false
+            "srcHrefMatch": true,
+            "exactGitBlobDuplicatePaths": []
           },
           {
             "path": "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+            "bytes": 58294,
+            "gitBlobSha": "5cd0d8fa87b4f7c1dd6d559356509cc5d150018d",
             "complete": true,
             "naturalWidth": 800,
             "naturalHeight": 533,
-            "bytes": 58294,
-            "gitBlobSha": "5cd0d8fa87b4f7c1dd6d559356509cc5d150018d",
+            "renderedWidth": 646,
+            "renderedHeight": 430,
             "usedBy": [
               "2026-10-12-meniscus-exam-mri"
             ],
-            "duplicatePaths": [],
-            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
-            "renderedBlank": false
+            "srcHrefMatch": true,
+            "exactGitBlobDuplicatePaths": []
           },
           {
             "path": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
+            "bytes": 4332,
+            "gitBlobSha": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
             "complete": true,
             "naturalWidth": 1200,
             "naturalHeight": 760,
-            "bytes": 4332,
-            "gitBlobSha": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
+            "renderedWidth": 646,
+            "renderedHeight": 409,
             "usedBy": [
               "2026-10-12-meniscus-exam-mri"
             ],
-            "duplicatePaths": [],
-            "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
-            "renderedBlank": false
+            "srcHrefMatch": true,
+            "exactGitBlobDuplicatePaths": []
           }
-        ]
+        ],
+        "viewportNote": "All embedded figures loaded at 646 CSS px. Not a physical mobile test."
       },
-      "reviewPacketRefreshed": "2026-11-28"
+      "reviewPacketRefreshed": "2026-12-27"
     },
     {
       "id": "2026-10-11-elbow-function-update",
@@ -4109,10 +4112,28 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-28",
+      "previewDisplayed": "2026-12-27",
       "preliminaryVisualNotes": "Figure 1: the 3D virtual-anatomy rendering correctly presents a right knee in anterior view with the fibular/lateral side on the viewer's left, separates the medial and lateral menisci, and shows the medial meniscus relationship to the medial collateral ligament in frontal and axial views. The caption appropriately says that anatomy or a single imaging sign does not establish the pain source. Approve recommended as an educational rendering, not a patient MRI or cadaver photograph.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-28"
+      "reviewPacketRefreshed": "2026-12-27",
+      "preliminaryRecommendation": "revise_recommended",
+      "reviewNotes": "Revise educational anatomy inset: frontal view uses the fibular side consistently for lateral, but axial view lacks anterior/posterior orientation and viewing direction; both menisci look nearly closed in the inset, obscuring the medial opening and horn/root attachment landmarks. Add orientation and distinguish fibrocartilage from hyaline articular cartilage; label this a virtual schematic, not MRI or a procedural depth atlas. Exact soft-tissue/neurovascular depth and production rights not independently verified.",
+      "verification": {
+        "date": "2026-12-27",
+        "path": "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+        "bytes": 65518,
+        "gitBlobSha": "da1a106d4a1b11289f4164b1ff8611189e03b7be",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 533,
+        "renderedWidth": 646,
+        "renderedHeight": 430,
+        "usedBy": [
+          "2026-10-12-meniscus-exam-mri"
+        ],
+        "srcHrefMatch": true,
+        "exactGitBlobDuplicatePaths": []
+      }
     },
     {
       "path": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
@@ -4121,10 +4142,28 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-28",
+      "previewDisplayed": "2026-12-27",
       "preliminaryVisualNotes": "Figure 3: the pathway appropriately separates true locking, acute large effusion/extension block, and fracture or infection concern from concordant nonurgent examination and discordant osteoarthritis/patellofemoral/ligament/cartilage patterns. It frames noncontrast MRI as useful when it will change referral, surgery or loading decisions rather than as an automatic consequence of one positive special test. Approve recommended. For acute isolated tears AAOS identifies MRI as the preferred diagnostic imaging, and for chronic knee pain with suspected meniscal abnormality after radiographs ACR rates noncontrast MRI usually appropriate.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-28"
+      "reviewPacketRefreshed": "2026-12-27",
+      "preliminaryRecommendation": "priority_revise_recommended",
+      "reviewNotes": "Prioritize revision of urgent triage: current single YES box groups mechanical extension block, large acute effusion and suspected fracture/infection with an MRI line. Separate suspected infection (urgent evaluation and aspirate without waiting for meniscal MRI), acute trauma with suspected fracture (initial plain radiographs when indicated), and true mechanical block/displaced tear (prompt orthopedic evaluation). Preserve management-changing MRI branch and separate early reassessment if symptoms worsen from routine 4–6 week reassessment. Mobile small text not independently tested.",
+      "verification": {
+        "date": "2026-12-27",
+        "path": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
+        "bytes": 4332,
+        "gitBlobSha": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
+        "complete": true,
+        "naturalWidth": 1200,
+        "naturalHeight": 760,
+        "renderedWidth": 646,
+        "renderedHeight": 409,
+        "usedBy": [
+          "2026-10-12-meniscus-exam-mri"
+        ],
+        "srcHrefMatch": true,
+        "exactGitBlobDuplicatePaths": []
+      }
     },
     {
       "path": "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
@@ -4133,10 +4172,28 @@
       "reviewStatus": "pending_user_review",
       "linkedInRecentFive": false,
       "userApproval": null,
-      "previewDisplayed": "2026-11-28",
+      "previewDisplayed": "2026-12-27",
       "preliminaryVisualNotes": "Figure 2: the history/function panel and supported stop warning are useful, but the McMurray panel compresses full flexion, tibial rotation, varus/valgus stress and progressive extension into one still image. The Thessaly panel shows the weight-bearing foot on the forefoot/with the heel raised rather than clearly flat and planted, and does not clearly demonstrate repeated two-way body-and-knee rotation at about 20 degrees. Revise to a multi-step sequence before using it as a technique guide. Joint-line tenderness, McMurray and Thessaly are probability modifiers best interpreted together; no single test independently confirms a tear.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-28"
+      "reviewPacketRefreshed": "2026-12-27",
+      "preliminaryRecommendation": "replace_panel_recommended",
+      "reviewNotes": "Replace Thessaly panel if used for technique instruction: the single-leg stance foot and floor contact are not verifiable in the crop, and the rotation arrows do not clearly tie motion to the planted test leg. Show full foot/floor and supported side, clinical stopping condition and distinguish intermittent clicking from a fixed extension block. Clarify McMurray hand roles and motion relative to tibia and joint line. Preserve the no-single-test conclusion. Production source/license not independently verified.",
+      "verification": {
+        "date": "2026-12-27",
+        "path": "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+        "bytes": 58294,
+        "gitBlobSha": "5cd0d8fa87b4f7c1dd6d559356509cc5d150018d",
+        "complete": true,
+        "naturalWidth": 800,
+        "naturalHeight": 533,
+        "renderedWidth": 646,
+        "renderedHeight": 430,
+        "usedBy": [
+          "2026-10-12-meniscus-exam-mri"
+        ],
+        "srcHrefMatch": true,
+        "exactGitBlobDuplicatePaths": []
+      }
     },
     {
       "path": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
@@ -11644,6 +11701,101 @@
       },
       "userDecision": "pending",
       "mainModified": false
+    },
+    {
+      "event": "pending-user-review-batch-refreshed",
+      "date": "2026-12-27",
+      "articleContext": "2026-10-12-meniscus-exam-mri",
+      "previewsDisplayed": [
+        "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+        "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+        "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg"
+      ],
+      "inventoryClassification": "three_current_inserted_figures",
+      "currentInventory": {
+        "articles": 32,
+        "assets": 119,
+        "bodyInserted": 90,
+        "uninserted": 29,
+        "exactBlobDuplicateGroups": 11,
+        "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
+        "reviewStatusCounts": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        },
+        "recordedFinalStatesMatchRepositorySource": true
+      },
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "articleGitBlobSha": "6e47bbeb7507994e3b4b436b18e06c646c53c788",
+        "srcAndHrefConfirmed": {
+          "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp": true,
+          "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp": true,
+          "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg": true
+        }
+      },
+      "liveVerification": [
+        {
+          "path": "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+          "bytes": 65518,
+          "gitBlobSha": "da1a106d4a1b11289f4164b1ff8611189e03b7be",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 533,
+          "renderedWidth": 646,
+          "renderedHeight": 430,
+          "usedBy": [
+            "2026-10-12-meniscus-exam-mri"
+          ],
+          "srcHrefMatch": true,
+          "exactGitBlobDuplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+          "bytes": 58294,
+          "gitBlobSha": "5cd0d8fa87b4f7c1dd6d559356509cc5d150018d",
+          "complete": true,
+          "naturalWidth": 800,
+          "naturalHeight": 533,
+          "renderedWidth": 646,
+          "renderedHeight": 430,
+          "usedBy": [
+            "2026-10-12-meniscus-exam-mri"
+          ],
+          "srcHrefMatch": true,
+          "exactGitBlobDuplicatePaths": []
+        },
+        {
+          "path": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
+          "bytes": 4332,
+          "gitBlobSha": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
+          "complete": true,
+          "naturalWidth": 1200,
+          "naturalHeight": 760,
+          "renderedWidth": 646,
+          "renderedHeight": 409,
+          "usedBy": [
+            "2026-10-12-meniscus-exam-mri"
+          ],
+          "srcHrefMatch": true,
+          "exactGitBlobDuplicatePaths": []
+        }
+      ],
+      "evidenceSources": [
+        "https://www.aaos.org/globalassets/quality-and-practice-resources/acute-meniscal-pathology/orthoguidelines_infographic_amp.v2.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/25420009/",
+        "https://acsearch.acr.org/docs/69419/Narrative/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9901514/"
+      ],
+      "recommendations": {
+        "figure1": "revise_recommended",
+        "figure2": "replace_panel_recommended",
+        "figure3": "priority_revise_recommended"
+      },
+      "userDecision": "pending",
+      "mainModified": false
     }
   ],
   "mainUnchangedUntilAuthorized": true,
@@ -11672,7 +11824,7 @@
     }
   },
   "repositoryInventorySnapshot": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
     "articlesScanned": 32,
     "assetFileCount": 119,
