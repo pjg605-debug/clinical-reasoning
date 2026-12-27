@@ -1,0 +1,11 @@
+[package]
+name = "clinical-index"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+serde_json = "1"
+regex = "1"
+scraper = "0.23"
+

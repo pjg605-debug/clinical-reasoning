@@ -1,5 +1,6 @@
-const VERSION="clinical-reasoning-v45";
+const VERSION="clinical-reasoning-v46";
 const CORE=[
+  "./assets/clinical.json",
   "./assets/briefs/2026-10-18-bfr-rehab-procedure-approved.webp",
   "./assets/briefs/2026-10-18-bfr-rehab-exam.webp",
   "./assets/briefs/2026-10-18-bfr-rehab-pathway.svg",
@@ -141,7 +142,7 @@ const CORE=[
 ];
 
 self.addEventListener("install",event=>{
-  event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
+  event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(CORE.map(p=>new Request(new URL(p,self.registration.scope),{cache:"reload"})))).then(()=>self.skipWaiting()));
 });
 
 self.addEventListener("activate",event=>{
@@ -177,7 +178,7 @@ self.addEventListener("fetch",event=>{
     return;
   }
 
-  if(url.pathname.endsWith("/articles.json")||url.pathname.includes("/articles/")||url.pathname.endsWith("/manifest.webmanifest")){
+  if(/\/assets\/(clinical\.json|app\.js|styles\.css)$/.test(url.pathname)||url.pathname.endsWith("/articles.json")||url.pathname.includes("/articles/")||url.pathname.endsWith("/manifest.webmanifest")){
     event.respondWith(
       networkResponse(req).catch(async()=>{
         const cache=await caches.open(VERSION);

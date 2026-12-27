@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#20282c">
+<meta name="theme-color" content="#123f43">
 <meta name="description" content="근골격계 통증과 재활, 침치료·dry needling 최신 연구를 임상 재평가 관점에서 읽는 Clinical Reasoning Archive">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="assets/icons/icon-192.png">
@@ -18,38 +18,41 @@
   <aside class="archive" id="archive">
     <div class="archive-head">
       <div class="eyebrow">Clinical Evidence Archive</div>
-      <a class="brand" href="./">임상 추론 브리핑<span>Musculoskeletal Medicine</span></a>
-      <p>최신 논문을 읽는 데서 끝나지 않고, 잘 낫지 않는 환자를 어떤 근거로 다시 볼 것인지 기록합니다.</p>
+      <a class="brand" href="#home">임상 추론 브리핑<span>Musculoskeletal Medicine</span></a>
+      <p>통증이 줄어도 남는 증상, 진료를 바꾸는 질문과 근거</p>
     </div>
     <div class="search-wrap">
       <label class="search">
         <span aria-hidden="true">⌕</span>
-        <input id="searchInput" type="search" placeholder="질환 · 부위 · 검사 · 논문 검색" autocomplete="off">
+        <input id="searchInput" type="search" aria-label="발행 글 검색" placeholder="본문 · 검사 · 논문 검색" autocomplete="off">
         <kbd>/</kbd>
       </label>
     </div>
     <div class="archive-label">발행 목록</div>
     <nav id="archiveList" class="archive-list" aria-label="브리핑 목록"></nav>
-    <div class="archive-foot">Acupuncture · Dry needling<br>Musculoskeletal pain · Rehabilitation</div>
+    <div class="archive-foot"><a href="#practice">증례 연습</a>　<a href="#recent">읽은 기록과 복습</a></div>
   </aside>
 
   <main class="main">
     <header class="topbar">
       <div class="topbar-left">
-        <button class="icon-btn menu-btn" id="menuBtn" aria-label="목차 열기">☰</button>
-        <div id="currentTitle" class="current-title">Clinical Reasoning Archive</div>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="발행 목록 열기">☰</button>
+        <a class="smallhome" href="#home" aria-label="홈으로">CR</a><div id="currentTitle" class="current-title">Clinical Reasoning Archive</div>
       </div>
       <div class="actions">
         <button class="text-btn vault-btn" id="vaultBtn">보관함 <span id="vaultCount" class="vault-count">0</span></button>
         <button class="text-btn install-btn" id="installBtn" hidden>앱 설치</button>
         <button class="text-btn hide-mobile" id="copyLinkBtn">링크 복사</button>
-        <button class="text-btn" id="copyHtmlBtn">독립 HTML 복사</button>
+        <button class="text-btn" id="copyHtmlBtn">원고 복사</button>
         <button class="text-btn hide-mobile" onclick="window.print()">인쇄</button>
       </div>
     </header>
 
-    <div class="stage">
+    <section id="hub" aria-label="임상 핸드북"></section>
+    <div class="stage" hidden><div id="panel"><nav id="readtabs" aria-label="원고 보기"></nav><select id="jump" aria-label="이 글의 목차"></select></div>
+    <div id="studyView" hidden></div>
       <article id="articleMount" class="article" aria-live="polite"></article>
+      <div id="readmore"></div>
       <aside class="rail">
         <div class="rail-label">이 글의 목차</div>
         <nav id="pageOutline" class="outline"></nav>
@@ -57,10 +60,10 @@
     </div>
   </main>
 </div>
-<div id="toast" class="toast"></div>
+<nav id="dock" aria-label="빠른 이동"></nav><div role="status" id="toast" class="toast"></div>
 
 <div id="annotationToolbar" class="annotation-toolbar" hidden role="toolbar" aria-label="선택한 문장 표시">
-  <button type="button" data-annotation-type="highlight">형광펜</button>
+  <button type="button" data-annotation-type="highlight" title="노랑 형광펜">형광펜</button><button type="button" data-annotation-type="mint" aria-label="초록 형광펜">초록</button><button type="button" data-annotation-type="pink" aria-label="분홍 형광펜">분홍</button>
   <button type="button" data-annotation-type="underline">밑줄</button>
   <button type="button" data-annotation-type="note">메모</button>
   <button type="button" data-annotation-type="save">보관</button>
@@ -83,7 +86,7 @@
     <button type="button" data-vault-filter="note">메모</button>
     <button type="button" data-vault-filter="save">보관</button>
   </div>
-  <div id="vaultList" class="vault-list"></div>
+  <div class="vault-tools"><input id="noteFind" type="search" placeholder="저장한 문장과 메모 검색" aria-label="보관함 검색"><button id="backup">백업</button><button id="restore">복원</button><input type="file" id="restoreFile" accept=".json" hidden></div><div id="vaultList" class="vault-list"></div>
   <div class="vault-foot">이 보관함은 현재 브라우저/기기에 저장되어 오프라인에서도 사용할 수 있습니다.</div>
 </aside>
 
@@ -109,3 +112,4 @@
 <script src="assets/app.js"></script>
 </body>
 </html>
+

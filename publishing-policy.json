@@ -3,7 +3,7 @@
   "effectiveDate": "2026-10-19",
   "preserve": [
     "existing modular PWA",
-    "index design",
+    "clinical handbook, section permalinks, local notes and original publication history",
     "readable typography",
     "install/offline/export",
     "published IDs and evidence"
@@ -18,7 +18,10 @@
     "recent 5-10 article fragments",
     "recent binary assets",
     "GitHub history",
-    "Pages deployment"
+    "Pages deployment",
+    "handbook/README.md",
+    "handbook/visuals.json",
+    "assets/clinical.json"
   ],
   "deduplicate": "one actual article per date unless already distinct original articles; compare IDs/topics/DOIs; never duplicate existing registry entries; draft IDs also count as existing work, avoid another draft for the same slot",
   "recovery": "First inspect published main + draft branch + backlog and recover failed text commits or visual review packages while preserving IDs. Do not hold future new-text drafting hostage to pending user visual approval. Missing dates become draft slots without false publishedAt; release date separately recorded at actual approval+publication.",
@@ -115,6 +118,7 @@
     "upload actual approved binary blobs and verify sizes/source rights",
     "embed near relevant paragraph and update article fragment/registry",
     "bump sw.js cache version and CORE article/approved image paths",
+    "Prepare public handbook metadata and approved image inventory, regenerate the index and validate with handbook/README.md",
     "validate HTML/JSON/SW and references",
     "commit exact approved release to main",
     "verify Pages deployment for main commit, live article, all approved image HTTP 200, cache version",
@@ -167,7 +171,8 @@
       "validation": [
         "Review clinical safety, source freshness, intervention eligibility, statistics and references",
         "Fetch draft back from draft branch and verify exact text",
-        "Provide GitHub draft link and visual plan separately; do not label as site link"
+        "Provide GitHub draft link and visual plan separately; do not label as site link",
+        "Follow handbook.draftRequirements. Prepare metadata next to the draft only."
       ]
     },
     "stage2_visual": {
@@ -194,6 +199,7 @@
         "Copy approved article fragment to articles/<id>.html, embedding approved visual files precisely at related paragraphs",
         "Upload approved binaries to assets/briefs/<id>-*.webp/svg with rights/source captions",
         "Update articles.json with final publishedAt (actual release time), date, type, title, keywords, publicationStatus=published",
+        "Merge only authorized handbook fields for this release. Check visuals manifest, regenerate the index and perform the handbook tests before pushing.",
         "Update and bump sw.js cache version and paths while keeping PWA/offline/install/export",
         "Validate JSON/HTML/links/image files and nonzero binary Git blobs",
         "Commit on main; verify Pages deployment for exact commit and HTTPS article/visual URLs and cache",
@@ -214,8 +220,44 @@
     "task": "At daily 08:00 Asia/Seoul, review previously published article figures in manageable batches, physically open and inspect original GitHub image binaries, check article src/href + GitHub binary size + visual content against reliable anatomy/exam. Prepare in-chat actual visual previews, numbered by figure, for user approval/revision. Track every decision in queue.",
     "mustRemainActive": true,
     "publicChangeGate": "Never alter published article, assets, articles.json, or SW without explicit user approval of replacement and authorized release; do not silently swap past figures.",
-    "resumeCondition": "Only after user explicitly approves/rejects/revises all 118 catalogued historical visual assets (or explicitly resolves unused/duplicates as inapplicable) and all required replacement visuals approved and public corrections verified. If all user-review items are resolved, mark queue.completedAt and automatically resume stagedWorkflow original text-first daily-draft behavior at next 08:00 run.",
+    "resumeCondition": "Only after user explicitly approves/rejects/revises all historical visual assets in the live inventory and review queue, including later additions (or explicitly resolves unused/duplicates as inapplicable) and all required replacement visuals approved and public corrections verified. If all user-review items are resolved, mark queue.completedAt and automatically resume stagedWorkflow original text-first daily-draft behavior at next 08:00 run.",
     "originalTask": "stagedWorkflow in this policy; text-first completed draft to editorial-drafts, separate visual user review, and final public release only when specifically approved.",
     "noDuplicate": "Do not produce new article drafts while temporary review campaign active; after campaign completion resume normal per-day drafts, check registry/date for duplicates."
+  },
+  "handbook": {
+    "revised": "2026-12-27",
+    "scope": "The 2026-12-27 authorization covers verified website functions, editorial corrections to the existing 32 articles and operational documentation only. It does not authorize new releases, new images, replacement, deletion or any change to historical figure decisions.",
+    "manual": "handbook/README.md",
+    "publicIndex": "assets/clinical.json",
+    "sourceFiles": [
+      "handbook/rounds.json",
+      "handbook/tests.json",
+      "handbook/papers.json",
+      "handbook/visuals.json"
+    ],
+    "draftRequirements": [
+      "Fictional composite with a clear decision question and specific follow-up outcome",
+      "Separate evidence, applicability, uncertainty and clinical inference from hypothetical outcome",
+      "Give safety and referral triggers, exam limits, patient explanation and a measurable reassessment plan",
+      "Verify title/DOI/PMID and record abstract vs full text, design, dates, population, results and limitations",
+      "Keep article-specific guide, test and evidence index proposals with draft until release"
+    ],
+    "guideFields": [
+      "region",
+      "label",
+      "story",
+      "ask",
+      "reason",
+      "track",
+      "alert",
+      "limit"
+    ],
+    "visuals": "existing is an immutable inventory of the pictures displayed before this text revision, not user approval. New or replaced artwork needs explicit exact-version visual and publication approval plus a non-sensitive decision record reference. Never include candidates or review previews in public assets or caches.",
+    "validation": [
+      "Verify git diff against the last release, protect originals, verify links and IDs, regenerate index and run Rust checks",
+      "Check section and keyword search, four modes, responsive tables, annotations, backup/restore, offline access and installation",
+      "Preserve release manifest, separate draft, review and production records. Require Pages and HTTPS read-back before claiming publication."
+    ],
+    "report": "KST 08:00 editorial review and 10:00 read-only dashboard sync. Log actual deltas, decisions needed, publication evidence, remaining work and next step. Do not infer approval or full-text review."
   }
 }
