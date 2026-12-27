@@ -2913,7 +2913,16 @@
       "usedBy": [
         "2026-09-18-plantar",
         "2026-10-07-plantar-load-update"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F000",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "원본의 가는 신경 가지가 일정한 깊이로 주행하는 것처럼 보입니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
@@ -2934,7 +2943,16 @@
         "2026-09-25-shoulder-passive-rom",
         "2026-10-10-cuff-imaging-weight"
       ],
-      "preliminaryRecommendation": "revise_recommended"
+      "preliminaryRecommendation": "revise_recommended",
+      "selfReviewV3": {
+        "tag": "F001",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "상완골두 표지가 근위 상완골 바깥면에 닿아 관절면과 혼동됩니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
@@ -2961,7 +2979,16 @@
       },
       "duplicateUsageContexts": [
         "2026-10-11-elbow-function-update"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F002",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "작은 삽화의 선이 실제 피부 아래 신경 깊이로 읽힐 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
@@ -2983,7 +3010,16 @@
       "duplicateUsageContexts": [
         "2026-10-01-meniscus-root-rehab",
         "2026-10-02-acl-return-control"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F003",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "hold",
+        "reason": "오금의 혈관과 신경을 한 평면에서 보면 앞뒤 관계를 오해할 수 있습니다.",
+        "blockReason": "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
@@ -2997,7 +3033,16 @@
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-21-acute-neck-arm-tingling"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F004",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "hold",
+        "reason": "잘린 목뼈와 다수의 신경·혈관 선이 겹쳐 분절을 잘못 셀 수 있습니다.",
+        "blockReason": "경추 후방 구조와 분절을 해부 자료로 확인",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-21-neck-exam-sequence.svg",
@@ -3011,7 +3056,16 @@
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-21-acute-neck-arm-tingling"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F005",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "작은 목과 팔 아이콘으로 손 위치와 동작을 확인하기 어렵습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-21-neck-painmap.svg",
@@ -3042,6 +3096,15 @@
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-21-neck-painmap.svg",
         "renderedBlank": false,
         "accessibilityIssue": "dark-on-dark header and footer text has very low contrast"
+      },
+      "selfReviewV3": {
+        "tag": "F006",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -3056,7 +3119,16 @@
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-22-walking-leg-pain-stenosis"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F007",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 증상 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-22-lss-painmap.svg",
@@ -3087,6 +3159,15 @@
         "directLiveOriginalRenderedHeight": 860,
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-22-lss-painmap.svg",
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F008",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -3101,7 +3182,16 @@
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-22-walking-leg-pain-stenosis"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F009",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 출발 전 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
@@ -3120,7 +3210,16 @@
         "2026-09-22-walking-leg-pain-stenosis",
         "2026-09-30-lbp-reweight",
         "2026-10-09-acute-lbp-imaging"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F010",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "일반 해부 그림을 실제 협착 정도를 나타내는 영상으로 읽을 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-23-gtps-anatomy-painmap.svg",
@@ -3151,7 +3250,16 @@
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-23-gtps-anatomy-painmap.svg"
       },
       "liveHttpsVerified": true,
-      "usedByExactPath": []
+      "usedByExactPath": [],
+      "selfReviewV3": {
+        "tag": "F011",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-23-gtps-exam-sequence.svg",
@@ -3170,7 +3278,16 @@
       "liveHttpsVerified": true,
       "usedByExactPath": [
         "2026-09-23-gtps-lateral-hip"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F012",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "한 발 서기 기호에서 지지 발·골반의 위치가 모호합니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
@@ -3195,7 +3312,16 @@
       ],
       "duplicateBlobUsageContexts": [
         "2026-10-04-hip-activity"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F013",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "hold",
+        "reason": "앞쪽 관절이 크게 강조되어 가쪽 힘줄의 위치를 놓치기 쉽습니다.",
+        "blockReason": "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-24-tmd-differential.svg",
@@ -3223,7 +3349,16 @@
         "renderedHeight": 1120,
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-24-tmd-differential.svg"
       },
-      "liveHttpsVerified": true
+      "liveHttpsVerified": true,
+      "selfReviewV3": {
+        "tag": "F014",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-24-tmd-exam-sequence.svg",
@@ -3239,7 +3374,16 @@
         "2026-09-24-tmd-myalgia-opening"
       ],
       "liveHttpsVerified": true,
-      "preliminaryRecommendation": "revise_recommended"
+      "preliminaryRecommendation": "revise_recommended",
+      "selfReviewV3": {
+        "tag": "F015",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "개구와 촉진을 표시한 기호가 실제 기준점을 알려 주지 않습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
@@ -3258,7 +3402,16 @@
         "2026-10-08-tmd-chewing"
       ],
       "liveHttpsVerified": true,
-      "preliminaryRecommendation": "approve_recommended"
+      "preliminaryRecommendation": "approve_recommended",
+      "selfReviewV3": {
+        "tag": "F016",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "A",
+        "check": "candidate_review",
+        "reason": "광대활·교근과 귀 앞 관절이 구분됩니다. 혈관 위치를 직접 옮겨 읽지 않도록 합니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
@@ -3274,7 +3427,16 @@
         "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
       ],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Useful shared AI shoulder orientation, but not adhesive-capsulitis-specific; the humeral-head leader points to the lateral proximal humerus/greater-tuberosity region, disease-specific capsule/rotator-interval/CHL/axillary-recess features are absent, visible vessels are unlabeled, and the exact blob is reused across three shoulder contexts."
+      "issueSummary": "Useful shared AI shoulder orientation, but not adhesive-capsulitis-specific; the humeral-head leader points to the lateral proximal humerus/greater-tuberosity region, disease-specific capsule/rotator-interval/CHL/axillary-recess features are absent, visible vessels are unlabeled, and the exact blob is reused across three shoulder contexts.",
+      "selfReviewV3": {
+        "tag": "F017",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "상완골두 표지가 관절면 밖까지 이어져 관절면과 힘줄이 혼동됩니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg",
@@ -3287,7 +3449,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Legible categories but no true condition-to-action order, arrows or priority for infection, trauma-related weakness, neurologic deficit and global passive-restriction branches."
+      "issueSummary": "Legible categories but no true condition-to-action order, arrows or priority for infection, trauma-related weakness, neurologic deficit and global passive-restriction branches.",
+      "selfReviewV3": {
+        "tag": "F018",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 열감과 급성 악화 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
@@ -3302,7 +3473,16 @@
         "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
       ],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent active/passive/resisted overview; approval is recommended only as an AI educational reenactment, not standardized bilateral goniometry, because matched planes, measurement, substitution/end-feel and stopping reason are not shown."
+      "issueSummary": "Clinically coherent active/passive/resisted overview; approval is recommended only as an AI educational reenactment, not standardized bilateral goniometry, because matched planes, measurement, substitution/end-feel and stopping reason are not shown.",
+      "selfReviewV3": {
+        "tag": "F019",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "거상과 회전 장면 사이 검사 팔이 달라 보이고 능동·수동 동작을 혼동할 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp",
@@ -3317,7 +3497,16 @@
         "assets/briefs/2026-10-03-radial-wrist-anatomy.webp"
       ],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "CTS-relevant palmar anatomy is mixed with an unrelated dorsal-radial wrist panel, exactly duplicates the radial-wrist article blob, and omits the palmar cutaneous branch/thenar-skin-sparing cue."
+      "issueSummary": "CTS-relevant palmar anatomy is mixed with an unrelated dorsal-radial wrist panel, exactly duplicates the radial-wrist article blob, and omits the palmar cutaneous branch/thenar-skin-sparing cue.",
+      "selfReviewV3": {
+        "tag": "F020",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "손바닥과 손등 쪽을 나란히 배치해 손목굴과 엄지 힘줄의 층을 혼동할 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-26-carpal-tinel-decision.svg",
@@ -3330,7 +3519,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Clinically coherent condition-to-action checklist that avoids diagnosis from one sign and includes sensorimotor escalation plus competing-neuropathy screening; minor terminology polish is optional."
+      "issueSummary": "Clinically coherent condition-to-action checklist that avoids diagnosis from one sign and includes sensorimotor escalation plus competing-neuropathy screening; minor terminology polish is optional.",
+      "selfReviewV3": {
+        "tag": "F021",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 힘이 떨어질 때 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-26-carpal-tinel-exam.webp",
@@ -3343,7 +3541,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Recognizable AI educational Tinel and thumb-abduction sequence, but the sensory overlay broadly includes central palm/thenar skin and the percussion/strength-test method needs clearer standardized labeling."
+      "issueSummary": "Recognizable AI educational Tinel and thumb-abduction sequence, but the sensory overlay broadly includes central palm/thenar skin and the percussion/strength-test method needs clearer standardized labeling.",
+      "selfReviewV3": {
+        "tag": "F022",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "손과 검사자 손이 겹쳐 엄지의 운동 방향과 환자 손의 좌우를 추적하기 어렵습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp",
@@ -3356,7 +3563,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Useful AI-generated posterior orientation map, but tendon-footprint depth/laterality, view/side marker and inferior-gluteal neurovascular safety boundary are insufficient for approval."
+      "issueSummary": "Useful AI-generated posterior orientation map, but tendon-footprint depth/laterality, view/side marker and inferior-gluteal neurovascular safety boundary are insufficient for approval.",
+      "selfReviewV3": {
+        "tag": "F023",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "힘줄과 좌골신경이 가까워 한 지점의 압통을 병명으로 해석할 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-27-hamstring-sitting-decision.svg",
@@ -3369,7 +3585,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Accurate summary categories, but no condition-to-action arrows, explicit urgent/neurologic triggers or terminal reassessment node; revise into a true decision pathway."
+      "issueSummary": "Accurate summary categories, but no condition-to-action arrows, explicit urgent/neurologic triggers or terminal reassessment node; revise into a true decision pathway.",
+      "selfReviewV3": {
+        "tag": "F024",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 파열 의심 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
@@ -3382,7 +3607,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Useful AI educational task comparison, but the resisted-knee-flexion panel has ambiguous stabilization, contact/resistance direction and tested-side/outcome labeling; revise before approval."
+      "issueSummary": "Useful AI educational task comparison, but the resisted-knee-flexion panel has ambiguous stabilization, contact/resistance direction and tested-side/outcome labeling; revise before approval.",
+      "selfReviewV3": {
+        "tag": "F025",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "서로 다른 세 과제에 연속된 동작처럼 번호가 붙었습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-28-achilles-anatomy-painmap.svg",
@@ -3409,6 +3643,15 @@
         "renderedWidth": 800,
         "renderedHeight": 920,
         "url": "https://pjg605-debug.github.io/clinical-reasoning/assets/briefs/2026-09-28-achilles-anatomy-painmap.svg"
+      },
+      "selfReviewV3": {
+        "tag": "F026",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -3423,7 +3666,16 @@
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
       "issueSummary": "Broadly coherent AI-generated posterolateral Achilles orientation with tendon/insertion, sural nerve-small saphenous vein, Kager fat pad and bursal relationships; approve only as location orientation, not patient imaging or a needling-safety map.",
-      "reviewPacketRefreshed": "2026-12-10"
+      "reviewPacketRefreshed": "2026-12-10",
+      "selfReviewV3": {
+        "tag": "F027",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "A",
+        "check": "candidate_review",
+        "reason": "건의 아래쪽과 부착부가 구분됩니다. 작은 단면은 보조 설명입니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-28-achilles-reassessment.svg",
@@ -3437,7 +3689,16 @@
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
       "issueSummary": "Useful reassessment sequence, but knee-to-wall, heel-rise and Thompson-type panels lack executable posture/measurement details, and both KEEP/CHANGE sentences visibly overflow and are clipped in the SVG and live rendering.",
-      "reviewPacketRefreshed": "2026-12-10"
+      "reviewPacketRefreshed": "2026-12-10",
+      "selfReviewV3": {
+        "tag": "F028",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "원본 800 폭에서 마지막 문구가 약 857까지 벗어납니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
@@ -3453,7 +3714,16 @@
       ],
       "preliminaryRecommendation": "revise_recommended",
       "issueSummary": "Readable AI-generated anterior-knee orientation, but not PFP-specific: retropatellar/trochlear surfaces and flexion-dependent contact are not distinct, the legend's orange inferior-pole marker is absent, and the exact blob is reused in the patellar-tendinopathy article.",
-      "reviewPacketRefreshed": "2026-12-09"
+      "reviewPacketRefreshed": "2026-12-09",
+      "selfReviewV3": {
+        "tag": "F029",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "원본의 통증 색점과 관절선이 겹쳐 통증 원인으로 단정하기 쉽습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg",
@@ -3467,7 +3737,16 @@
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
       "issueSummary": "Readable categories but no true conditional order, arrows, thresholds or priority for acute extensor loss/locking/major effusion before PFP, tendon and Hoffa patterns.",
-      "reviewPacketRefreshed": "2026-12-09"
+      "reviewPacketRefreshed": "2026-12-09",
+      "selfReviewV3": {
+        "tag": "F030",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 잠김과 큰 부종 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
@@ -3481,7 +3760,16 @@
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
       "issueSummary": "Useful squat/15-cm supported step-down comparison, but revise to disclose the photorealistic AI reenactment, keep stance side and heel-tap endpoint explicit, and standardize height, speed, support, repetitions and pain recording across baseline/retest.",
-      "reviewPacketRefreshed": "2026-12-09"
+      "reviewPacketRefreshed": "2026-12-09",
+      "selfReviewV3": {
+        "tag": "F031",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "내려가는 발과 지지하는 발이 바뀌어 보이고 작은 화살표가 실제 이동을 가립니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
@@ -3498,7 +3786,16 @@
         "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
         "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-08"
+      "reviewPacketRefreshed": "2026-12-08",
+      "selfReviewV3": {
+        "tag": "F032",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "모식도에서 말총과 척수의 경계가 불명확합니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-30-lbp-reweight-decision.svg",
@@ -3512,7 +3809,16 @@
       "preliminaryRecommendation": "revise_recommended",
       "issueSummary": "Stacked list lacks conditional arrows, ordered urgent cauda-equina/systemic screening, input criteria and finding-to-action routes.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-12-08"
+      "reviewPacketRefreshed": "2026-12-08",
+      "selfReviewV3": {
+        "tag": "F033",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 새로운 신경 이상 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
@@ -3528,7 +3834,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-08"
+      "reviewPacketRefreshed": "2026-12-08",
+      "selfReviewV3": {
+        "tag": "F034",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "보행·다리 들기·들기 작업이 섞여 검사측과 기준 자세가 불분명합니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
@@ -3543,7 +3858,16 @@
         "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
         "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-07"
+      "reviewPacketRefreshed": "2026-12-07",
+      "selfReviewV3": {
+        "tag": "F035",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "hold",
+        "reason": "기존 무릎 모형은 후방 뿌리 봉합과 고정 상태를 보여 주지 않습니다.",
+        "blockReason": "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg",
@@ -3554,7 +3878,16 @@
       "userApproval": null,
       "previewDisplayed": "2026-12-07",
       "preliminaryVisualNotes": "Readable management categories but not a conditional pathway; lacks ordered urgent infection/DVT/PE screening, operative-protocol confirmation, decision nodes, arrows and finding-to-action routes. Revise and add dyspnea/chest-pain emergency cues.",
-      "reviewPacketRefreshed": "2026-12-07"
+      "reviewPacketRefreshed": "2026-12-07",
+      "selfReviewV3": {
+        "tag": "F036",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 감염·혈전 의심 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
@@ -3565,7 +3898,16 @@
       "userApproval": null,
       "previewDisplayed": "2026-12-07",
       "preliminaryVisualNotes": "Useful protocol → permitted ROM/effusion → prescribed weight-bearing sequence, but revise: synthetic photorealism is undisclosed, the goniometer placement does not clearly use standard lateral landmarks, 'pain-free walking' could override prescribed loading limits, and dyspnea/chest-pain emergency cues are missing.",
-      "reviewPacketRefreshed": "2026-12-07"
+      "reviewPacketRefreshed": "2026-12-07",
+      "selfReviewV3": {
+        "tag": "F037",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "각도계 축과 보조기 사용 모습이 환자별 허용 각도나 하중을 암시합니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
@@ -3580,7 +3922,16 @@
         "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
         "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-06"
+      "reviewPacketRefreshed": "2026-12-06",
+      "selfReviewV3": {
+        "tag": "F038",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "hold",
+        "reason": "정상 무릎 그림에는 재건한 이식건과 골터널이 표현되어 있지 않습니다.",
+        "blockReason": "일반 위치와 이식건 구분 · 재건 방식별 도해 검증",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-02-acl-return-control-decision.svg",
@@ -3592,7 +3943,16 @@
       "previewDisplayed": "2026-12-06",
       "preliminaryVisualNotes": "Readable management summary, but not a conditional pathway: no arrows, question nodes, thresholds or ordered screening-to-action routes. Revise to branch from pain/effusion/instability through absolute strength, movement quality, psychological readiness and graded sport exposure.",
       "reviewPacketRefreshed": "2026-12-06",
-      "duplicatePaths": []
+      "duplicatePaths": [],
+      "selfReviewV3": {
+        "tag": "F039",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 다시 붓거나 휘청이면 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-02-acl-return-control-exam.webp",
@@ -3604,7 +3964,16 @@
       "previewDisplayed": "2026-12-06",
       "preliminaryVisualNotes": "Photorealistic AI educational reenactment showing knee-extension strength, observed landing/repetition and cone cutting, with a useful warning against calendar-only clearance. Revise because the plate lacks an explicit AI disclosure and omits tested side, task protocol, speed/direction, fatigue/reactive conditions and observable movement-quality criteria.",
       "reviewPacketRefreshed": "2026-12-06",
-      "duplicatePaths": []
+      "duplicatePaths": [],
+      "selfReviewV3": {
+        "tag": "F040",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "근력과 착지, 종목 동작의 조건이 생략되어 한 번의 성공처럼 읽힙니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
@@ -3618,7 +3987,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-05"
+      "reviewPacketRefreshed": "2026-12-05",
+      "selfReviewV3": {
+        "tag": "F041",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "손바닥과 손등을 오가며 다른 힘줄과 표재 감각 영역을 혼동할 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-03-radial-wrist-decision.svg",
@@ -3630,7 +4008,16 @@
       "previewDisplayed": "2026-12-05",
       "preliminaryVisualNotes": "Figure 3: the four large boxes are readable and broadly align with de Quervain, superficial-radial-nerve, thumb-CMC and imaging-discordance alternatives. But there are no entry questions, arrows, yes/no routes or result-dependent links, and acute trauma or progressive sensory/motor loss is not visibly screened before the routine branches. It functions as a differential/action list rather than the promised decision pathway. Revise into a conditional flow that first screens urgent trauma/progressive neurologic change, then separates radial-styloid tendon-load pain, dorsoradial numbness linked to compression, thumb-base pinch/rotation pain and discordant ultrasound findings, ending with explicit reassessment, imaging or referral actions.",
       "reviewPacketRefreshed": "2026-12-05",
-      "duplicatePaths": []
+      "duplicatePaths": [],
+      "selfReviewV3": {
+        "tag": "F042",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 힘줄 부하 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-03-radial-wrist-exam.webp",
@@ -3642,7 +4029,16 @@
       "previewDisplayed": "2026-12-05",
       "preliminaryVisualNotes": "Figure 2: the three panels clearly communicate location/sensation, resisted thumb abduction and modification of an infant-lifting task, and the lower banner appropriately warns against confirming the diagnosis by repeatedly forcing an Eichhoff manoeuvre. However, the first panel marks two isolated wrist points rather than the superficial radial nerve's dorsoradial sensory territory or a reproducible side-to-side sensory screen. The resistance direction, wrist/forearm position and familiar-pain criterion in the second panel are not explicit. Thumb-CMC pinch/rotation and the more proximal intersection region—both management-changing branches in the article—are not shown. Revise into four distinct checks: tendon-load reproduction, dorsoradial sensory mapping/compression exposure, thumb-base CMC function, and proximal intersection-region comparison. Label the people as an AI educational reenactment, not clinical photographs.",
       "reviewPacketRefreshed": "2026-12-05",
-      "duplicatePaths": []
+      "duplicatePaths": [],
+      "selfReviewV3": {
+        "tag": "F043",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "기존 손바닥과 손등 패널의 엄지가 같은 방향에 있어 한 손을 뒤집은 모습으로 보기 어렵습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
@@ -3656,7 +4052,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-04"
+      "reviewPacketRefreshed": "2026-12-04",
+      "selfReviewV3": {
+        "tag": "F044",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "앞쪽 관절 단면과 가쪽 힘줄은 관찰 방향이 다릅니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-04-hip-activity-decision.svg",
@@ -3668,7 +4073,16 @@
       "previewDisplayed": "2026-12-04",
       "preliminaryVisualNotes": "Figure 3: the four large boxes are readable and the actions broadly match OA, lateral-load/GTPS, lumbar-neurologic and fracture/infection alternatives. But there are no arrows, decision nodes, entry criteria or result-dependent routes, and the urgent inability-to-bear-weight/systemic-risk screen is not visibly prioritized before routine branches. It functions as a differential/action list rather than the promised decision pathway. Revise into a true conditional flow: urgent safety screen first, then concordant joint versus lateral-load versus lumbar-neurologic patterns, followed by explicit clinic-performance and real-world-activity reassessment/progression.",
       "reviewPacketRefreshed": "2026-12-04",
-      "duplicatePaths": []
+      "duplicatePaths": [],
+      "selfReviewV3": {
+        "tag": "F045",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 급성 체중부하 불가 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-04-hip-activity-exam.webp",
@@ -3680,7 +4094,16 @@
       "previewDisplayed": "2026-12-04",
       "preliminaryVisualNotes": "Figure 2: the three panels communicate passive-ROM symptom provocation, chair rise and a same-duration walk, with a useful warning not to confirm the diagnosis from one test. However, the rotation direction and tested side are ambiguous, pelvic stabilization and examiner hand placement are not sufficiently explicit for a technique guide, and the chair/walk panels are not named standardized performance tests. Most importantly, a supervised same-duration corridor walk still measures clinic performance/capacity; it does not depict the article's separate real-world activity outcome such as device-measured steps/walking minutes or a diary. Revise to identify the exact test and conditions, show sidedness/hand placement, and add a separate real-world activity measure. Label the people as an AI reenactment, not a clinical photograph.",
       "reviewPacketRefreshed": "2026-12-04",
-      "duplicatePaths": []
+      "duplicatePaths": [],
+      "selfReviewV3": {
+        "tag": "F046",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "원본에서 고관절 회전 방향과 골반 고정이 분명하지 않습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
@@ -3708,6 +4131,15 @@
         "articleSrcHrefConfirmed": true,
         "directLiveOriginalVerified": true,
         "publicMainModified": false
+      },
+      "selfReviewV3": {
+        "tag": "F047",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "발목을 당기는 손 위치와 화살표가 겹쳐 실제 관절 이동을 오해하기 쉽습니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -3736,6 +4168,15 @@
         "articleSrcHrefConfirmed": true,
         "directLiveOriginalVerified": true,
         "publicMainModified": false
+      },
+      "selfReviewV3": {
+        "tag": "F048",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "가쪽과 뒤가쪽 두 시야의 차이를 설명해야 합니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -3767,6 +4208,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1080,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F049",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -3795,6 +4245,15 @@
         "articleSrcHrefConfirmed": true,
         "directLiveOriginalVerified": true,
         "publicMainModified": false
+      },
+      "selfReviewV3": {
+        "tag": "F050",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 외상 후 딛지 못할 때 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -3810,7 +4269,16 @@
         "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp"
       ],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Direct reinspection confirms a realistic general anterior-knee orientation plate, but it is not patellar-tendinopathy-specific, does not isolate the proximal tendon footprint or extensor-chain depth, and the exact blob is reused in the patellofemoral-pain article. Revise or explicitly approve only as shared general orientation."
+      "issueSummary": "Direct reinspection confirms a realistic general anterior-knee orientation plate, but it is not patellar-tendinopathy-specific, does not isolate the proximal tendon footprint or extensor-chain depth, and the exact blob is reused in the patellofemoral-pain article. Revise or explicitly approve only as shared general orientation.",
+      "selfReviewV3": {
+        "tag": "F051",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "슬개대퇴 통증 그림을 재사용해 부하를 받는 건과 주변 통증이 섞여 보입니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-decision.svg",
@@ -3823,7 +4291,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Clinically relevant categories, but the SVG is a stacked list rather than a conditional decision flow. Put acute extensor failure/true locking first, then connect tendon, PFP and Hoffa patterns to explicit next actions."
+      "issueSummary": "Clinically relevant categories, but the SVG is a stacked list rather than a conditional decision flow. Put acute extensor failure/true locking first, then connect tendon, PFP and Hoffa patterns to explicit next actions.",
+      "selfReviewV3": {
+        "tag": "F052",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 능동 폄이 안 되면 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-exam.webp",
@@ -3836,7 +4313,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Approve recommended only as an AI educational reenactment. Familiar-pain mapping, repeatable squat depth, resisted extension and supported step-down are recognizable; retain non-diagnostic and non-standardized-measurement caveats and keep test conditions constant."
+      "issueSummary": "Approve recommended only as an AI educational reenactment. Familiar-pain mapping, repeatable squat depth, resisted extension and supported step-down are recognizable; retain non-diagnostic and non-standardized-measurement caveats and keep test conditions constant.",
+      "selfReviewV3": {
+        "tag": "F053",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "여러 검사와 저항 화살표가 한 화면에 작게 겹칩니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
@@ -3849,7 +4335,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "approve_recommended",
-      "issueSummary": "Approve recommended as an AI educational probe-orientation image. Long/transverse comparison and anisotropy warning are coherent; retain explicit not-real-patient US/MRI and non-diagnostic-example labeling."
+      "issueSummary": "Approve recommended as an AI educational probe-orientation image. Long/transverse comparison and anisotropy warning are coherent; retain explicit not-real-patient US/MRI and non-diagnostic-example labeling.",
+      "selfReviewV3": {
+        "tag": "F054",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "hold",
+        "reason": "합성 탐촉자 모습은 실제 접촉면·기울기의 기준으로 쓰기 어렵습니다.",
+        "blockReason": "실제 촬영 자세와 영상의 비식별·이용 권리 확인",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-06-patellar-load-imaging.svg",
@@ -3882,6 +4377,15 @@
         "naturalWidth": 800,
         "naturalHeight": 767,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F055",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -3895,7 +4399,16 @@
       "liveHttpsVerified": true,
       "duplicatePaths": [],
       "preliminaryRecommendation": "revise_recommended",
-      "issueSummary": "Directionally appropriate progression, but no measurable entry, advance, hold/regress or urgent-stop criteria. Direct live inspection also confirms the top subtitle is clipped at the right SVG boundary."
+      "issueSummary": "Directionally appropriate progression, but no measurable entry, advance, hold/regress or urgent-stop criteria. Direct live inspection also confirms the top subtitle is clipped at the right SVG boundary.",
+      "selfReviewV3": {
+        "tag": "F056",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 기본 부하 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
@@ -3909,7 +4422,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-03"
+      "reviewPacketRefreshed": "2026-12-03",
+      "selfReviewV3": {
+        "tag": "F057",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "다른 원고의 신경 모형을 재사용해 신경 분지의 변이가 드러나지 않습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-07-plantar-load-update-decision.svg",
@@ -3921,7 +4443,16 @@
       "previewDisplayed": "2026-12-03",
       "preliminaryVisualNotes": "Figure 3: revise recommended. Fresh inspection confirms the SVG is a legible four-box list, not a true decision pathway: there are no arrows, trigger/action pairs or escalation sequence connecting plantar-fasciopathy maintenance, heel-fat-pad loading modification, neurologic screening, and stress-injury imaging/referral. Convert it to an arrowed conditional branch with explicit red-flag actions and a same-condition next-day reassessment loop; replace mixed Korean/English terms such as 'fat pad' and 'screen' with consistent Korean wording.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-12-03"
+      "reviewPacketRefreshed": "2026-12-03",
+      "selfReviewV3": {
+        "tag": "F058",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 외상 뒤 체중부하 불가 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
@@ -3933,7 +4464,16 @@
       "previewDisplayed": "2026-12-03",
       "preliminaryVisualNotes": "Figure 2: approve recommended with labeling and pose caveats. Fresh inspection shows three coherent reassessment panels: exact first-step symptom location, a supported symptom-limited heel raise, and same-footwear gait/next-day standing tolerance. The warnings correctly state that tenderness or Windlass alone does not confirm plantar fasciopathy and that trauma, inability to bear weight or sensory change require additional assessment. This aligns with the 2023 heel-pain CPG's combined history/examination approach rather than a stand-alone test. Keep it explicitly labeled as an AI-generated reenactment rather than a real patient photograph; if revised later, show the non-test foot unambiguously unloaded during the claimed single-leg heel raise.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-12-03"
+      "reviewPacketRefreshed": "2026-12-03",
+      "selfReviewV3": {
+        "tag": "F059",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "원본에서 반대쪽 발이 닿았는지 모호한데 한 발 뒤꿈치 들기로 표시됩니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
@@ -3947,7 +4487,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-02"
+      "reviewPacketRefreshed": "2026-12-02",
+      "selfReviewV3": {
+        "tag": "F060",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "관절 원판과 신경 가지의 단순화를 설명할 필요가 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-08-tmd-chewing-decision.svg",
@@ -3959,7 +4508,16 @@
       "previewDisplayed": "2026-12-02",
       "preliminaryVisualNotes": "Figure 3: revise recommended. The four boxes are legible and repeat the manuscript's weighting categories plus the no-force-opening warning, but they form a stacked list rather than a decision pathway. They do not connect starting findings to conditional branches, define what maintains the muscular hypothesis, or specify that sudden persistent locking/marked limitation—not the broad phrase ‘disc/joint problem possible’ alone—triggers dental/TMJ evaluation. Convert to a true arrowed flow with explicit trigger/action pairs; retain the dental/infection and swallowing/airway emergency boundary.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-12-02"
+      "reviewPacketRefreshed": "2026-12-02",
+      "selfReviewV3": {
+        "tag": "F061",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 부종·발열·삼킴 곤란 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
@@ -3971,7 +4529,16 @@
       "previewDisplayed": "2026-12-02",
       "preliminaryVisualNotes": "Figure 2: revise recommended. The three photo-style panels usefully separate maximum unassisted opening, muscle-versus-joint pain location and an actual chewing task. But panel 1 visually places the ruler outside the lips with its lower end near the chin even though the caption says the distance between upper and lower incisors is being measured. The DC/TMD protocol measures the inter-incisal distance between defined maxillary and mandibular reference teeth and separately records incisal relationships; this rendering can teach a lip/chin measurement instead. Panel 2 also mixes patient pointing and examiner contact without the standardized one-side-at-a-time muscle/TMJ pressure-duration sequence and familiar-pain inquiry. Replace with a faithful inter-incisal view, separate muscle and TMJ palpation steps, and explicitly label the synthetic reenactment.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-12-02"
+      "reviewPacketRefreshed": "2026-12-02",
+      "selfReviewV3": {
+        "tag": "F062",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "원본의 자가 앞니 대신 입술과 턱 쪽에 걸쳐 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp",
@@ -3986,7 +4553,16 @@
         "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
         "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-01"
+      "reviewPacketRefreshed": "2026-12-01",
+      "selfReviewV3": {
+        "tag": "F063",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "요추 아래쪽 신경 다발이 연속된 척수처럼 읽힐 위험이 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-09-acute-lbp-imaging-decision.svg",
@@ -3998,7 +4574,16 @@
       "previewDisplayed": "2026-12-01",
       "preliminaryVisualNotes": "Figure 3: the four boxes are legible and accurately echo the manuscript's weighting categories, but the SVG is a vertical list rather than a decision pathway. It lacks conditional arrows from no red flags/no deficit to no routine imaging and safety-netting, progressive neurologic deficit to urgent imaging/specialist assessment, bladder retention/saddle sensory change/bilateral deficit to immediate cauda-equina evaluation, and infection/cancer/fracture risk to cause-specific testing. Revise to a true branching flow; also prevent the awkward mobile line break in 'safety-net'.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-12-01"
+      "reviewPacketRefreshed": "2026-12-01",
+      "selfReviewV3": {
+        "tag": "F064",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 마미증후군 또는 중증 결손 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp",
@@ -4012,7 +4597,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-30-lbp-reweight-exam.webp"
       ],
-      "reviewPacketRefreshed": "2026-12-01"
+      "reviewPacketRefreshed": "2026-12-01",
+      "selfReviewV3": {
+        "tag": "F065",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "보행과 물건 들기까지 한 순서로 제시되어 급성기에 모두 시행하는 것으로 읽힙니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
@@ -4027,7 +4621,16 @@
         "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
         "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-11-30"
+      "reviewPacketRefreshed": "2026-11-30",
+      "selfReviewV3": {
+        "tag": "F066",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "원본의 힘줄 표지로는 네 근육의 부착 경계를 모두 확인할 수 없습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
@@ -4039,7 +4642,16 @@
       "previewDisplayed": "2026-11-30",
       "preliminaryVisualNotes": "Figure 3: the four colored boxes are legible and reproduce the manuscript's weighting categories, but the SVG is a vertical list rather than a decision pathway. It has no arrows or explicit conditions linking non-traumatic improving function to maintain, trauma plus objective weakness/active-passive gap to early US or MRI and orthopaedic review, global active/passive restriction to capsular/joint evaluation, or progressive neurologic/systemic findings to urgent escalation. Revise to a true conditional flow and state that imaging is an adjunct to history, examination and radiographs rather than proof of the pain source.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-30"
+      "reviewPacketRefreshed": "2026-11-30",
+      "selfReviewV3": {
+        "tag": "F067",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 외상 후 갑작스러운 약화 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
@@ -4053,7 +4665,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp"
       ],
-      "reviewPacketRefreshed": "2026-11-30"
+      "reviewPacketRefreshed": "2026-11-30",
+      "selfReviewV3": {
+        "tag": "F068",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "검사 팔과 회전 화살표의 방향이 장면마다 달라 보입니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
@@ -4067,7 +4688,16 @@
       "duplicatePaths": [
         "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp"
       ],
-      "reviewPacketRefreshed": "2026-11-29"
+      "reviewPacketRefreshed": "2026-11-29",
+      "selfReviewV3": {
+        "tag": "F069",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "힘줄 기시부와 신경의 통과 부위를 같은 표면 압통점으로 오해할 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-11-elbow-function-update-decision.svg",
@@ -4079,7 +4709,16 @@
       "previewDisplayed": "2026-11-29",
       "preliminaryVisualNotes": "Figure 3: the four colored states are legible and correspond to the manuscript themes, but the SVG is a vertical list rather than a true decision pathway: there are no arrows, branch criteria or explicit urgent/progressive-neurologic escalation rule. Revise to show the findings that lead to maintain load, broaden the differential, or refer, especially objective finger/thumb extension weakness or progressive sensory change leading to early neurologic/orthopaedic assessment.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-29"
+      "reviewPacketRefreshed": "2026-11-29",
+      "selfReviewV3": {
+        "tag": "F070",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "기존 도표의 모바일 글씨가 작습니다. 손가락을 펴기 어려우면 항목과 후속 판단을 구분했습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-11-elbow-function-update-exam.webp",
@@ -4091,7 +4730,16 @@
       "previewDisplayed": "2026-11-29",
       "preliminaryVisualNotes": "Figure 2: the educational photo composite recognizably shows seated, supported pain-free grip with a dynamometer, resisted wrist extension with forearm support, and a finger-extension strength comparison. The warning correctly separates pain-limited performance from motor weakness and rejects single-test confirmation. Approve recommended as an assessment illustration, provided reassessment repeats the same elbow/forearm posture, device setting and instructions.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-29"
+      "reviewPacketRefreshed": "2026-11-29",
+      "selfReviewV3": {
+        "tag": "F071",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "손가락 힘을 보는 원본 끝 장면에서 전완을 잡은 손과 손가락을 받친 손의 소유가 모호합니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-11-elbow-function-update-rehab.webp",
@@ -4103,7 +4751,16 @@
       "previewDisplayed": "2026-11-29",
       "preliminaryVisualNotes": "Figure 4: the educational photo composite shows supported wrist-extension loading, towel-supported band external rotation, and band row/scapular retraction as plausible exercise examples. The caption correctly states that load and frequency are individualized and that the image does not reproduce an RCT protocol. Approve recommended as examples rather than a fixed progression; record next-day response and adjust load.",
       "duplicatePaths": [],
-      "reviewPacketRefreshed": "2026-11-29"
+      "reviewPacketRefreshed": "2026-11-29",
+      "selfReviewV3": {
+        "tag": "F072",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "서로 다른 세 운동의 저항과 반복량이 다릅니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
@@ -4133,6 +4790,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F073",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "A",
+        "check": "candidate_review",
+        "reason": "정면에서 종아리뼈가 화면 왼쪽에 있고 안쪽과 바깥쪽이 나뉩니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4163,6 +4829,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F074",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "번호가 순차 검사로 보이고 급성 삼출 경고가 작았습니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4193,6 +4868,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F075",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "hold",
+        "reason": "회전·폄이 한 장면에 압축되고 서 있는 그림의 지지 발꿈치가 들려 있습니다.",
+        "blockReason": "준비 동작만 확인 · 맥머리 회전과 테살리 양방향 동작의 실제 손 위치 검증",
+        "releaseApproved": false
       }
     },
     {
@@ -4223,6 +4907,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F076",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "직전 그림은 골괴사·골절선·부종이 항상 함께 나타나는 것처럼 보였습니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4253,6 +4946,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F077",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "긴급 단서가 그림 아래에 있고 영상 선택과 섞입니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4283,6 +4985,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F078",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "B",
+        "check": "candidate_review",
+        "reason": "보행과 수동 내회전, 양측 회전 비교는 서로 다른 검사입니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4315,6 +5026,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F079",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "hold",
+        "reason": "분절 번호는 전체 경추의 기준점을 함께 볼 때 판단해야 합니다.",
+        "blockReason": "전체 경추가 확인되는 기준 자료로 분절 대조",
+        "releaseApproved": false
       }
     },
     {
@@ -4347,6 +5067,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F080",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "긴급 평가와 검사 해석의 우선순위가 작은 글에 묻힙니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4379,6 +5108,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F081",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "hold",
+        "reason": "가운데 신경가동성 검사 장면에서 오른쪽 표기와 팔의 방향이 다른 두 컷과 일치하는지 확인하기 어렵습니다.",
+        "blockReason": "어깨 벌림만 확인 · 상지신경가동성 검사와 경추 유발검사 별도 시범 검증",
+        "releaseApproved": false
       }
     },
     {
@@ -4411,6 +5149,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F082",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "C",
+        "check": "candidate_review",
+        "reason": "기존 붉은 통증 지도가 신경근과 좌골신경의 경로를 하나로 보이게 합니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4443,6 +5190,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F083",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "SLR 양성이어야 응급 평가를 시작하는 것처럼 읽힙니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4475,6 +5231,15 @@
         ],
         "srcHrefMatch": true,
         "exactGitBlobDuplicatePaths": []
+      },
+      "selfReviewV3": {
+        "tag": "F084",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "일반 검사와 교차 검사를 이어 놓아 움직인 쪽과 증상이 생긴 쪽을 혼동할 수 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
       }
     },
     {
@@ -4729,6 +5494,15 @@
         "complete": true,
         "naturalWidth": 480,
         "naturalHeight": 678
+      },
+      "selfReviewV3": {
+        "tag": "F094",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4751,6 +5525,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F095",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "hold",
+        "reason": "다섯 검사 그림에서 손이 겹치고 저항 방향이 작아 검사자를 구분하기 어렵습니다.",
+        "blockReason": "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요",
+        "releaseApproved": false
       }
     },
     {
@@ -4778,6 +5561,15 @@
         "complete": true,
         "naturalWidth": 480,
         "naturalHeight": 678
+      },
+      "selfReviewV3": {
+        "tag": "F096",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4806,6 +5598,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F097",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4836,6 +5637,15 @@
         "naturalWidth": 480,
         "naturalHeight": 678,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F098",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4850,7 +5660,16 @@
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-20-knee-oa-posterior-pain"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F099",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/knee-painmap-v3.jpg",
@@ -4880,6 +5699,15 @@
         "naturalWidth": 480,
         "naturalHeight": 678,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F100",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4910,6 +5738,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F101",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4938,6 +5775,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F102",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -4967,7 +5813,16 @@
         "naturalHeight": 848,
         "renderedBlank": true
       },
-      "technicalIssue": "corrupt_or_truncated_webp"
+      "technicalIssue": "corrupt_or_truncated_webp",
+      "selfReviewV3": {
+        "tag": "F103",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "WebP의 길이 정보와 실제 파일 크기가 다릅니다. 전체 복원은 불가능해 관련 원고로 별도 도표를 작성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/plantar-exams-v3.jpg",
@@ -4997,6 +5852,15 @@
         "naturalWidth": 480,
         "naturalHeight": 678,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F104",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5011,7 +5875,16 @@
       "duplicatePaths": [],
       "usedBy": [
         "2026-09-18-plantar"
-      ]
+      ],
+      "selfReviewV3": {
+        "tag": "F105",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "candidate_review",
+        "reason": "작은 검사 컷에서 발의 접지와 손 지지를 구분하기 어렵고 단독 검사에 확진처럼 읽히는 문구가 있습니다.",
+        "blockReason": null,
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/plantar-heel-differential-v2.jpg",
@@ -5041,6 +5914,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F106",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5073,6 +5955,15 @@
         "renderedBlank": true,
         "decoderCheck": "model decoder failed; prior ImageMagick identify failed: insufficient image data",
         "technicalIssue": "corrupt_or_truncated_webp"
+      },
+      "selfReviewV3": {
+        "tag": "F107",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "WebP의 길이 정보와 실제 파일 크기가 다릅니다. 전체 복원은 불가능해 관련 원고로 별도 도표를 작성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5103,6 +5994,15 @@
         "naturalWidth": 480,
         "naturalHeight": 678,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F108",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5133,6 +6033,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F109",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5163,6 +6072,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F110",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5195,6 +6113,15 @@
         "renderedBlank": true,
         "decoderCheck": "ImageMagick identify failed: insufficient image data",
         "technicalIssue": "corrupt_or_truncated_webp"
+      },
+      "selfReviewV3": {
+        "tag": "F111",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "WebP의 길이 정보와 실제 파일 크기가 다릅니다. 전체 복원은 불가능해 관련 원고로 별도 도표를 작성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5225,6 +6152,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F112",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5257,6 +6193,15 @@
         "renderedBlank": true,
         "decoderCheck": "ImageMagick identify failed: insufficient image data",
         "technicalIssue": "corrupt_or_truncated_webp"
+      },
+      "selfReviewV3": {
+        "tag": "F113",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "WebP의 길이 정보와 실제 파일 크기가 다릅니다. 전체 복원은 불가능해 관련 원고로 별도 도표를 작성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5287,6 +6232,15 @@
         "naturalWidth": 480,
         "naturalHeight": 678,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F114",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5302,7 +6256,16 @@
       "usedBy": [
         "2026-09-18-shoulder"
       ],
-      "preliminaryRecommendation": "revise_recommended"
+      "preliminaryRecommendation": "revise_recommended",
+      "selfReviewV3": {
+        "tag": "F115",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "hold",
+        "reason": "거상과 신경 검사 컷에서 팔이 바뀌고 손과 검사자 접촉이 작게 표시됩니다.",
+        "blockReason": "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증",
+        "releaseApproved": false
+      }
     },
     {
       "path": "assets/briefs/shoulder-painmap-v3.jpg",
@@ -5332,6 +6295,15 @@
         "naturalWidth": 480,
         "naturalHeight": 678,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F116",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -5362,6 +6334,15 @@
         "naturalWidth": 800,
         "naturalHeight": 1131,
         "renderedBlank": false
+      },
+      "selfReviewV3": {
+        "tag": "F117",
+        "manifest": "editorial/review-v3/manifest.json",
+        "grade": "D",
+        "check": "archive_pending",
+        "reason": "미삽입 보관본입니다. 기존의 작은 표지나 압축된 검사 화면을 옮기지 않고 주제별 도표로 다시 구성했습니다.",
+        "blockReason": "미삽입 자료의 사용 여부는 별도 결정이 필요합니다.",
+        "releaseApproved": false
       }
     },
     {
@@ -13536,5 +14517,15 @@
       }
     ],
     "distinctExactDuplicateGroups": 11
+  },
+  "selfReviewV3": {
+    "policy": "editorial/visual-standard.md",
+    "manifest": "editorial/review-v3/manifest.json",
+    "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+    "reviewBranch": "editorial-drafts",
+    "sourceCount": 109,
+    "reviewScope": "81 linked and 28 unlinked. Preserve every historic approval and review status. Supersede review-20261227 v2 previews only. Never infer user consent from selfReviewV3.",
+    "supersedes": "editorial/review-20261227/candidates.json",
+    "permanent": true
   }
 }
