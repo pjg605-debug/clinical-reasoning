@@ -1,0 +1,41 @@
+[
+  {
+    "articleId": "2026-10-12-meniscus-exam-mri",
+    "position": 3,
+    "before": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
+    "originalSHA": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
+    "candidate": "drafts/2026-10-12-meniscus-exam-mri/visuals/knee-v2.svg",
+    "change": "감염·골절·지속적 잠김·그 외 경로 구분. 응급 평가를 재진과 분리.",
+    "userDecision": null,
+    "releaseApproved": false,
+    "status": "pending_user_review",
+    "origin": "새로 작성한 벡터 안내도, 의학적 최종 검수 대기",
+    "candidateSHA": "c088f732c90485cf049387381f030897db8d1f64"
+  },
+  {
+    "articleId": "2026-10-13-hip-osteonecrosis-mri",
+    "position": 1,
+    "before": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+    "originalSHA": "6dba523469195d3870317e488d9952033ac69e59",
+    "candidate": "drafts/2026-10-13-hip-osteonecrosis-mri/visuals/hip-v2.png",
+    "change": "가상 MRI 창과 검증되지 않은 혈관 표기를 제거한 AI 교육용 재구성. 병변과 부종·골절선은 개념 표시, 실제 영상이나 병기 판독용으로 사용하지 않음.",
+    "userDecision": null,
+    "releaseApproved": false,
+    "status": "pending_user_review",
+    "origin": "AI revised educational illustration based on original, rights / clinical review pending",
+    "candidateSHA": "e25f57ffd9bcde022b915f238d5d2a3b789e7b24"
+  },
+  {
+    "articleId": "2026-10-15-slr-radicular-pain",
+    "position": 3,
+    "before": "assets/briefs/2026-10-15-slr-radicular-decision.svg",
+    "originalSHA": "c7998b5d2c4bdbe9ed7d1a75cef022330a5cdccc",
+    "candidate": "drafts/2026-10-15-slr-radicular-pain/visuals/slr-v2.svg",
+    "change": "마미증후군 의심과 중증·진행성 결손 응급 경로를 일반 재평가와 분리. 모호한 의뢰 문턱 표현 제거.",
+    "userDecision": null,
+    "releaseApproved": false,
+    "status": "pending_user_review",
+    "origin": "새로 작성한 벡터 안내도, 의학적 최종 검수 대기",
+    "candidateSHA": "30b138fe59aae2cd88a77b0bb217dd98a49dec6f"
+  }
+]
