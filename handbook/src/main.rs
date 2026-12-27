@@ -8,6 +8,7 @@ fn parse(p:&str)->V{serde_json::from_str(&read(p)).expect("JSON 구문")}
 fn sel(p:&str)->Selector{Selector::parse(p).unwrap()}
 fn clean(e:ElementRef)->String{e.text().collect::<Vec<_>>().join(" ").split_whitespace().collect::<Vec<_>>().join(" ")}
 fn main(){
+    let mut pocket=parse("handbook/pocket.json");
     let articles=parse("articles.json");
     let papers=parse("handbook/papers.json");
     let legacy=parse("handbook/legacy.json"); let cards=parse("handbook/rounds.json");
@@ -86,7 +87,14 @@ fn main(){
             }
         }
         assert!(!refs.is_empty(),"문헌 {id}");
-        index.insert(id,json!({"topics":topics,"refs":refs,"images":files,"card":data}));
+        let brief=&pocket["articles"][id];
+        for field in ["title","core","action","updated"]{
+            assert!(brief[field].as_str().is_some_and(|v|!v.trim().is_empty()),"요약 누락 {id}/{field}");
+        }
+        let pair=brief["compare"].as_array().expect("감별 누락");
+        assert!(pair.len()==2 && pair.iter().all(|row|row.as_array().is_some_and(|a|a.len()==2 &&
+            a.iter().all(|v|v.as_str().is_some_and(|s|!s.trim().is_empty())))),"감별표 {id}");
+        index.insert(id,json!({"brief":brief,"topics":topics,"refs":refs,"images":files,"card":data}));
     }
     let mut library=BTreeMap::new();
     for (key,articles) in citations{
@@ -104,10 +112,32 @@ fn main(){
         assert!(test["articles"].as_array().is_some_and(|a|!a.is_empty()&&a.iter().all(|id|ids.contains(id.as_str().unwrap()))));
         assert!(test["refs"].as_array().is_some_and(|r|!r.is_empty()&&r.iter().all(|k|k.as_str().is_some_and(|s|s.trim_start_matches("PMC").parse::<u64>().is_ok()))));
     }
-    let out=json!({"items":index,"papers":library,"tests":tests,"dimensions":dimensions});
+    assert_eq!(pocket["articles"].as_object().unwrap().len(),ids.len(),"목록 외 요약");
+    for id in &ids {
+        assert!(tests.as_array().unwrap().iter().any(|t|t["articles"].as_array().unwrap().iter().any(|a|a==id)),"연결된 검사 없음 {id}");
+    }
+    for change in pocket["updates"].as_array().unwrap(){
+        assert!(change["ids"].as_array().unwrap().iter().all(|v|ids.contains(v.as_str().unwrap())),"개정 이력에 초안 포함");
+    }
+    pocket.as_object_mut().unwrap().remove("articles");
+    let mut books=vec![];
+    for (area,slug) in [("전편","all"),("목","neck"),("어깨","shoulder"),("팔꿈치","elbow"),("손·손목","hand"),
+                         ("허리·골반","back"),("고관절","hip"),("무릎","knee"),("발목·발","foot"),("턱관절","jaw")]{
+        let mut members=ids.iter().filter(|id|slug=="all"||cards[**id]["region"]==area).copied().collect::<Vec<_>>();
+        members.sort_by(|a,b|b.cmp(a));
+        if !members.is_empty(){books.push(json!({"area":area,"ids":members,"path":format!("books/{slug}.pdf")}));}
+    }
+    assert_eq!(books.iter().skip(1).map(|b|b["ids"].as_array().unwrap().len()).sum::<usize>(),ids.len(),"부위 확인");
+    pocket["books"]=json!(books);
+    let out=json!({"pocket":pocket,"items":index,"papers":library,"tests":tests,"dimensions":dimensions});
     let encoded=serde_json::to_string(&out).unwrap();
-    if std::env::args().any(|s|s=="--check"){
+    let checking=std::env::args().any(|s|s=="--check");
+    if checking{
         assert!(read("assets/clinical.json")==encoded,"색인 재생성 필요");
     }else{fs::write("assets/clinical.json",encoded).unwrap();}
+    let mut doc=std::process::Command::new("node");
+    doc.arg("handbook/print.cjs");
+    if checking{doc.arg("--check");}
+    assert!(doc.status().expect("Chromium 인쇄 검증 필요").success(),"요약집 검증 실패");
     println!("등록 {}편 / 실제 이미지 {}개 / 고유 문헌 {n}건 / 검사 {}개",ids.len(),assets.len(),out["tests"].as_array().unwrap().len());
 }

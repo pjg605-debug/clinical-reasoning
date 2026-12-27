@@ -33,7 +33,7 @@ async function init(){
   state.cssText=await cs.text();
   corpus=state.articles.map(a=>{
    let r=item(a.id),c=r.card;
-   return {a,head:norm([a.title,c.label,c.region,a.type,a.date,...a.keywords].join(" ")),cit:norm(r.refs.map(paperInfo).join(" ")),sections:r.topics.map(v=>norm(v.join(" ")))};
+   return {a,head:norm([a.title,c.label,c.region,a.type,a.date,...a.keywords,...Object.values(r.brief)].join(" ")),cit:norm(r.refs.map(paperInfo).join(" ")),sections:r.topics.map(v=>norm(v.join(" ")))};
   });
   loadAnnotations();renderArchive();await route();
  }catch(e){console.error(e);mount.innerHTML='<p>목록을 불러오지 못했습니다. 온라인에서 새로고침해 주세요.</p>'}
@@ -58,7 +58,7 @@ function renderArchive(q=search.value){
  list.innerHTML=hits.map(({a,target,hint})=>'<a class="archive-item '+(a.id===state.active?.id?"active":"")+'" href="#'+target+'"><div class="archive-date">'+a.date+'　'+el(card(a.id).region)+'</div><div class="archive-title">'+el(q?card(a.id).label:a.title)+'</div>'+(q?'<div class="archive-type">'+el(hint)+'</div>':'')+'</a>').join("")||'<p class="nothing">검색 결과가 없습니다. 부위 또는 검사명으로 다시 찾아보세요.</p>';
  list.scrollTop=0;
 }
-const icons={
+const icons={split:"M3 4H21V20H3Z M12 4V20 M3 10H21",alert:"M12 3L22 20H2Z M12 9V13 M12 16V16.3",
  home:"M3 10L12 3L21 10V21H15V14H9V21H3Z",search:"M19 19L15 15 M17 10A7 7 0 1 1 3 10A7 7 0 1 1 17 10",tests:"M8 5H4V22H20V5H16 M9 3H15V7H9Z M8 14L11 17L17 11",papers:"M12 7Q7 4 2 5V19Q7 18 12 21Q17 18 22 19V5Q17 4 12 7V21",vault:"M6 3H18V21L12 17L6 21Z",practice:"M3 5H21V18H12L7 22V18H3Z M8 10H16M8 14H12",recent:"M5 5A10 10 0 1 1 2 12 M2 2V8H8M12 7V12L16 14"};
 function ico(k){return '<svg width="21" height="21" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7"><path d="'+icons[k]+'"/></svg>'}
 const modes={home:"홈",search:"핸드북",tests:"검사 사전",papers:"근거 문헌",practice:"증례 연습",recent:"읽은 기록",vault:"보관함"};
@@ -75,9 +75,9 @@ function mapFace(back){
 function regionGrid(){return '<div class="zones">'+regions.map((r,i)=>'<a href="#area/'+i+'"><span>'+(i+1)+'</span>'+r+'</a>').join("")+'</div>'}
 function recents(){return safeGet("recent",[]).filter(id=>item(id))}
 function homepage(){
- const last=recents()[0],focus=state.articles[Math.floor((Date.now()+32400000)/86400000)%state.articles.length].id,c=card(focus);
+ const last=recents()[0];
  return '<div class="over">CLINICAL REASONING　 /　 MUSCULOSKELETAL</div><h1>오늘, 다시 볼 증상</h1><p class="intro">질문에서 시작해 검사와 근거까지 살펴보세요.</p><div class="query">'+ico("search")+'<input id="frontsearch" autocomplete="off" type="search" aria-label="통합 검색" placeholder="증상, 검사, 저자, DOI 또는 PMID"></div><div id="frontresults"></div><div id="homeContent"><div class="examples">'+['오금','손저림','무릎 잠김','SLR'].map(x=>anchor("search/"+encodeURIComponent(x),x)).join("")+'</div>'+
- '<div class="featured"><div class="over">오늘의 복습　 /　'+c.region+'</div><h2>'+el(c.label)+'</h2><p>“'+el(c.ask)+'”</p><div>'+anchor(focus,'진료 요약　→')+anchor(focus+'/case','증례 보기')+'</div></div>'+
+ quickHome()+
  (last?'<div class="continue">'+anchor(last+'/resume','이어 읽기　·　'+card(last).label+'　→')+'</div>':'')+
  '<div class="heading"><h2>부위별 핸드북</h2>'+anchor("search","전체 "+state.articles.length+"편 →")+'</div><div class="anatomy"><div class="pair">'+mapFace(false)+mapFace(true)+'</div>'+regionGrid()+'</div>'+
  '<h2>진료와 학습</h2><div class="toolset">'+["tests","papers","practice","recent"].map((k,i)=>'<a href="#'+k+'">'+ico(k)+'<b>'+modes[k]+'</b><small>'+[db.tests.length+"가지 검사와 기능 평가",Object.keys(db.papers).length+"건의 연구와 지침","먼저 생각하고 해설 열기","최근 읽은 글과 주간 복습"][i]+'</small></a>').join("")+'</div><h2>최근 발행</h2>'+state.articles.slice().sort((a,b)=>(b.publishedAt||b.date).localeCompare(a.publishedAt||a.date)).slice(0,3).map(a=>jumpCard(a.id)).join('')+'</div>';
@@ -108,6 +108,7 @@ function practice(id){
  return '<div class="caselearn"><small>가상 증례　/　'+el(c.region)+'</small><h2>'+el(c.label)+'</h2><p>'+el(c.story)+'</p><b>어떤 단서가 처음 판단을 바꿀까요?</b><details><summary>첫 질문과 추론 해설 펼치기</summary><blockquote>'+el(c.ask)+'</blockquote><p>'+el(c.reason)+'</p><p><b>다음 방문</b>　'+el(c.track)+'</p><div class="alarm">'+el(c.alert)+'</div><p>'+el(c.limit)+'</p>'+anchor(id+'/full','원문으로 읽기 →')+'</details></div>'
 }
 function browsePage(page,param){
+ if(Object.hasOwn(pocketPages,page)){pocketView(page,param);return}
  const kind=page==='area'?'search':page,area=page==='area'?regions[+param]||'':'',q=page==='search'?param||'':'';
  let head='<div class="over">'+anchor("home","임상 추론 브리핑")+'　/　'+modes[kind]+'</div>';
  $("#currentTitle").textContent=modes[kind]||"홈";document.title=$("#currentTitle").textContent+" · 임상 추론 브리핑";
@@ -151,12 +152,13 @@ function buildOutline(){
 function viewArticle(mode){
  const a=state.active,c=card(a.id),r=item(a.id);
  let m=/^s\d+$/.test(mode)||mode==="resume"?"full":mode||"quick";
- if(!["full","case","evidence","quick"].includes(m))m="quick";
- document.body.dataset.mode=m;
- $("#readtabs").innerHTML=[['quick','진료 요약'],['case','증례 학습'],['evidence','근거 검토'],['full','전체 원고']].map(([v,k])=>'<a class="'+(m===v?'selected':'')+'" href="#'+a.id+(v==='quick'?'':'/'+v)+'">'+k+'</a>').join("");
+ const compact=Object.hasOwn(speeds,m);
+ if(!compact&&!["full","case","evidence","quick"].includes(m))m="quick";
+ document.body.dataset.mode=compact?"short":m;
+ $("#readtabs").innerHTML=[['quick','진료 요약'],['case','증례 학습'],['evidence','근거 검토'],['full','전체 원고']].map(([v,k])=>'<a class="'+(m===v||(compact&&v==="quick")?'selected':'')+'" href="#'+a.id+(v==='quick'?'':'/'+v)+'">'+k+'</a>').join("");
  const view=$("#studyView");view.hidden=m==="quick"||m==="full";
  const studyLinks=r.topics.map(([h],i)=>[h,i]).filter(([h,i])=>i&&/연구|근거|RCT|고찰|메타|지침|참고문헌|202[0-9]|review|진단정확도/i.test(h)).map(([h,i])=>anchor(a.id+"/s"+i,h,'pathlink')).join("");
- view.innerHTML=m==="case"?practice(a.id):m==="evidence"?'<div class="over">근거와 적용 범위</div><h2>'+el(c.label)+'</h2><div class="alarm">'+el(c.limit)+'</div>'+studyLinks+papersHtml(r.refs):"";
+ view.innerHTML=compact?snippet(a.id,m,true):m==="case"?practice(a.id):m==="evidence"?'<div class="over">근거와 적용 범위</div><h2>'+el(c.label)+'</h2><div class="alarm">'+el(c.limit)+'</div>'+studyLinks+papersHtml(r.refs):"";
  $("#readmore").innerHTML='<div class="examples">'+anchor(a.id+'/full','전체 원고 읽기 →')+anchor(a.id+'/case','증례 연습')+'</div><h3>이 글과 연결된 검사</h3>'+db.tests.filter(t=>t.articles.includes(a.id)).map(t=>anchor('tests/'+encodeURIComponent(t.name.split(" · ")[0]),t.name,'pathlink')).join("")+
  '<h3>같은 부위의 다른 질문</h3>'+state.articles.filter(x=>x.id!==a.id&&card(x.id).region===c.region).slice(0,4).map(x=>jumpCard(x.id)).join("");
  if(!db.tests.some(t=>t.articles.includes(a.id)))$("#readmore").firstElementChild.nextElementSibling.remove();
@@ -171,7 +173,7 @@ function viewArticle(mode){
 }
 async function route(){
  if(!state.articles.length)return;
- const ticket=++serial;
+ const ticket=++serial;state.viewDay=dayKST();
  let [id,mode=""]=location.hash.slice(1).split("/");
  try{mode=decodeURIComponent(mode)}catch{mode=""}
  const a=article(id);
@@ -180,10 +182,12 @@ async function route(){
  document.body.classList.toggle("reading",!!a);
  $("#hub").hidden=!!a;$(".stage").hidden=!a;
  all("#dock a").forEach(x=>x.classList.toggle("on",x.hash==="#"+(a||id==="area"?'search':id||"home")));
+ if(a)hub.replaceChildren();
  if(!a){
    state.active=null;mount.replaceChildren();outline.replaceChildren();
-   browsePage(["search","papers","tests","practice","recent","area"].includes(id)?id:"home",mode);
-   if(id==="tests"&&mode){$("#finder").value=mode;$("#finder").dispatchEvent(new Event("input"));$("#hits details")?.setAttribute("open","")}
+   $("#studyView").replaceChildren();$("#readmore").replaceChildren();$("#readtabs").replaceChildren();
+   browsePage(["search","papers","tests","practice","recent","area",...Object.keys(pocketPages)].includes(id)?id:"home",mode);
+   if(id==="tests"&&mode){$("#finder").value=mode;$("#finder").dispatchEvent(new Event("input"));(all("#hits details").find(x=>x.querySelector("summary b").textContent===mode)||$("#hits details"))?.setAttribute("open","")}
    renderArchive();window.scrollTo({top:0,behavior:"instant"});return
  }
  try{
@@ -192,6 +196,7 @@ async function route(){
    const res=await fetch(a.file,{cache:"no-store"});if(!res.ok)throw Error("원고 불러오기 실패");
    const body=await res.text();if(ticket!==serial)return;
    state.active=a;mount.innerHTML=body;mount.dataset.ready=id;
+   const intro=mount.querySelector(".hero");if(intro)intro.insertAdjacentHTML("beforebegin",'<div class="length-choice">'+timeNav(id,"")+'</div>');
    const deck=mount.querySelector(".deck");if(deck){const label=document.createElement("span");label.className="caseflag";label.textContent="가상 증례";deck.prepend(label)}
    for(const img of all("img",mount)){const ratio=db.dimensions?.[img.getAttribute("src")];if(ratio)img.style.aspectRatio="auto "+ratio}
    enhanceTables();buildOutline();buildNav();renderAnnotations();renderVault();
@@ -284,7 +289,7 @@ async function copyText(t){
 }
 
 function stablePermalink(){
-  return location.origin+location.pathname+"#"+state.active.id;
+  return location.origin+location.pathname+(location.hash||"#"+state.active.id);
 }
 
 async function standaloneHtml(){
@@ -292,6 +297,7 @@ async function standaloneHtml(){
     state.cssText=await (await fetch("assets/styles.css")).text();
   }
   const article=mount.cloneNode(true);
+  article.querySelector(".length-choice")?.remove();
   const nav=article.querySelector("[data-article-nav]");
   if(nav)nav.remove();
   await Promise.all([...article.querySelectorAll("img[src]")].map(async img=>{

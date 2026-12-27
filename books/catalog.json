@@ -1,0 +1,160 @@
+{
+  "edition": "2026.12.27-2",
+  "proof": "a437b9de23ab3dabc25e4145604c82fc69023ce0.8bbc80423d50afc697c19491acaf34d1ed9e926b",
+  "books": [
+    {
+      "area": "전편",
+      "ids": [
+        "2026-10-18-bfr-rehab",
+        "2026-10-17-carpal-tunnel-cpg",
+        "2026-10-16-ottawa-ankle-rules",
+        "2026-10-15-slr-radicular-pain",
+        "2026-10-14-cervical-radiculopathy-tests",
+        "2026-10-13-hip-osteonecrosis-mri",
+        "2026-10-12-meniscus-exam-mri",
+        "2026-10-11-elbow-function-update",
+        "2026-10-10-cuff-imaging-weight",
+        "2026-10-09-acute-lbp-imaging",
+        "2026-10-08-tmd-chewing",
+        "2026-10-07-plantar-load-update",
+        "2026-10-06-patellar-load",
+        "2026-10-05-ankle-giving-way",
+        "2026-10-04-hip-activity",
+        "2026-10-03-radial-wrist",
+        "2026-10-02-acl-return-control",
+        "2026-10-01-meniscus-root-rehab",
+        "2026-09-30-lbp-reweight",
+        "2026-09-29-pfp-stair-pain",
+        "2026-09-28-achilles-function",
+        "2026-09-27-hamstring-sitting",
+        "2026-09-26-carpal-tinel",
+        "2026-09-25-shoulder-passive-rom",
+        "2026-09-24-tmd-myalgia-opening",
+        "2026-09-23-gtps-lateral-hip",
+        "2026-09-22-walking-leg-pain-stenosis",
+        "2026-09-21-acute-neck-arm-tingling",
+        "2026-09-20-knee-oa-posterior-pain",
+        "2026-09-19-lateral-elbow",
+        "2026-09-18-shoulder",
+        "2026-09-18-plantar"
+      ],
+      "path": "books/all.pdf",
+      "pages": 19,
+      "blob": "acf190584574affd85a2a7f4938b301ecb3e0845",
+      "bytes": 744483
+    },
+    {
+      "area": "목",
+      "ids": [
+        "2026-10-14-cervical-radiculopathy-tests",
+        "2026-09-21-acute-neck-arm-tingling"
+      ],
+      "path": "books/neck.pdf",
+      "pages": 1,
+      "blob": "32e57e10ec8e08fb5cf6cb0f3938ad8c62814b20",
+      "bytes": 220690
+    },
+    {
+      "area": "어깨",
+      "ids": [
+        "2026-10-10-cuff-imaging-weight",
+        "2026-09-25-shoulder-passive-rom",
+        "2026-09-18-shoulder"
+      ],
+      "path": "books/shoulder.pdf",
+      "pages": 2,
+      "blob": "f27645ec05d7f10fa174be9ba69c97cc23f49b10",
+      "bytes": 271354
+    },
+    {
+      "area": "팔꿈치",
+      "ids": [
+        "2026-10-11-elbow-function-update",
+        "2026-09-19-lateral-elbow"
+      ],
+      "path": "books/elbow.pdf",
+      "pages": 1,
+      "blob": "7be66c5e7577a2bc063e6ce1cbbb6ab3a239eb8d",
+      "bytes": 216449
+    },
+    {
+      "area": "손·손목",
+      "ids": [
+        "2026-10-17-carpal-tunnel-cpg",
+        "2026-10-03-radial-wrist",
+        "2026-09-26-carpal-tinel"
+      ],
+      "path": "books/hand.pdf",
+      "pages": 2,
+      "blob": "e8910ed7eb7e807bc63e9d322478b25c7bc62127",
+      "bytes": 281287
+    },
+    {
+      "area": "허리·골반",
+      "ids": [
+        "2026-10-15-slr-radicular-pain",
+        "2026-10-09-acute-lbp-imaging",
+        "2026-09-30-lbp-reweight",
+        "2026-09-22-walking-leg-pain-stenosis"
+      ],
+      "path": "books/back.pdf",
+      "pages": 2,
+      "blob": "d51d0b05d1fb68b381bbc325c8b36f6ed99f557d",
+      "bytes": 287703
+    },
+    {
+      "area": "고관절",
+      "ids": [
+        "2026-10-13-hip-osteonecrosis-mri",
+        "2026-10-04-hip-activity",
+        "2026-09-27-hamstring-sitting",
+        "2026-09-23-gtps-lateral-hip"
+      ],
+      "path": "books/hip.pdf",
+      "pages": 2,
+      "blob": "023119009fd8fcdfedbcae8258e8153fdbb84265",
+      "bytes": 282618
+    },
+    {
+      "area": "무릎",
+      "ids": [
+        "2026-10-18-bfr-rehab",
+        "2026-10-12-meniscus-exam-mri",
+        "2026-10-06-patellar-load",
+        "2026-10-02-acl-return-control",
+        "2026-10-01-meniscus-root-rehab",
+        "2026-09-29-pfp-stair-pain",
+        "2026-09-20-knee-oa-posterior-pain"
+      ],
+      "path": "books/knee.pdf",
+      "pages": 4,
+      "blob": "249329b689d8c18770dafa3e4f53ddaf33bd3530",
+      "bytes": 361492
+    },
+    {
+      "area": "발목·발",
+      "ids": [
+        "2026-10-16-ottawa-ankle-rules",
+        "2026-10-07-plantar-load-update",
+        "2026-10-05-ankle-giving-way",
+        "2026-09-28-achilles-function",
+        "2026-09-18-plantar"
+      ],
+      "path": "books/foot.pdf",
+      "pages": 3,
+      "blob": "c1ea9729ab637d62fff7c55629454d1a0e034f28",
+      "bytes": 330974
+    },
+    {
+      "area": "턱관절",
+      "ids": [
+        "2026-10-08-tmd-chewing",
+        "2026-09-24-tmd-myalgia-opening"
+      ],
+      "path": "books/jaw.pdf",
+      "pages": 1,
+      "blob": "6a789ffa4b66c697a3c66b792241c24750172118",
+      "bytes": 225778
+    }
+  ]
+}

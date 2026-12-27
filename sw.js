@@ -1,5 +1,18 @@
-const VERSION="clinical-reasoning-v46";
+const VERSION="clinical-reasoning-v47-9ee84a2c4473";
 const CORE=[
+  "./assets/pocket.css","./assets/pocket.js","./books/catalog.json",
+  /* books:start */
+  "./books/all.pdf",
+  "./books/neck.pdf",
+  "./books/shoulder.pdf",
+  "./books/elbow.pdf",
+  "./books/hand.pdf",
+  "./books/back.pdf",
+  "./books/hip.pdf",
+  "./books/knee.pdf",
+  "./books/foot.pdf",
+  "./books/jaw.pdf",
+  /* books:end */
   "./assets/clinical.json",
   "./assets/briefs/2026-10-18-bfr-rehab-procedure-approved.webp",
   "./assets/briefs/2026-10-18-bfr-rehab-exam.webp",
@@ -178,7 +191,7 @@ self.addEventListener("fetch",event=>{
     return;
   }
 
-  if(/\/assets\/(clinical\.json|app\.js|styles\.css)$/.test(url.pathname)||url.pathname.endsWith("/articles.json")||url.pathname.includes("/articles/")||url.pathname.endsWith("/manifest.webmanifest")){
+  if(url.pathname.includes("/books/")||/\/assets\/(clinical\.json|app\.js|styles\.css|pocket\.js|pocket\.css)$/.test(url.pathname)||url.pathname.endsWith("/articles.json")||url.pathname.includes("/articles/")||url.pathname.endsWith("/manifest.webmanifest")){
     event.respondWith(
       networkResponse(req).catch(async()=>{
         const cache=await caches.open(VERSION);

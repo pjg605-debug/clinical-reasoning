@@ -35,12 +35,14 @@
 
 1. 승인한 원고와 그림의 정확한 버전, 변경 파일 목록을 확인한다. 글 ID와 기존 주소를 유지한다. 신규 글에 실제 게시 시각과 등록 정보를 넣는다. 역사 기록 예외 목록인 `legacy.json`에 신규 항목을 추가하지 않는다.
 2. `rounds.json`에는 부위(region), 요점(label), 가상 증례(story), 첫 질문(ask), 해석(reason), 재진 지표(track), 위험 신호(alert), 근거 한계(limit)를 넣는다. 원고의 `.consult`와 일치시킨다. 본문은 `.section`과 `.refs`로 구분한다. `papers.json`에 서지, `tests.json`에 관련 글·검사·출처, `visuals.json`에 확인한 파일 정보를 반영한다.
-3. 서비스 워커의 버전과 CORE를 갱신한다. 저장소 최상위에서 Git과 Rust 환경으로 다음을 실행한다.
+3. 서비스 워커 CORE에 승인된 본문과 그림 경로를 추가한다. 새 글의 요약과 검사, 변경 기록을 아래 절차대로 준비한다. Git, Rust, Node, Playwright, Chromium, 한국어 글꼴, Poppler(pdfinfo·pdftotext)를 준비한 뒤 저장소 최상위에서 다음을 실행한다.
 
 ```sh
 cargo run --locked --manifest-path handbook/Cargo.toml
 cargo run --locked --manifest-path handbook/Cargo.toml -- --check
 node --check assets/app.js
+node --check assets/pocket.js
+node --check handbook/print.cjs
 node --check sw.js
 ```
 
@@ -56,3 +58,25 @@ CLINICAL_URL=http://127.0.0.1:8737/clinical-reasoning/ node handbook/qa.cjs
 ## 5. 매일 보고
 
 한국시간 08시에는 전일 대비 달라진 점, 임상 핵심과 한계, 검수할 원본과 수정안, 사용자 결정이 필요한 항목, 게시 증거와 다음 할 일을 간단히 남긴다. 10시에는 관리 Page를 갱신한다. 날짜·글 ID·그림 버전을 기준으로 같은 행을 갱신하며 과거 결정과 미완료 이력을 남긴다. 검수 중에는 새 글 보류 사유, 복귀 후에는 주제·근거·초안·후보·승인·게시의 실제 단계를 표시한다.
+
+## 6. 빠른 진료와 포켓북의 자동 갱신
+
+[빠른 진료](https://pjg605-debug.github.io/clinical-reasoning/#rapid) · [감별 비교](https://pjg605-debug.github.io/clinical-reasoning/#compare) · [위험 신호](https://pjg605-debug.github.io/clinical-reasoning/#signals) · [포켓북](https://pjg605-debug.github.io/clinical-reasoning/#library) · [복습](https://pjg605-debug.github.io/clinical-reasoning/#daily) · [개정 이력](https://pjg605-debug.github.io/clinical-reasoning/#changes)
+
+### 편집 원칙
+
+한 사례를 세 길이로 읽는다. 각 시간은 분량을 가늠하는 표지다. 10초에는 첫 질문, 핵심 판단과 안전 문구를 담는다. 30초에는 구분할 두 가지 가능성과 단서, 연결된 검사와 재진 지표를 더한다. 2분에는 가상 증례, 다음 행동, 근거의 한계와 원문 링크를 함께 둔다. 위험 신호와 예외를 줄이거나 진단을 단정하지 않는다. 감별표는 대조 예시이며 둘 다 해당하거나 다른 원인이 있을 수 있다.
+
+- 신규 글은 초안 곁에 요약 원자료를 작성한다. 표제 `title`, 핵심 `core`, 두 개의 [가능성, 구분 단서] 쌍 `compare`, 다음 행동 `action`, 개정일 `updated`를 둔다. 검사 카드에 적응 질문, 자세와 방법, 해석 오류, 근거의 범위, 중단 조건, 출처와 글 ID를 연결한다.
+- 최종 승인 후 공개본에 한해 `handbook/pocket.json`의 articles에 해당 ID를 추가하고 date와 edition을 갱신한다. updates에는 날짜·분류·제목·변경 내용·관련 ID를 적는다. 임상 판단이 바뀐 경우 이전과 이후, 변경 이유 및 근거를 분명히 밝힌다. 단순 서지 교정을 새 연구 결과로 표시하지 않는다. 환자 정보나 승인 대화 내용은 넣지 않는다.
+- 역대 공개분과 신규 승인분만 등록한다. 초안이나 교체 후보는 원고·색인·포켓북·캐시에 넣지 않는다. 포켓북은 그림 없는 텍스트 자료다. 기존 초안·검수·사용자 승인·게시 절차는 모든 형식에 동일하게 적용한다.
+
+### 발행 시 자동 실행
+
+위 Rust 명령이 등록 글, 요약, 삽입 그림 원본·버전과 검사 연결을 검사하고 공개 색인을 생성한다. 이어서 `handbook/print.cjs`가 입력 변경을 감지해 브라우저의 인쇄 기능으로 통합본과 부위별 PDF를 만들고 `books/catalog.json`에 수록 ID, 쪽수, 용량, Git blob을 기록한다. 인덱스와 앱의 버전으로 오프라인 캐시 이름과 PDF 경로를 동기화한다. 새 부위를 추가하면 Rust 부위 목록과 웹의 부위 선택기도 함께 수정한다.
+
+`--check`는 생성물을 수정하지 않고 입력 버전, 본문 질문과 위험 문구, 모든 원고의 2분 요약·원문·근거 링크, 페이지 수, PDF와 캐시의 일치를 검사한다. 이어서 위 브라우저 시험을 실행한다. 목록·색인·책·카탈로그·서비스 워커를 같은 공개 커밋에 포함한다. 환경이 부족하거나 검증에 실패하면 이전 공개본을 유지하고 실패 단계와 원인을 기록한다. 배포 뒤 해당 커밋의 Pages 성공과 공개 URL에서 받은 파일의 내용까지 대조한다.
+
+### 매일 확인
+
+복습 문항은 한국 날짜를 기준으로 등록 글에서 중복 없이 세 개씩 순환한다. 전체 목록에 변화가 없으면 한 주기 동안 모든 글을 다룬다. 복습 표시는 해당 기기에만 저장한다. 08시 보고에서는 세 질문과 원고 링크, 새 근거·개정 내용, 검수와 승인 대기, 통합본·부위별 수록 현황을 대조한다. 10시 관제에서는 원고 등록 수와 카탈로그·실제 공개본이 일치하는지 기록한다. 사용자 승인, 학습 기록, 자동화 실행 성공, 실제 게시 완료는 각각 구분한다.

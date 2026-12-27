@@ -21,7 +21,9 @@
     "Pages deployment",
     "handbook/README.md",
     "handbook/visuals.json",
-    "assets/clinical.json"
+    "assets/clinical.json",
+    "handbook/pocket.json",
+    "books/catalog.json"
   ],
   "deduplicate": "one actual article per date unless already distinct original articles; compare IDs/topics/DOIs; never duplicate existing registry entries; draft IDs also count as existing work, avoid another draft for the same slot",
   "recovery": "First inspect published main + draft branch + backlog and recover failed text commits or visual review packages while preserving IDs. Do not hold future new-text drafting hostage to pending user visual approval. Missing dates become draft slots without false publishedAt; release date separately recorded at actual approval+publication.",
@@ -172,7 +174,8 @@
         "Review clinical safety, source freshness, intervention eligibility, statistics and references",
         "Fetch draft back from draft branch and verify exact text",
         "Provide GitHub draft link and visual plan separately; do not label as site link",
-        "Follow handbook.draftRequirements. Prepare metadata next to the draft only."
+        "Follow handbook.draftRequirements. Prepare metadata next to the draft only.",
+        "Prepare the summary, differential, exam linkage and revision entry described by handbook.pocketEdition in the draft package."
       ]
     },
     "stage2_visual": {
@@ -200,6 +203,7 @@
         "Upload approved binaries to assets/briefs/<id>-*.webp/svg with rights/source captions",
         "Update articles.json with final publishedAt (actual release time), date, type, title, keywords, publicationStatus=published",
         "Merge only authorized handbook fields for this release. Check visuals manifest, regenerate the index and perform the handbook tests before pushing.",
+        "Check handbook.pocketEdition. Render and verify the public index, all-area and regional PDFs, catalog and offline version using only the approved release set.",
         "Update and bump sw.js cache version and paths while keeping PWA/offline/install/export",
         "Validate JSON/HTML/links/image files and nonzero binary Git blobs",
         "Commit on main; verify Pages deployment for exact commit and HTTPS article/visual URLs and cache",
@@ -258,6 +262,33 @@
       "Check section and keyword search, four modes, responsive tables, annotations, backup/restore, offline access and installation",
       "Preserve release manifest, separate draft, review and production records. Require Pages and HTTPS read-back before claiming publication."
     ],
-    "report": "KST 08:00 editorial review and 10:00 read-only dashboard sync. Log actual deltas, decisions needed, publication evidence, remaining work and next step. Do not infer approval or full-text review."
+    "report": "KST 08:00 editorial review and 10:00 read-only dashboard sync. Log actual deltas, decisions needed, publication evidence, remaining work and next step. Do not infer approval or full-text review.",
+    "pocketEdition": {
+      "date": "2026-12-27",
+      "scope": "This authorization covers the verified summaries and handbook features for the 32 previously published articles. Preserve all images and decisions. Future publication still requires the existing explicit user approvals.",
+      "source": "handbook/pocket.json",
+      "fields": [
+        "title",
+        "core",
+        "compare",
+        "action",
+        "updated"
+      ],
+      "views": [
+        "ten",
+        "clinic",
+        "brief",
+        "compare",
+        "signals",
+        "tests",
+        "library",
+        "daily",
+        "changes"
+      ],
+      "draft": "Author three reading lengths from the same case. In the draft save title, key point, two differential possibilities with separating clues, safe actions, updated date, linked exam cards, evidence limits, alerts, follow-up and change reason. No public draft PDFs, review figures, identifiers or draft IDs.",
+      "automation": "On each authorized release, run the Rust indexer with handbook/print.cjs to regenerate the combined book, book for each region, books/catalog.json, search index and offline cache. Run --check and handbook/qa.cjs before committing. Publish the verified artifacts together. Check deployment and live book contents. Fail closed on incomplete input, stale book or missing approval.",
+      "review": "Three published case questions per day by Asia/Seoul date. Do not treat study marks or review completion as release approval.",
+      "dailyReport": "Report changes, 3 questions, compact clinical levels, evidence limitations and risk triggers, manuscript and visual approvals separately, catalog freshness and real publication evidence."
+    }
   }
 }
