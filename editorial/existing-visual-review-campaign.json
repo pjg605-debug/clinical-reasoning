@@ -385,7 +385,7 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-12-27",
+      "lastReviewBatchAt": "2026-12-28",
       "preliminaryRecommendation": {
         "figure1": "revise_recommended",
         "figure2": "replace_panel_recommended",
@@ -450,7 +450,26 @@
         ],
         "viewportNote": "All embedded figures loaded at 646 CSS px. Not a physical mobile test."
       },
-      "reviewPacketRefreshed": "2026-12-27"
+      "reviewPacketRefreshed": "2026-12-27",
+      "latestV3Followup": {
+        "date": "2026-12-28",
+        "results": [
+          [
+            "F073",
+            "hold_anatomy_reference"
+          ],
+          [
+            "F075",
+            "hold_reference_demonstration"
+          ],
+          [
+            "F074",
+            "hold_mobile_and_preflight"
+          ]
+        ],
+        "approvalRequests": [],
+        "notes": "Original and latest v3 held; no fresh public changes."
+      }
     },
     {
       "id": "2026-10-11-elbow-function-update",
@@ -12777,6 +12796,163 @@
       },
       "userDecision": "pending",
       "mainModified": false
+    },
+    {
+      "event": "manual-v3-figure-hold-review",
+      "date": "2026-12-28",
+      "articleContext": "2026-10-12-meniscus-exam-mri",
+      "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+      "policyBlob": "74b22db3d938e45b56144be3d234b354f5d56375",
+      "v3ManifestBlob": "5bc34c57549061cf576dec26a83bfba098c595e1",
+      "currentInventory": {
+        "articleCount": 32,
+        "queueLinks": 91,
+        "embeddedPlacements": 90,
+        "embeddedExactPaths": 90,
+        "missingImages": [],
+        "uninsertedFileCount": 29,
+        "dupGroups": 11,
+        "rev": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        },
+        "insertedDone": 9,
+        "seen": 119,
+        "unseen": 0,
+        "difPairs": 64,
+        "alerts": 32,
+        "tests": 24,
+        "testEdges": 41,
+        "testUnique": 32,
+        "catalogVersion": "2026.12.27-2",
+        "differences": [
+          [
+            "2026-09-20-knee-oa-posterior-pain",
+            2,
+            1
+          ]
+        ]
+      },
+      "fullArticleBodyScan": {
+        "articlesScanned": 32,
+        "articleGitBlobSha": "2c2f09049dd424b75776d449975317e9a5848d03",
+        "src": [
+          "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+          "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+          "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg"
+        ],
+        "href": [
+          "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+          "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+          "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg"
+        ]
+      },
+      "publicObservation": "KST #daily three first questions matched index; public full-article AX exposes all three figure anchors and captions. Pixel load and 360/390 not independently measured in this run.",
+      "figures": [
+        {
+          "tag": "F073",
+          "figure": 1,
+          "original": "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+          "blob": "da1a106d4a1b11289f4164b1ff8611189e03b7be",
+          "bytes": 65518,
+          "version": "v3",
+          "candidateFiles": [
+            {
+              "path": "original/assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+              "sha": "da1a106d4a1b11289f4164b1ff8611189e03b7be"
+            }
+          ],
+          "result": "hold_anatomy_reference",
+          "comparison": "Frontal right knee: fibular/lateral side is on the viewer’s left. Same SHA in v3. Axial inset lacks view-direction and anterior/posterior orientation, and near-closed contours obscure horn/root distinctions. No procedural use. Limb counts and motion not applicable to an anatomical cutaway.",
+          "next": "Use a traceable anatomy reference for the axial level, viewing direction and meniscal horn/root landmarks. If not verifiable, hold the inset rather than inventing internal anatomy."
+        },
+        {
+          "tag": "F075",
+          "figure": 2,
+          "original": "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+          "blob": "5cd0d8fa87b4f7c1dd6d559356509cc5d150018d",
+          "bytes": 58294,
+          "version": "v3",
+          "candidateFiles": [
+            {
+              "path": "plates/bend.webp",
+              "sha": "b8b91ba83d17b3bc6d0326350165c36f734f3527"
+            },
+            {
+              "path": "plates/knee4.webp",
+              "sha": "f6626566462b26e823b6294a453f6ae611bae09c"
+            }
+          ],
+          "result": "hold_reference_demonstration",
+          "comparison": "Original stance-foot/floor contact cannot be verified. In v3 bend, both visible hands and the supported leg are traceable, but heads, part of arms, and individual socked toes cannot be fully checked; hand placement does not establish joint-line palpation or rotation. In v3 knee4, the marked right foot remains on the floor and the participant holds the rail with the right hand; only supported stance is shown, not rotation in both directions or a full clinician-assisted test.",
+          "next": "Obtain a de-identified demonstration with reuse permission or arrange a clinician-reviewed training capture. Plan separate McMurray and Thessaly panels: continuous start/motion/end, same marked patient side, traceable examiner and patient limbs/contact, planted foot and floor in frame, both turning directions for Thessaly when appropriate. Keep annotations separate, disclose staged training material, preserve stop warning and do not label prep as full examination. Candidate not produced without reference."
+        },
+        {
+          "tag": "F074",
+          "figure": 3,
+          "original": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
+          "blob": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
+          "bytes": 4332,
+          "version": "v3",
+          "candidateFiles": [
+            {
+              "path": "cards/074.svg",
+              "sha": "e0ed595953a7b2189a3184c4840d70dc2f71f54e"
+            }
+          ],
+          "result": "hold_mobile_and_preflight",
+          "comparison": "v2 kept as history. v3 separates suspected infection, fixed mechanical locking, trauma/fracture, early worsening and routine decisions. Subject to the acute isolated injury scope of the related AAOS guidance. No human figures; limb, sidedness and anatomical layer checks not applicable.",
+          "next": "Independently render at 360 and 390 CSS px in the article context; verify exposed text, 14 px minimum body size and caption/alt warning. Run individual Rust preflight and recheck before requesting user decision."
+        }
+      ],
+      "blockedFollowup": [
+        {
+          "tag": "F003",
+          "reason": "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조"
+        },
+        {
+          "tag": "F004",
+          "reason": "경추 후방 구조와 분절을 해부 자료로 확인"
+        },
+        {
+          "tag": "F013",
+          "reason": "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요"
+        },
+        {
+          "tag": "F035",
+          "reason": "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증"
+        },
+        {
+          "tag": "F038",
+          "reason": "일반 위치와 이식건 구분 · 재건 방식별 도해 검증"
+        },
+        {
+          "tag": "F054",
+          "reason": "실제 촬영 자세와 영상의 비식별·이용 권리 확인"
+        },
+        {
+          "tag": "F079",
+          "reason": "전체 경추가 확인되는 기준 자료로 분절 대조"
+        },
+        {
+          "tag": "F081",
+          "reason": "어깨 벌림만 확인 · 상지신경가동성 검사와 경추 유발검사 별도 시범 검증"
+        },
+        {
+          "tag": "F095",
+          "reason": "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요"
+        },
+        {
+          "tag": "F115",
+          "reason": "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증"
+        }
+      ],
+      "rustIndividualPreflight": "not_run_no_cargo",
+      "approvalRequests": [],
+      "userDecision": "unchanged",
+      "mainModified": false
     }
   ],
   "mainUnchangedUntilAuthorized": true,
@@ -12805,7 +12981,7 @@
     }
   },
   "repositoryInventorySnapshot": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
     "articlesScanned": 32,
     "assetFileCount": 119,
@@ -14516,7 +14692,9 @@
         "duplicatePaths": []
       }
     ],
-    "distinctExactDuplicateGroups": 11
+    "distinctExactDuplicateGroups": 11,
+    "queueArticleFigureLinks": 91,
+    "bodyImagePlacements": 90
   },
   "selfReviewV3": {
     "policy": "editorial/visual-standard.md",
