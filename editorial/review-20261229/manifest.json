@@ -1,0 +1,77 @@
+{
+  "version": "v4",
+  "dateKST": "2026-12-29",
+  "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+  "sourceDraft": "faa8e00e52e00f2dc565e2cdf2d0595426cb0918",
+  "stage": "self_review_only",
+  "releaseApproved": false,
+  "records": [
+    {
+      "tag": "F077",
+      "version": "v4",
+      "articleId": "2026-10-13-hip-osteonecrosis-mri",
+      "figure": 3,
+      "articleBlob": "698b791930d5d2a4e34dcfdafbc6cef9d673d6ac",
+      "original": "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
+      "originalSHA": "de8554d38709e281e3202b1b60b1cf023f57a4e8",
+      "bytes": 3941,
+      "sourceStatus": "listed_body_src_href_and_live_https_render",
+      "prior": {
+        "version": "v3",
+        "path": "editorial/review-v3/cards/077.svg",
+        "sha": "3e4e7951bdd1bc72a07baf92209fb0f50f1ff351"
+      },
+      "grade": "D",
+      "action": "부분 수정 · 긴급 문구 분리 및 음성 MRI 분기 복원",
+      "title": "고관절 골괴사가 의심될 때",
+      "reason": "v3에서 갑작스러운 체중부하 불가가 외상 뒤로 제한된 것처럼 읽히고 MRI가 골괴사를 지지하지 않을 때의 재평가가 빠져 있습니다.",
+      "proof": "공개 원본과 v3의 분기, 본문·캡션·대체텍스트 및 공개 고관절 요약 카드와 대조했습니다. 280/310px 렌더링에서 자르거나 겹치지 않았고, 본문 환산 크기는 약 14.4/16.0px입니다.",
+      "medium": "문자 도표",
+      "files": [
+        {
+          "path": "F077-v4.svg",
+          "sha": "d423af32e21cb0f9fbdc55b9dbbc75bc677ca8bc"
+        }
+      ],
+      "alt": "고관절 골괴사 의심 시 긴급 평가, 단순촬영과 비조영 MRI, 양성 소견의 의뢰와 구조 평가, 음성 소견 후 감별 재평가를 구분한 도표.",
+      "caption": "갑작스러운 체중부하 불가 등 긴급 소견은 영상 순서보다 먼저 평가하며, 의심이 지속되면 정상 단순촬영만으로 초기 골괴사를 배제하지 않습니다.",
+      "limit": "가상 의사결정 도표입니다. 단일 검사나 이 도표만으로 확진 또는 병기를 정하지 않습니다.",
+      "originalAlt": "비외상성 대퇴골두 골괴사 의심 환자의 MRI CT 정형외과 의뢰 결정 흐름",
+      "originalCaption": "MANAGEMENT DECISION단순촬영 정상 여부가 아니라 남은 사전확률과 연골하 골절·붕괴가 관리 선택을 바꾸는지로 MRI와 CT를 배치한다.",
+      "changeNearby": null,
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/41967526/",
+        "https://www.aaos.org/globalassets/quality-and-practice-resources/external-quality-products/arco/arco-management-of-nontraumatic-osteonecrosis-ot-the-femoral-head.pdf",
+        "https://acsearch.acr.org/docs/69420/Narrative/",
+        "https://www.nhs.uk/symptoms/hip-pain/"
+      ],
+      "check": "hold",
+      "blockReason": "공개 본문은 수정하지 않았습니다. 360/390px 문서 삽입 환경과 개별 Rust preflight를 확인하기 전 사용자 승인 요청을 보류합니다.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "published": false,
+      "relatedArticle": "2026-10-13-hip-osteonecrosis-mri",
+      "chart": [
+        "!먼저 · 긴급 평가",
+        "갑작스러운 체중부하 불가,",
+        "최근 외상 뒤 골절 의심 또는",
+        "비조영 MRI를 검토합니다.",
+        "MRI가 골괴사를 지지하지 않으면"
+      ],
+      "qa": {
+        "body": "n/a",
+        "joints": "n/a",
+        "sides": "n/a",
+        "contact": "n/a",
+        "anatomy": "n/a",
+        "purpose": "pass",
+        "labels": "pass",
+        "mobile": "hold",
+        "source": "pass",
+        "safety": "pass"
+      },
+      "qaScope": "인물과 구조를 그리지 않은 문구·판단 도표입니다.",
+      "shaScope": "기사·번호·원본·후보 전체와 설명을 하나의 단위로 재확인"
+    }
+  ]
+}
