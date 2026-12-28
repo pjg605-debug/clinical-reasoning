@@ -305,7 +305,7 @@
       ],
       "figuresVerified": true,
       "needsRead": false,
-      "lastReviewBatchAt": "2026-12-26",
+      "lastReviewBatchAt": "2026-12-29",
       "preliminaryRecommendation": {
         "figure1": "priority_replace_inset_recommended",
         "figure2": "revise_recommended",
@@ -370,7 +370,26 @@
         ],
         "viewportNote": "All embedded figures loaded at 646 CSS px. Not a physical mobile test."
       },
-      "reviewPacketRefreshed": "2026-12-26"
+      "reviewPacketRefreshed": "2026-12-26",
+      "latestV3Followup": {
+        "date": "2026-12-29",
+        "results": [
+          [
+            "F076",
+            "hold_anatomy_orientation_and_caption"
+          ],
+          [
+            "F078",
+            "hold_real_demonstration"
+          ],
+          [
+            "F077",
+            "v4_drafted_hold_mobile_rust"
+          ]
+        ],
+        "latestCandidateManifest": "editorial/review-20261229/manifest.json",
+        "approvalRequests": []
+      }
     },
     {
       "id": "2026-10-12-meniscus-exam-mri",
@@ -12953,6 +12972,189 @@
       "approvalRequests": [],
       "userDecision": "unchanged",
       "mainModified": false
+    },
+    {
+      "date": "2026-12-29",
+      "event": "manual-v3-v4-figure-review",
+      "articleContext": "2026-10-13-hip-osteonecrosis-mri",
+      "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+      "sourceDraft": "2998a6f52405152129423a6acb14c637d5b5ca08",
+      "policyBlob": "74b22db3d938e45b56144be3d234b354f5d56375",
+      "v3ManifestBlob": "5bc34c57549061cf576dec26a83bfba098c595e1",
+      "articleGitBlob": "698b791930d5d2a4e34dcfdafbc6cef9d673d6ac",
+      "bodyReferences": {
+        "sha": "698b791930d5d2a4e34dcfdafbc6cef9d673d6ac",
+        "src": [
+          "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+          "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+          "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg"
+        ],
+        "href": [
+          "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+          "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+          "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg"
+        ]
+      },
+      "liveVerification": "Three current original anchors/captions observed in published article; all three HTTPS image URLs opened. 2026-12-29 #daily three prompts match registry. HTTPS pocket card/catalog/SW confirmed; hip PDF 4 articles, 2 pages visually confirmed. Remaining PDFs not individually opened today. No client cache/offline proof.",
+      "inventory": {
+        "articles": 32,
+        "assets": 119,
+        "placements": 90,
+        "inserted": 90,
+        "unused": 29,
+        "missing": [],
+        "dupGroups": 11,
+        "queueCount": 91,
+        "queueDiff": [
+          "2026-09-20-knee-oa-posterior-pain"
+        ],
+        "status": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        },
+        "unpreviewed": 0,
+        "resolved": 10,
+        "resolvedInserted": 9,
+        "metadataMatch": true,
+        "matches": true,
+        "pdfMatch": 10,
+        "alerts": 32,
+        "diffs": 64,
+        "tests": 24,
+        "testLinks": 41
+      },
+      "figures": [
+        {
+          "tag": "F076",
+          "figure": 1,
+          "original": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+          "blob": "6dba523469195d3870317e488d9952033ac69e59",
+          "bytes": 134658,
+          "prior": "e25f57ffd9bcde022b915f238d5d2a3b789e7b24",
+          "v3": [
+            {
+              "path": "plates/hip3.webp",
+              "sha": "04dc7dfd2e8076badb109dcffe86e045d00b239f"
+            }
+          ],
+          "result": "hold_anatomy_orientation_and_caption",
+          "findings": "원본의 MRI처럼 보이는 창, 혈관·부종 표시와 대조. v3에서 두 장면의 대퇴골 간부·대퇴골두·비구 방향은 유지되고 MRI/혈관/부종은 제거됨. 단면 방향 및 관절연골-연골하골 경계와 병변을 독립 해부 기준으로 충분히 검증하지 못했고 원본 캡션이 제거된 구조를 여전히 설명. 실제 사진/환자 영상 아님. 인물·사지 수 해당 없음(해부 단면).",
+          "next": "실측 가능한 해부 기준과 단면 방향을 대조하고 그림 교체안 전용 캡션·대체텍스트 마련. v2는 보존 이력."
+        },
+        {
+          "tag": "F078",
+          "figure": 2,
+          "original": "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+          "blob": "4ea8f043adfee25223397234ae216cd39296d1c5",
+          "bytes": 78010,
+          "prior": null,
+          "v3": [
+            {
+              "path": "original/assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+              "sha": "4ea8f043adfee25223397234ae216cd39296d1c5"
+            }
+          ],
+          "result": "hold_real_demonstration",
+          "findings": "v3가 원본과 동일. 보행·두 누운 컷 환자 상·하지 연결과 표시를 대조. 보행 한 컷에서는 우측 지지시간을 측정할 수 없고, 수동 내회전과 log-roll의 접촉·시작/진행/종료와 양측 비교는 확인 불가. 일부 검사자 팔과 손, 환자 발가락이 가려져 정상으로 판정하지 않음.",
+          "next": "실측 표시는 제거 권고. 비식별과 이용권이 확인되는 연속 시범에서 검사자 손·접촉, 좌우, 시작·진행·종료를 대조 후 부분 재제작."
+        },
+        {
+          "tag": "F077",
+          "figure": 3,
+          "original": "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg",
+          "blob": "de8554d38709e281e3202b1b60b1cf023f57a4e8",
+          "bytes": 3941,
+          "prior": null,
+          "v3": [
+            {
+              "path": "cards/077.svg",
+              "sha": "3e4e7951bdd1bc72a07baf92209fb0f50f1ff351"
+            }
+          ],
+          "result": "v4_drafted_hold_mobile_rust",
+          "findings": "v3에서 갑작스러운 체중부하 불가가 외상 뒤로 제한된 것처럼 읽히고 MRI가 골괴사를 지지하지 않을 때의 재평가가 빠져 있습니다.",
+          "next": "공개 본문은 수정하지 않았습니다. 360/390px 문서 삽입 환경과 개별 Rust preflight를 확인하기 전 사용자 승인 요청을 보류합니다.",
+          "candidateManifest": "editorial/review-20261229/manifest.json",
+          "v4": {
+            "path": "F077-v4.svg",
+            "sha": "d423af32e21cb0f9fbdc55b9dbbc75bc677ca8bc"
+          },
+          "manualProof": "공개 원본과 v3의 분기, 본문·캡션·대체텍스트 및 공개 고관절 요약 카드와 대조했습니다. 280/310px 렌더링에서 자르거나 겹치지 않았고, 본문 환산 크기는 약 14.4/16.0px입니다."
+        }
+      ],
+      "legacyCandidates": [
+        {
+          "articleId": "2026-10-12-meniscus-exam-mri",
+          "position": 3,
+          "sha": "c088f732c90485cf049387381f030897db8d1f64",
+          "status": "history_only_no_new_decision"
+        },
+        {
+          "articleId": "2026-10-13-hip-osteonecrosis-mri",
+          "position": 1,
+          "sha": "e25f57ffd9bcde022b915f238d5d2a3b789e7b24",
+          "status": "history_only_no_new_decision"
+        },
+        {
+          "articleId": "2026-10-15-slr-radicular-pain",
+          "position": 3,
+          "sha": "30b138fe59aae2cd88a77b0bb217dd98a49dec6f",
+          "status": "history_only_no_new_decision"
+        }
+      ],
+      "trackedOtherHolds": [
+        [
+          "F003",
+          "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조"
+        ],
+        [
+          "F004",
+          "경추 후방 구조와 분절을 해부 자료로 확인"
+        ],
+        [
+          "F013",
+          "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요"
+        ],
+        [
+          "F035",
+          "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증"
+        ],
+        [
+          "F038",
+          "일반 위치와 이식건 구분 · 재건 방식별 도해 검증"
+        ],
+        [
+          "F054",
+          "실제 촬영 자세와 영상의 비식별·이용 권리 확인"
+        ],
+        [
+          "F075",
+          "준비 동작만 확인 · 맥머리 회전과 테살리 양방향 동작의 실제 손 위치 검증"
+        ],
+        [
+          "F079",
+          "전체 경추가 확인되는 기준 자료로 분절 대조"
+        ],
+        [
+          "F081",
+          "어깨 벌림만 확인 · 상지신경가동성 검사와 경추 유발검사 별도 시범 검증"
+        ],
+        [
+          "F095",
+          "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요"
+        ],
+        [
+          "F115",
+          "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증"
+        ]
+      ],
+      "priorF074": "15.5px at SVG design width 320 scales below 14px when drawn below ~289px; actual mobile article width and Rust remain unverified.",
+      "rust": "not_run_no_cargo",
+      "approvalRequests": [],
+      "userDecision": "unchanged",
+      "mainModified": false
     }
   ],
   "mainUnchangedUntilAuthorized": true,
@@ -12981,7 +13183,7 @@
     }
   },
   "repositoryInventorySnapshot": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "articlesRegistryBlobSha": "ae01c9448341f5b0103938686f28582649930437",
     "articlesScanned": 32,
     "assetFileCount": 119,
