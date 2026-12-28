@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 740" role="img" aria-labelledby="title description" font-family="Noto Sans CJK KR, Noto Sans KR, Malgun Gothic, sans-serif">
+  <title id="title">고관절 골괴사가 의심될 때</title>
+  <desc id="description">긴급 소견을 먼저 평가한다. 발열을 동반한 통증, 갑작스러운 체중부하 불가, 최근 외상으로 인한 골절 의심, 새 신경혈관 이상을 확인한다. 긴급 소견이 없으면 단순촬영부터 시작한다. 정상이어도 골괴사 의심이 남으면 비조영 MRI를 검토한다. 조기 정형외과 평가에서 병변 위치와 범위, 연골하 골절 또는 함몰 여부를 구분한다. 필요한 경우 CT로 뼈 구조를 추가 평가한다. MRI가 골괴사를 지지하지 않으면 다른 통증 원인을 재평가한다.</desc>
+  <rect width="320" height="740" fill="#edf3f6"/>
+  <rect width="320" height="108" fill="#122e48"/>
+  <text x="18" y="38" font-size="21" font-weight="700" fill="white">고관절 골괴사가 의심될 때</text>
+  <text x="18" y="69" font-size="16.5" fill="#e3edff">정상 단순촬영만으로 초기</text>
+  <text x="18" y="93" font-size="16.5" fill="#e3edff">골괴사를 배제하지 않습니다.</text>
+
+  <rect x="10" y="120" width="300" height="162" rx="9" fill="white"/>
+  <rect x="10" y="132" width="4" height="138" rx="2" fill="#a32f25"/>
+  <text x="25" y="150" font-size="18" font-weight="700" fill="#a32f25">먼저 · 긴급 평가</text>
+  <g font-size="16.5" fill="#1c3548">
+    <text x="25" y="179">발열을 동반한 고관절 통증,</text>
+    <text x="25" y="203">갑작스러운 체중부하 불가,</text>
+    <text x="25" y="227">최근 외상 뒤 골절 의심 또는</text>
+    <text x="25" y="251">새 신경혈관 이상을 먼저 봅니다.</text>
+  </g>
+
+  <rect x="10" y="294" width="300" height="138" rx="9" fill="white"/>
+  <text x="25" y="324" font-size="18" font-weight="700" fill="#08685f">긴급 소견이 없다면</text>
+  <g font-size="16.5" fill="#1c3548">
+    <text x="25" y="353">단순촬영부터 시작합니다.</text>
+    <text x="25" y="377">정상이어도 의심이 남으면</text>
+    <text x="25" y="401">비조영 MRI를 검토합니다.</text>
+  </g>
+
+  <rect x="10" y="444" width="300" height="162" rx="9" fill="white"/>
+  <text x="25" y="474" font-size="18" font-weight="700" fill="#08685f">골괴사를 지지한다면</text>
+  <g font-size="16.5" fill="#1c3548">
+    <text x="25" y="503">조기에 정형외과에 의뢰합니다.</text>
+    <text x="25" y="527">병변 범위와 연골하 골절·함몰을</text>
+    <text x="25" y="551">구분합니다. 뼈 구조를 더 볼</text>
+    <text x="25" y="575">필요가 있으면 CT를 검토합니다.</text>
+  </g>
+
+  <rect x="10" y="618" width="300" height="110" rx="9" fill="white"/>
+  <text x="25" y="648" font-size="18" font-weight="700" fill="#08685f">MRI가 골괴사를 지지하지 않으면</text>
+  <g font-size="16.5" fill="#1c3548">
+    <text x="25" y="677">진찰 결과와 함께 다른 통증</text>
+    <text x="25" y="701">원인을 다시 평가합니다.</text>
+  </g>
+</svg>
