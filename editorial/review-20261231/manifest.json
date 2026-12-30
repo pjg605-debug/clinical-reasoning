@@ -1,0 +1,92 @@
+{
+  "version": "v4",
+  "dateKST": "2026-12-31",
+  "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+  "sourceDraft": "6bb02bab86121a52a779a4e5bcbb74bc9bcc0780",
+  "stage": "self_review_only",
+  "releaseApproved": false,
+  "records": [
+    {
+      "tag": "F080",
+      "version": "v4",
+      "articleId": "2026-10-14-cervical-radiculopathy-tests",
+      "figure": 3,
+      "articleBlob": "b89ae3425d11672db700f480ecc534958df6292f",
+      "original": "assets/briefs/2026-10-14-cervical-radiculopathy-decision.svg",
+      "originalSHA": "97538af826fb652e2d49b85791fbf7e3d7e37acb",
+      "bytes": 4788,
+      "sourceStatus": "live_https_blob_match",
+      "prior": {
+        "version": "v3",
+        "manifest": "editorial/review-v3/manifest.json",
+        "files": [
+          {
+            "path": "cards/080.svg",
+            "sha": "31ac83d3f76c31673f24f3c2d2bf5138eade4888"
+          }
+        ],
+        "caption": "진찰 결과를 증상 분포와 대조합니다.",
+        "alt": "팔 저림과 경추 신경근 · 척수 이상 의심 · 결손 분포 · 유발 검사와 추적"
+      },
+      "grade": "D",
+      "action": "세로 단일 열, 경고 우선·안정 시 추적·악화 시 즉시 재평가 분리",
+      "title": "팔 저림, 무엇을 먼저 볼까?",
+      "reason": "원본 가로 3열, 위험 경고 뒤에도 아래 화살표로 검사 진행처럼 보임. v3에서 빠진 재평가 시점·보존관리·MRI 및 전문의 의뢰 기준을 원고 표에 맞춰 복원.",
+      "proof": "문자 도표라 신체·관절·좌우·손 접촉·해부 구조 없음. 직접 조판, 임상 사진·영상 미사용. 원고의 1–2주 추적과 4–6주 잔존 결손 분기 대조. 단독 SVG 렌더 260/280/328/358px 잘림 미관찰. 명목 16px, 260px에서 약 14.86px. 본문 360/390과 HTML 실측 전.",
+      "medium": "문자 도표",
+      "files": [
+        {
+          "path": "F080-v4.svg",
+          "sha": "303a92ed9b282030e15f03e458347282dd93a88a"
+        }
+      ],
+      "alt": "경추 신경근병증 의심 시 긴급 의뢰 단서, 안정 시 1–2주 재평가와 결손 지속 시 MRI 고려 조건",
+      "caption": "척수병증이나 진행성 신경 결손이 의심되면 즉시 평가·의뢰한다. 안정적일 때만 추적하고, 악화하면 예정일을 기다리지 않는다.",
+      "limit": "검사 하나로 확진하지 않는다. 재진 간격은 이 원고의 추적안이며 진단 정확도 연구가 검증한 일정은 아니다.",
+      "originalAlt": "경추 신경근병증의 긴급 선별, 검사 묶음, 보존관리와 MRI 의뢰 분기",
+      "originalCaption": "MANAGEMENT DECISION검사 결과보다 먼저 진행성 결손과 척수병증을 선별한다. 이후 신경학적 상태와 가설의 일치가 MRI·의뢰 문턱을 정한다.",
+      "changeNearby": null,
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/41680685/",
+        "https://doi.org/10.1186/s12891-026-09551-0",
+        "https://www.aafp.org/pubs/afp/issues/2016/0501/p746.html"
+      ],
+      "check": "hold",
+      "blockReason": "실제 360/390 본문·캡션·리플로 및 Rust 전체/개별 검사 미완료. 사용자 결정 및 게시 승인 없음.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "published": false,
+      "relatedArticle": "2026-10-14-cervical-radiculopathy-tests",
+      "chart": [
+        "팔 저림, 무엇을 먼저 볼까?",
+        "경추 신경근병증이 의심될 때",
+        "!먼저 확인할 위험 신호",
+        "보행 불안, 손의 서투름, 양측 증상, 진행하는 근력 저하를 살핍니다. 외상·발열·암 병력도 확인합니다. 척수병증이나 진행성 결손이 의심되면 즉시 평가·의뢰합니다.",
+        "위험 신호가 없다면",
+        "양쪽 근력·감각·반사를 비교하고 평소 팔 증상과 대조합니다. 검사 하나로 확진하지 않습니다.",
+        "안정적이면 보존관리",
+        "1–2주 뒤 같은 방법으로 근력과 감각·반사를 다시 확인합니다. 팔 증상 범위와 일할 수 있는 시간도 비교합니다.",
+        "언제 MRI를 고려할까?",
+        "4–6주에도 객관적 결손이 남고 결과가 치료 선택을 바꾼다면 MRI와 전문의 의뢰를 검토합니다. 증상이 악화하면 기다리지 말고 바로 재평가합니다."
+      ],
+      "qa": {
+        "body": "n/a",
+        "joints": "n/a",
+        "sides": "n/a",
+        "contact": "n/a",
+        "anatomy": "n/a",
+        "purpose": "pass",
+        "labels": "pass",
+        "mobile": "hold",
+        "source": "pass",
+        "safety": "pass"
+      },
+      "qaScope": "인물과 구조를 그리지 않은 문구·판단 도표입니다.",
+      "shaScope": "기사·번호·원본·후보 전체와 설명을 하나의 단위로 재확인",
+      "reflowAlternative": {
+        "path": "F080-v4.html",
+        "sha": "b42e6cc02a5524a031ed67bc117293751ced0d44"
+      }
+    }
+  ]
+}
