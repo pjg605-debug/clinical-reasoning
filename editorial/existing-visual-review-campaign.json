@@ -633,7 +633,31 @@
           }
         ]
       },
-      "reviewPacketRefreshed": "2026-11-29"
+      "reviewPacketRefreshed": "2026-11-29",
+      "latestV3Followup": {
+        "date": "2027-01-01",
+        "results": [
+          [
+            "F069",
+            "hold_anatomy_leaders"
+          ],
+          [
+            "F071",
+            "hold_contact_and_clinical_demo"
+          ],
+          [
+            "F070",
+            "v4_drafted_hold_mobile_rust"
+          ],
+          [
+            "F072",
+            "hold_sequence_load_contact"
+          ]
+        ],
+        "latestCandidateManifest": "editorial/review-20270101/manifest.json",
+        "audit": "editorial/review-20270101/audit.json",
+        "approvalRequests": []
+      }
     },
     {
       "id": "2026-10-10-cuff-imaging-weight",
@@ -4776,6 +4800,21 @@
         "reason": "힘줄 기시부와 신경의 통과 부위를 같은 표면 압통점으로 오해할 수 있습니다.",
         "blockReason": null,
         "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-01",
+        "tag": "F069",
+        "check": "hold",
+        "reason": "hold_anatomy_leaders",
+        "record": "editorial/review-20270101/audit.json",
+        "version": "v3",
+        "files": [
+          {
+            "path": "original/assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
+            "sha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b"
+          }
+        ],
+        "releaseApproved": false
       }
     },
     {
@@ -4796,6 +4835,21 @@
         "check": "candidate_review",
         "reason": "기존 도표의 모바일 글씨가 작습니다. 손가락을 펴기 어려우면 항목과 후속 판단을 구분했습니다.",
         "blockReason": null,
+        "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-01",
+        "tag": "F070",
+        "check": "hold",
+        "reason": "v4_drafted_hold_mobile_rust",
+        "record": "editorial/review-20270101/audit.json",
+        "version": "v4",
+        "files": [
+          {
+            "path": "F070-v4.svg",
+            "sha": "dc1244b790af964802a280fffea0aaa2a38e9083"
+          }
+        ],
         "releaseApproved": false
       }
     },
@@ -4818,6 +4872,21 @@
         "reason": "손가락 힘을 보는 원본 끝 장면에서 전완을 잡은 손과 손가락을 받친 손의 소유가 모호합니다.",
         "blockReason": null,
         "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-01",
+        "tag": "F071",
+        "check": "hold",
+        "reason": "hold_contact_and_clinical_demo",
+        "record": "editorial/review-20270101/audit.json",
+        "version": "v3",
+        "files": [
+          {
+            "path": "plates/grip.webp",
+            "sha": "645b1aba0b56514664334de4887f7cd24202fbb3"
+          }
+        ],
+        "releaseApproved": false
       }
     },
     {
@@ -4838,6 +4907,21 @@
         "check": "candidate_review",
         "reason": "서로 다른 세 운동의 저항과 반복량이 다릅니다.",
         "blockReason": null,
+        "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-01",
+        "tag": "F072",
+        "check": "hold",
+        "reason": "hold_sequence_load_contact",
+        "record": "editorial/review-20270101/audit.json",
+        "version": "v3",
+        "files": [
+          {
+            "path": "original/assets/briefs/2026-10-11-elbow-function-update-rehab.webp",
+            "sha": "20dbc21ac9baf1a6573c518cf699bd5e5092eebe"
+          }
+        ],
         "releaseApproved": false
       }
     },
@@ -13772,6 +13856,310 @@
         [
           "F115",
           "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증"
+        ]
+      ],
+      "approvalRequests": [],
+      "userDecision": null,
+      "mainModified": false
+    },
+    {
+      "date": "2027-01-01",
+      "event": "manual-v3-v4-figure-review",
+      "articleContext": "2026-10-11-elbow-function-update",
+      "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+      "sourceDraft": "51d01b81ce853c39eb74a95fd80f787f310b370a",
+      "inventory": {
+        "articles": 32,
+        "files": 119,
+        "queue": 91,
+        "placements": 90,
+        "inserted": 90,
+        "diff": [
+          {
+            "id": "2026-09-20-knee-oa-posterior-pain",
+            "articleSHA": "09c1535daf3a43c9e09b1aa0e98d72f3a33e6c81",
+            "queue": 2,
+            "inserted": 1,
+            "src": [
+              "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp"
+            ]
+          }
+        ],
+        "issues": [],
+        "duplicates": 11,
+        "rev": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        },
+        "done": 9,
+        "metaMismatch": 0,
+        "unseen": 0,
+        "books": [
+          {
+            "area": "전편",
+            "n": 32,
+            "ok": true
+          },
+          {
+            "area": "목",
+            "n": 2,
+            "ok": true
+          },
+          {
+            "area": "어깨",
+            "n": 3,
+            "ok": true
+          },
+          {
+            "area": "팔꿈치",
+            "n": 2,
+            "ok": true
+          },
+          {
+            "area": "손·손목",
+            "n": 3,
+            "ok": true
+          },
+          {
+            "area": "허리·골반",
+            "n": 4,
+            "ok": true
+          },
+          {
+            "area": "고관절",
+            "n": 4,
+            "ok": true
+          },
+          {
+            "area": "무릎",
+            "n": 7,
+            "ok": true
+          },
+          {
+            "area": "발목·발",
+            "n": 5,
+            "ok": true
+          },
+          {
+            "area": "턱관절",
+            "n": 2,
+            "ok": true
+          }
+        ],
+        "summaries": 32,
+        "tests": 24,
+        "edges": 41,
+        "covered": 32,
+        "holds": 24,
+        "v3PendingReconciled": 109,
+        "damaged": [
+          "F103",
+          "F107",
+          "F111",
+          "F113"
+        ],
+        "newCandidates": 1
+      },
+      "figures": [
+        {
+          "tag": "F069",
+          "articleId": "2026-10-11-elbow-function-update",
+          "figure": 1,
+          "original": "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
+          "bytes": 148222,
+          "sha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b",
+          "articleBlob": "61e1421c16e2b4f3b0e10452c2f6ad2060c115d0",
+          "priorV3": [
+            {
+              "path": "original/assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
+              "sha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b"
+            }
+          ],
+          "latest": [
+            {
+              "path": "original/assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
+              "sha": "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "hold_anatomy_leaders",
+          "comparison": "교체 권고 · 검증된 3D 자료로 재제작. 1000×667, v3는 원본과 같은 SHA. 오른쪽 팔꿈치 국소 해부로 전신·발·검사 접촉·동작은 해당 없음. 주 도판 및 삽화의 좌우를 확정할 기준 부족. 요골두 지시점이 관절면인지, 회외근과 심부 분지의 진입·출구 및 혈관 깊이, ECRB 기시 경계가 불명확. PIN 지시선 끝이 적색 혈관과 노란 다발 사이에 겹침. 요골신경 분지·회외근 주행을 독립된 자료로 재검하고 주석 분리 필요. 압통점은 통증 단서이지 안전한 자침 경로가 아니다.",
+          "originalCaption": "AI 생성 위치 이해용 3D 모델. 자침 경로 안내용이 아니다.",
+          "originalAlt": "외측 팔꿈치 기능 3D 구조 지도",
+          "v3Caption": "외측 상과 주변에서 아픈지, 그보다 먼 쪽 아래팔이 아픈지 묻고 손가락을 펴는 힘을 비교합니다.",
+          "v3Alt": "외측 상과와 근위 아래팔 — 외측 상과 주변에서 아픈지, 그보다 먼 쪽 아래팔이 아픈지 묻고 손가락을 펴는 힘을 비교합니다."
+        },
+        {
+          "tag": "F071",
+          "articleId": "2026-10-11-elbow-function-update",
+          "figure": 2,
+          "original": "assets/briefs/2026-10-11-elbow-function-update-exam.webp",
+          "bytes": 126002,
+          "sha": "0ac56b64777dd172b245fb3bbfc95daa21bc1d0f",
+          "articleBlob": "61e1421c16e2b4f3b0e10452c2f6ad2060c115d0",
+          "priorV3": [
+            {
+              "path": "plates/grip.webp",
+              "sha": "645b1aba0b56514664334de4887f7cd24202fbb3"
+            }
+          ],
+          "latest": [
+            {
+              "path": "plates/grip.webp",
+              "sha": "645b1aba0b56514664334de4887f7cd24202fbb3"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "hold_contact_and_clinical_demo",
+          "comparison": "교체 권고 · 실제 임상 시범 필요. 1200×800. ① 앉은 환자의 우측 어깨→굽힌 팔꿈치→받친 전완→악력계로 이어지나 쥔 엄지·반대 손·발 접지 불명, 32.5는 실측 아님. ② 머리와 몸통 일부가 보이는 두 사람, 환자 우측으로 보이는 팔과 검사자 손이 겹침. 팔꿈치 아래로 들어온 손 주인, 손목 폄 저항 방향 불명. ③ 두 사람, 팔꿈치·손등·손가락 아래에 손이 겹치고 아래쪽 손의 팔 연결이 화면 밖. 손가락 폄에 맞서는 힘을 판독할 수 없음. 하체·발·모든 손가락 수와 시작/진행/종료, 증상측 연속성 미확인. v3 1254×1254는 우측 전완 받침과 악력계 잡기만 보이고 반대편·하지·손끝·손잡이 설정 가림. 두 저항 검사와 운동 결손 확인을 대체하지 못함.",
+          "originalCaption": "익숙한 증상과 같은 기능 과제를 비교한다. 단일 검사로 확진하지 않는다.",
+          "originalAlt": "외측 팔꿈치 기능 재평가 자세",
+          "v3Caption": "오른쪽 아래팔을 받치고 손목을 편하게 둡니다. 같은 손잡이와 팔꿈치 자세에서 통증이 시작되기 전 힘을 비교합니다.",
+          "v3Alt": "통증 없이 쥘 수 있는 힘 — 오른쪽 아래팔을 받치고 손목을 편하게 둡니다. 같은 손잡이와 팔꿈치 자세에서 통증이 시작되기 전 힘을 비교합니다."
+        },
+        {
+          "tag": "F070",
+          "articleId": "2026-10-11-elbow-function-update",
+          "figure": 3,
+          "original": "assets/briefs/2026-10-11-elbow-function-update-decision.svg",
+          "bytes": 1576,
+          "sha": "c7ef0ba97ab41a3cccc26043ab7562fc7148a10e",
+          "articleBlob": "61e1421c16e2b4f3b0e10452c2f6ad2060c115d0",
+          "priorV3": [
+            {
+              "path": "cards/070.svg",
+              "sha": "3983cb80d2717de8291178c5b8b3b5044d2d8d50"
+            }
+          ],
+          "latest": [
+            {
+              "path": "F070-v4.svg",
+              "sha": "dc1244b790af964802a280fffea0aaa2a38e9083"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "v4_drafted_hold_mobile_rust",
+          "comparison": "부분 재제작 · 원본 800×767의 성공 판단 ↓ 등 화살표가 다음 행동을 명확히 말하지 않음. v3 대비 v4에서 새 약화·진행성 감각 이상 의뢰 및 기능 과제 복원. 인체·손·좌우·관절·해부 묘사 없는 자체 조판. 원문 경고·재평가표와 대조. SVG 260/280/328/358px에서 잘림 미관찰. 명목 본문 16px, 260px 폭에서 약 14.86px. HTML 본문·설명 16px 설계, 실제 모바일 실측 전.",
+          "originalCaption": "유지 조건·추가 평가·의뢰를 함께 판단한다.",
+          "originalAlt": "외측 팔꿈치 기능 판단 분기",
+          "v3Caption": "같은 자세에서 힘과 통증을 각각 기록합니다.",
+          "v3Alt": "팔꿈치 통증과 악력 · 손가락을 펴기 어려우면 · 위치와 부하 · 기능 비교"
+        },
+        {
+          "tag": "F072",
+          "articleId": "2026-10-11-elbow-function-update",
+          "figure": 4,
+          "original": "assets/briefs/2026-10-11-elbow-function-update-rehab.webp",
+          "bytes": 72008,
+          "sha": "20dbc21ac9baf1a6573c518cf699bd5e5092eebe",
+          "articleBlob": "61e1421c16e2b4f3b0e10452c2f6ad2060c115d0",
+          "priorV3": [
+            {
+              "path": "original/assets/briefs/2026-10-11-elbow-function-update-rehab.webp",
+              "sha": "20dbc21ac9baf1a6573c518cf699bd5e5092eebe"
+            }
+          ],
+          "latest": [
+            {
+              "path": "original/assets/briefs/2026-10-11-elbow-function-update-rehab.webp",
+              "sha": "20dbc21ac9baf1a6573c518cf699bd5e5092eebe"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "hold_sequence_load_contact",
+          "comparison": "교체 권고 · 운동별 분할 재제작. 1000×500 v3 원본과 동일 SHA. ① 앉은 사람의 오른쪽 전완 받침과 덤벨, 화살표는 보이나 엄지와 회전면, 시작·끝 범위 불명. ② 선 두 사람. 오른팔 수건과 손잡이, 화면 우측 고정 밴드는 보이지만 한 장으로 회전과 힘 방향을 검증할 수 없음. ③ 두 사람과 양손잡이, 뒤쪽 인물의 손과 먼쪽 팔 연결이 겹쳐 소유·접촉·지지를 구별하기 어려움. 세 컷은 서로 다른 운동이며 한 동작의 전후가 아님. 발·발가락·무릎 방향과 모든 손가락, 검사측 표식 불충분. 연구 용량·실제 시범으로 간주하지 않음.",
+          "originalCaption": "개인 반응에 맞춘 운동 예시이며 RCT 원문 프로토콜 재현은 아니다.",
+          "originalAlt": "손목과 어깨·견갑부 운동 예시",
+          "v3Caption": "손목 폄, 어깨 외회전과 당기기는 각각의 운동 예입니다. 허용 범위와 다음 날 증상에 맞춰 부하를 정합니다.",
+          "v3Alt": "손목과 어깨의 운동 부하 — 손목 폄, 어깨 외회전과 당기기는 각각의 운동 예입니다. 허용 범위와 다음 날 증상에 맞춰 부하를 정합니다."
+        }
+      ],
+      "liveVerification": "Pages 52116166141 success. HTTPS articles.json, clinical, pocket, catalog, sw.js 화면 텍스트 길이·31배 누적값 일치. 32편 90 src 순서 체크값 565777267 일치, 확대 링크 90 일치. 지연 로드 캡션 위치 이동 후 82장 및 나머지 8장 원문 별도 열어 확인: 90/90 complete, 자연 폭 및 표시 폭 양수. 10/11 4장 646px 폭·캡션 확인. 자료실 PDF 10개 링크 확인. HTTPS PDF 바이너리 및 오프라인, 모바일 실측 미확인. 원고·책 변동 없음.",
+      "manifest": "editorial/review-20270101/manifest.json",
+      "auditIndex": "editorial/review-20270101/audit.json",
+      "rust": "not_run_no_cargo",
+      "trackedOtherHolds": [
+        [
+          "F003",
+          "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조"
+        ],
+        [
+          "F004",
+          "경추 후방 구조와 분절을 해부 자료로 확인"
+        ],
+        [
+          "F013",
+          "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요"
+        ],
+        [
+          "F035",
+          "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증"
+        ],
+        [
+          "F038",
+          "일반 위치와 이식건 구분 · 재건 방식별 도해 검증"
+        ],
+        [
+          "F054",
+          "실제 촬영 자세와 영상의 비식별·이용 권리 확인"
+        ],
+        [
+          "F075",
+          "hold_reference_demonstration"
+        ],
+        [
+          "F079",
+          "hold_anatomy_reference"
+        ],
+        [
+          "F081",
+          "hold_sidedness_contact_sequence"
+        ],
+        [
+          "F095",
+          "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요"
+        ],
+        [
+          "F115",
+          "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증"
+        ],
+        [
+          "F073",
+          "hold_anatomy_reference"
+        ],
+        [
+          "F074",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F076",
+          "hold_anatomy_orientation_and_caption"
+        ],
+        [
+          "F078",
+          "hold_real_demonstration"
+        ],
+        [
+          "F077",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F082",
+          "hold_anatomy_scope"
+        ],
+        [
+          "F084",
+          "hold_sidedness_contact_sequence"
+        ],
+        [
+          "F083",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F080",
+          "v4_drafted_hold_mobile_rust"
         ]
       ],
       "approvalRequests": [],

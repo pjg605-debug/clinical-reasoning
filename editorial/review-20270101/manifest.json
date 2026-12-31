@@ -1,0 +1,93 @@
+{
+  "version": "v4",
+  "dateKST": "2027-01-01",
+  "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+  "sourceDraft": "51d01b81ce853c39eb74a95fd80f787f310b370a",
+  "stage": "self_review_only",
+  "releaseApproved": false,
+  "records": [
+    {
+      "tag": "F070",
+      "version": "v4",
+      "articleId": "2026-10-11-elbow-function-update",
+      "figure": 3,
+      "articleBlob": "61e1421c16e2b4f3b0e10452c2f6ad2060c115d0",
+      "original": "assets/briefs/2026-10-11-elbow-function-update-decision.svg",
+      "originalSHA": "c7ef0ba97ab41a3cccc26043ab7562fc7148a10e",
+      "bytes": 1576,
+      "sourceStatus": "live_https_blob_match",
+      "prior": {
+        "version": "v3",
+        "manifest": "editorial/review-v3/manifest.json",
+        "files": [
+          {
+            "path": "cards/070.svg",
+            "sha": "3983cb80d2717de8291178c5b8b3b5044d2d8d50"
+          }
+        ],
+        "caption": "같은 자세에서 힘과 통증을 각각 기록합니다.",
+        "alt": "팔꿈치 통증과 악력 · 손가락을 펴기 어려우면 · 위치와 부하 · 기능 비교"
+      },
+      "grade": "B",
+      "action": "조기 의뢰와 안정 시 재진·부하 조절 분리, 문자판 캡션 확대",
+      "title": "팔꿈치 통증이 줄어도",
+      "reason": "원본의 의미가 모호한 화살표와 축소 글씨, v3에서 빠진 신규 폄 약화·감각 이상 의뢰, 유지·재검 시점을 본문 7절과 대조해 보완.",
+      "proof": "인체·손·좌우·관절·해부 묘사 없는 자체 조판. 원문 경고·재평가표와 대조. SVG 260/280/328/358px에서 잘림 미관찰. 명목 본문 16px, 260px 폭에서 약 14.86px. HTML 본문·설명 16px 설계, 실제 모바일 실측 전.",
+      "medium": "문자 도표",
+      "files": [
+        {
+          "path": "F070-v4.svg",
+          "sha": "dc1244b790af964802a280fffea0aaa2a38e9083"
+        }
+      ],
+      "alt": "팔꿈치 통증이 줄어도 폄 약화와 감각 이상을 먼저 확인하고, 악력과 작업 시간으로 재활 계획을 재평가하는 분기표",
+      "caption": "손가락이나 엄지를 펴는 힘이 새로 약해지거나 더 떨어지면 신경 평가와 의뢰를 앞당깁니다. PRTEE는 환자가 평가하는 팔꿈치 통증·기능 설문입니다.",
+      "limit": "재진 시점은 원고 운영안. 58명 RCT는 진단·의뢰 규칙의 근거가 아니며 원문 운동량을 재현하지 않음.",
+      "originalAlt": "외측 팔꿈치 기능 판단 분기",
+      "originalCaption": "유지 조건·추가 평가·의뢰를 함께 판단한다.",
+      "changeNearby": null,
+      "references": [
+        "https://doi.org/10.1016/j.apmr.2026.05.006",
+        "https://pubmed.ncbi.nlm.nih.gov/42177007/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11998973/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3919107/"
+      ],
+      "check": "hold",
+      "blockReason": "실제 360/390 본문·캡션·리플로 미실측, Rust 미실행. 기존 CSS 650px 이하 캡션 12.5px. 별도 승인 전 공개 금지.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "published": false,
+      "relatedArticle": "2026-10-11-elbow-function-update",
+      "chart": [
+        "팔꿈치 통증이 줄어도",
+        "악력과 작업 시간을 확인합니다.",
+        "!손가락·엄지 폄이 약해졌다면",
+        "통증 때문에 멈추는지, 힘을 줘도 펴지지 않는지 구분합니다. 새로 생기거나 심해지는 폄 약화, 진행하는 감각 이상이 있으면 신경 평가와 의뢰를 앞당깁니다.",
+        "통증이 어디서 재현되나요?",
+        "팔꿈치 바깥 뼈 주변과 그보다 손 쪽의 깊은 아래팔을 구분합니다. 쥐기와 돌리기를 따로 살핍니다. 한 검사로 확진하지 않습니다.",
+        "재진 때는 같은 조건으로",
+        "1–2주 뒤 같은 자세와 손잡이로 통증 없는 악력을 비교합니다. 드라이버 작업과 다음 날 반응도 기록합니다. 4주 뒤에는 PRTEE와 작업 지속 시간을 비교합니다.",
+        "계획을 유지할 때와 바꿀 때",
+        "신경 기능이 보존되고 악력과 작업 능력이 좋아지면 재활을 이어갑니다. 부하를 조절해도 4–6주간 정체되면 힘줄·신경·목과 치료 목표를 다시 살핍니다."
+      ],
+      "qa": {
+        "body": "n/a",
+        "joints": "n/a",
+        "sides": "n/a",
+        "contact": "n/a",
+        "anatomy": "n/a",
+        "purpose": "pass",
+        "labels": "pass",
+        "mobile": "hold",
+        "source": "pass",
+        "safety": "pass"
+      },
+      "qaScope": "인물과 구조를 그리지 않은 문구·판단 도표입니다.",
+      "shaScope": "기사·번호·원본·후보 전체와 설명을 하나의 단위로 재확인",
+      "reflowAlternative": {
+        "path": "F070-v4.html",
+        "sha": "ba1627cd64b43382ee235b504b24944b1e42d6e3"
+      }
+    }
+  ]
+}
