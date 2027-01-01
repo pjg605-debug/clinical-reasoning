@@ -1,0 +1,95 @@
+{
+  "version": "v4",
+  "dateKST": "2027-01-02",
+  "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+  "sourceDraft": "4deaed62540b9ee32903dcca96dd0e4d78c2046c",
+  "stage": "self_review_only",
+  "releaseApproved": false,
+  "records": [
+    {
+      "tag": "F067",
+      "version": "v4",
+      "articleId": "2026-10-10-cuff-imaging-weight",
+      "figure": 3,
+      "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+      "original": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+      "originalSHA": "da6f91ba2f7372f38725c27bb9f4fb3aa1fc3403",
+      "bytes": 1626,
+      "sourceStatus": "main_tree_and_live_display_checked_not_https_byte_comparison",
+      "prior": {
+        "version": "v3",
+        "manifest": "editorial/review-v3/manifest.json",
+        "files": [
+          {
+            "path": "cards/067.svg",
+            "sha": "40b84ddae3516838a5e90c88f7418ddbebcff45b"
+          }
+        ],
+        "caption": "영상에 보이는 변화와 증상 발생 시점을 비교합니다.",
+        "alt": "회전근개 영상과 실제 힘 · 외상 후 갑작스러운 약화 · 능동·수동 비교 · 소견이 맞지 않으면"
+      },
+      "grade": "B",
+      "action": "경고·운동 유지 조건·재진 항목 부분 재제작",
+      "title": "어깨 MRI와 실제 기능",
+      "reason": "원본은 작은 글자와 방향 기호로 판단을 요약했고, v3에서는 발열·열감과 운동 유지, 같은 물건 들기 재진 과제가 빠졌다. 원고 3·7절을 기준으로 분리했다.",
+      "proof": "인체·동작·해부 없는 직접 조판. 한글 SVG 260/280/328/358px 렌더에서 잘림과 겹침 미관찰. 본문 16px, 260px 폭 환산 14.86px. HTML 본문과 캡션은 16px 설계. 실제 배치 실측은 별개.",
+      "medium": "문자 도표",
+      "files": [
+        {
+          "path": "F067-v4.svg",
+          "sha": "a88b65b4875682609fc581339676781c8c3e52a6"
+        }
+      ],
+      "alt": "어깨 MRI와 기능 비교: 감염 의심·신경 기능 악화와 외상 후 큰 약화를 먼저 확인한 뒤 능동·수동 움직임, 운동 유지 조건과 재진 과제를 구분한다.",
+      "caption": "외상 직후의 약화와 위험 신호를 먼저 확인하고, 재진 시 같은 과제로 기능을 비교합니다.",
+      "limit": "유병률로 개인의 통증 원인·수술 적응증을 정하지 않는다. 의뢰 문구는 원고의 임상 해석이며 유병률 연구의 결론이 아니다.",
+      "originalAlt": "회전근개 영상 재평가 판단 분기",
+      "originalCaption": "유지 조건·추가 평가·의뢰를 함께 판단한다.",
+      "changeNearby": null,
+      "references": [
+        "https://doi.org/10.3389/fphys.2026.1876217",
+        "https://pubmed.ncbi.nlm.nih.gov/42755726/",
+        "https://pubmed.ncbi.nlm.nih.gov/41308021/",
+        "https://bess.ac.uk/wp-content/uploads/2026/03/Subacromial-Shoulder-Pain-2025.pdf"
+      ],
+      "check": "hold",
+      "blockReason": "360/390px 실제 원고 삽입 실측·임상 문구 최종 대조 및 Rust 개별 검사 미완료. 승인 요청 불가.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "published": false,
+      "relatedArticle": "2026-10-10-cuff-imaging-weight",
+      "chart": [
+        "어깨 MRI와 실제 기능",
+        "파열 소견만으로 통증 원인을 확정하지 않습니다.",
+        "!먼저, 긴급 평가가 필요한가요?",
+        "발열과 열감 등 감염이 의심되거나 신경 기능이 빠르게 나빠지면 즉시 평가를 의뢰합니다.",
+        "!다친 뒤 갑자기 힘이 빠졌나요?",
+        "팔을 들지 못하거나 힘이 크게 줄었다면 재진까지 기다리지 말고 신속히 전문 평가를 의뢰합니다.",
+        "혼자 들 때와 도움받을 때 비교",
+        "양쪽 팔의 움직임을 비교합니다. 통증 때문에 멈추는지, 힘이 떨어졌는지 구분합니다.",
+        "운동을 이어갈 조건",
+        "새 외상과 위험 신호가 없고 기능이 좋아지면 기존 운동을 이어갑니다.",
+        "재진 때 같은 과제로 확인",
+        "같은 물건 들기와 바깥 돌림 힘을 다시 봅니다. 호전이 없으면 목과 신경 기능을 살피고 영상과 증상이 맞는지 재검토합니다."
+      ],
+      "qa": {
+        "body": "n/a",
+        "joints": "n/a",
+        "sides": "n/a",
+        "contact": "n/a",
+        "anatomy": "n/a",
+        "purpose": "pass",
+        "labels": "pass",
+        "mobile": "hold",
+        "source": "pass",
+        "safety": "hold"
+      },
+      "qaScope": "인물과 구조를 그리지 않은 문구·판단 도표입니다.",
+      "shaScope": "기사·번호·원본·후보 전체와 설명을 하나의 단위로 재확인",
+      "reflowAlternative": {
+        "path": "F067-v4.html",
+        "sha": "6e5190905ae0e5c171a4d00a45ef810bb6c2c08e"
+      }
+    }
+  ]
+}

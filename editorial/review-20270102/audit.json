@@ -1,0 +1,972 @@
+{
+  "date": "2027-01-02",
+  "event": "manual-v3-v4-figure-review",
+  "articleContext": "2026-10-10-cuff-imaging-weight",
+  "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+  "sourceDraft": "4deaed62540b9ee32903dcca96dd0e4d78c2046c",
+  "inventory": {
+    "articles": 32,
+    "files": 119,
+    "queue": 91,
+    "placements": 90,
+    "inserted": 90,
+    "diff": [
+      {
+        "id": "2026-09-20-knee-oa-posterior-pain",
+        "articleSHA": "09c1535daf3a43c9e09b1aa0e98d72f3a33e6c81",
+        "queue": 2,
+        "inserted": 1,
+        "src": [
+          "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp"
+        ]
+      }
+    ],
+    "issues": [],
+    "duplicates": 11,
+    "rev": {
+      "pending_user_review": 109,
+      "approved_live_unchanged": 8,
+      "replaced_and_archived": 1,
+      "approved_and_live_verified": 1
+    },
+    "done": 9,
+    "metaMismatch": 0,
+    "unseen": 0,
+    "books": [
+      {
+        "area": "전편",
+        "n": 32,
+        "ok": true
+      },
+      {
+        "area": "목",
+        "n": 2,
+        "ok": true
+      },
+      {
+        "area": "어깨",
+        "n": 3,
+        "ok": true
+      },
+      {
+        "area": "팔꿈치",
+        "n": 2,
+        "ok": true
+      },
+      {
+        "area": "손·손목",
+        "n": 3,
+        "ok": true
+      },
+      {
+        "area": "허리·골반",
+        "n": 4,
+        "ok": true
+      },
+      {
+        "area": "고관절",
+        "n": 4,
+        "ok": true
+      },
+      {
+        "area": "무릎",
+        "n": 7,
+        "ok": true
+      },
+      {
+        "area": "발목·발",
+        "n": 5,
+        "ok": true
+      },
+      {
+        "area": "턱관절",
+        "n": 2,
+        "ok": true
+      }
+    ],
+    "summaries": 32,
+    "tests": 24,
+    "edges": 41,
+    "covered": 32,
+    "holds": 27,
+    "v3PendingReconciled": 109,
+    "damaged": [
+      "F103",
+      "F107",
+      "F111",
+      "F113"
+    ],
+    "newCandidates": 1
+  },
+  "figures": [
+    {
+      "tag": "F066",
+      "articleId": "2026-10-10-cuff-imaging-weight",
+      "figure": 1,
+      "original": "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+      "bytes": 164174,
+      "sha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+      "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+      "priorV3": [
+        {
+          "path": "plates/cuff.webp",
+          "sha": "087487987de60d5afd13f14e61bc74fffb530966"
+        }
+      ],
+      "latest": [
+        {
+          "path": "plates/cuff.webp",
+          "sha": "087487987de60d5afd13f14e61bc74fffb530966"
+        }
+      ],
+      "srcHrefVerified": true,
+      "result": "hold_anatomy_orientation_and_scope",
+      "comparison": "교체 권고 · 검증 가능한 3D 자료 필요. 원본 1000×667 오른쪽 어깨 후외측·전면과 관절 단면. 단면에 ‘시상단면’이라고 적혀 있으나 관절와와 상완골두가 좌우로 마주 보는 절단면의 방향·축 표식이 없어 명칭 재검 필요. 극상·극하근건 부착부 경계와 견갑상·액와신경의 깊이, 혈관과의 선후를 이 그림으로 검증할 수 없음. v3 621×614는 뒤쪽 견갑극 아래에서 상완골로 향하는 극하근만 남아 단순해졌지만 본문의 장두건·관절낭·견봉하 공간 비교를 대체하지 못함. 전신·손발·검사 동작·접촉은 국소도라 해당 없음. 단면 방향과 각 표지 끝을 해부 자료와 재대조하고 주석을 분리할 것. 압통점은 통증 단서이지 안전한 자침 경로가 아니다.",
+      "originalCaption": "AI 생성 위치 이해용 3D 모델. 자침 경로 안내용이 아니다.",
+      "originalAlt": "회전근개 영상 재평가 3D 구조 지도",
+      "v3Caption": "뒤에서 본 견갑극 아래의 극하근과 상완골로 이어지는 힘줄입니다. 힘과 통증을 구분해 기록합니다.",
+      "v3Alt": "뒤쪽 회전근개를 볼 때 — 뒤에서 본 견갑극 아래의 극하근과 상완골로 이어지는 힘줄입니다. 힘과 통증을 구분해 기록합니다."
+    },
+    {
+      "tag": "F068",
+      "articleId": "2026-10-10-cuff-imaging-weight",
+      "figure": 2,
+      "original": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+      "bytes": 123256,
+      "sha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+      "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+      "priorV3": [
+        {
+          "path": "plates/er.webp",
+          "sha": "61a2597fa41b066cf0fa79448b0163cda82e2c9b"
+        }
+      ],
+      "latest": [
+        {
+          "path": "plates/er.webp",
+          "sha": "61a2597fa41b066cf0fa79448b0163cda82e2c9b"
+        }
+      ],
+      "srcHrefVerified": true,
+      "result": "hold_reference_demonstration",
+      "comparison": "교체 권고 · 검증된 수기 자료 필요. 원본 1200×800 각 컷 2명, 머리·몸통 구분. ① 서 있는 환자 오른쪽으로 보이는 어깨부터 손끝까지 거상, 반대 팔 가림. 검사자 양팔은 아래로 향하고 접촉 없음. ② 누운 환자 왼쪽 어깨→굽힌 팔꿈치→손목, 검사자는 어깨와 손목을 잡으나 손가락이 겹쳐 엄지·손바닥과 회전면 불명. ③ 앉은 환자 왼쪽 주먹, 팔꿈치·손목에 검사자 손이 겹치고 안쪽 화살표가 저항과 동작을 구별하지 않음. 서로 다른 검사이며 증상측·의도적 반대측 명시 없음. v3 1312×1199 두 컷 각 1명, 앉은 자세와 양팔·무릎, 환자 오른쪽 손목 띠와 몸통 옆 수건, 왼손은 왼쪽 넓적다리에 유지. 오른쪽 주먹이 앞에서 바깥으로 이동하나 중간 컷·검사자·고정·저항 부재. 원본과 후보 모두 하체 일부와 발·발가락·접지 및 모든 손가락 연결과 수를 확정할 수 없어 전체 시범 불가. AI 예시이며 실제 환자 사진으로 사용하지 않음.",
+      "originalCaption": "익숙한 증상과 같은 기능 과제를 비교한다. 단일 검사로 확진하지 않는다.",
+      "originalAlt": "회전근개 영상 재평가 재평가 자세",
+      "v3Caption": "환자 오른팔의 청록 띠를 따라갑니다. 팔꿈치는 몸통 가까이 두고 아래팔을 앞으로 향한 뒤 바깥으로 돌립니다.",
+      "v3Alt": "외회전에서 통증과 힘 구분 — 환자 오른팔의 청록 띠를 따라갑니다. 팔꿈치는 몸통 가까이 두고 아래팔을 앞으로 향한 뒤 바깥으로 돌립니다."
+    },
+    {
+      "tag": "F067",
+      "articleId": "2026-10-10-cuff-imaging-weight",
+      "figure": 3,
+      "original": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+      "bytes": 1626,
+      "sha": "da6f91ba2f7372f38725c27bb9f4fb3aa1fc3403",
+      "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+      "priorV3": [
+        {
+          "path": "cards/067.svg",
+          "sha": "40b84ddae3516838a5e90c88f7418ddbebcff45b"
+        }
+      ],
+      "latest": [
+        {
+          "path": "F067-v4.svg",
+          "sha": "a88b65b4875682609fc581339676781c8c3e52a6"
+        }
+      ],
+      "srcHrefVerified": true,
+      "result": "v4_drafted_hold_mobile_rust",
+      "comparison": "원본은 작은 글자와 방향 기호로 판단을 요약했고, v3에서는 발열·열감과 운동 유지, 같은 물건 들기 재진 과제가 빠졌다. 원고 3·7절을 기준으로 분리했다. 인체·동작·해부 없는 직접 조판. 한글 SVG 260/280/328/358px 렌더에서 잘림과 겹침 미관찰. 본문 16px, 260px 폭 환산 14.86px. HTML 본문과 캡션은 16px 설계. 실제 배치 실측은 별개. 360/390px 실제 원고 삽입 실측·임상 문구 최종 대조 및 Rust 개별 검사 미완료. 승인 요청 불가.",
+      "originalCaption": "유지 조건·추가 평가·의뢰를 함께 판단한다.",
+      "originalAlt": "회전근개 영상 재평가 판단 분기",
+      "v3Caption": "영상에 보이는 변화와 증상 발생 시점을 비교합니다.",
+      "v3Alt": "회전근개 영상과 실제 힘 · 외상 후 갑작스러운 약화 · 능동·수동 비교 · 소견이 맞지 않으면"
+    }
+  ],
+  "liveVerification": "Pages 52116166141 success. 공개 articles.json, clinical, pocket, catalog, sw.js 표시 문자열 길이와 31배 누적값 일치. 32편 90개 src 순서 체크값 565777267 일치. 86개 초기 확인 후 9/20–22의 4개 재확인. 90개 모두 확대 href 일치, 로드 완료와 자연 폭·표시 폭 양수. 회전근개 3장 646px 폭·캡션 대조. 전체 원본의 HTTPS 바이트 대조 아님. 자료실 10종 링크 확인, 각 PDF 내부와 HTTPS 바이너리·오프라인·모바일 실측 미확인. 전일 대비 원고·책 변동 없음.",
+  "manifest": "editorial/review-20270102/manifest.json",
+  "auditIndex": "editorial/review-20270102/audit.json",
+  "rust": "not_run_no_cargo",
+  "trackedOtherHolds": [
+    [
+      "F003",
+      "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조"
+    ],
+    [
+      "F004",
+      "경추 후방 구조와 분절을 해부 자료로 확인"
+    ],
+    [
+      "F013",
+      "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요"
+    ],
+    [
+      "F035",
+      "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증"
+    ],
+    [
+      "F038",
+      "일반 위치와 이식건 구분 · 재건 방식별 도해 검증"
+    ],
+    [
+      "F054",
+      "실제 촬영 자세와 영상의 비식별·이용 권리 확인"
+    ],
+    [
+      "F075",
+      "hold_reference_demonstration"
+    ],
+    [
+      "F079",
+      "hold_anatomy_reference"
+    ],
+    [
+      "F081",
+      "hold_sidedness_contact_sequence"
+    ],
+    [
+      "F095",
+      "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요"
+    ],
+    [
+      "F115",
+      "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증"
+    ],
+    [
+      "F073",
+      "hold_anatomy_reference"
+    ],
+    [
+      "F074",
+      "v4_drafted_hold_mobile_rust"
+    ],
+    [
+      "F076",
+      "hold_anatomy_orientation_and_caption"
+    ],
+    [
+      "F078",
+      "hold_real_demonstration"
+    ],
+    [
+      "F077",
+      "v4_drafted_hold_mobile_rust"
+    ],
+    [
+      "F082",
+      "hold_anatomy_scope"
+    ],
+    [
+      "F084",
+      "hold_sidedness_contact_sequence"
+    ],
+    [
+      "F083",
+      "v4_drafted_hold_mobile_rust"
+    ],
+    [
+      "F080",
+      "v4_drafted_hold_mobile_rust"
+    ],
+    [
+      "F069",
+      "hold_anatomy_leaders"
+    ],
+    [
+      "F071",
+      "hold_contact_and_clinical_demo"
+    ],
+    [
+      "F070",
+      "v4_drafted_hold_mobile_rust"
+    ],
+    [
+      "F072",
+      "hold_sequence_load_contact"
+    ]
+  ],
+  "approvalRequests": [],
+  "userDecision": null,
+  "mainModified": false,
+  "articles": [
+    {
+      "id": "2026-10-18-bfr-rehab",
+      "articleSHA": "80a0ac1c004b84a411b24127142bf03d6dc6ca3c",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-18-bfr-rehab-procedure-approved.webp",
+        "assets/briefs/2026-10-18-bfr-rehab-exam.webp",
+        "assets/briefs/2026-10-18-bfr-rehab-pathway.svg"
+      ]
+    },
+    {
+      "id": "2026-10-17-carpal-tunnel-cpg",
+      "articleSHA": "7358f8afe25c9726981d57efac9ec9948f91f77f",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-17-carpal-tunnel-cpg-anatomy.webp",
+        "assets/briefs/2026-10-17-carpal-tunnel-cpg-exam.webp",
+        "assets/briefs/2026-10-17-carpal-tunnel-cpg-pathway.webp"
+      ]
+    },
+    {
+      "id": "2026-10-16-ottawa-ankle-rules",
+      "articleSHA": "a4e67eb1b6ff02128b282eca530d7c1345518e40",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-16-ottawa-ankle-anatomy.webp",
+        "assets/briefs/2026-10-16-ottawa-ankle-exam.webp",
+        "assets/briefs/2026-10-16-ottawa-ankle-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-15-slr-radicular-pain",
+      "articleSHA": "2c78b4625fbdf64da5bf0625d516be18f8143c85",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-15-slr-radicular-anatomy.webp",
+        "assets/briefs/2026-10-15-slr-radicular-exam.webp",
+        "assets/briefs/2026-10-15-slr-radicular-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-14-cervical-radiculopathy-tests",
+      "articleSHA": "b89ae3425d11672db700f480ecc534958df6292f",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-14-cervical-radiculopathy-anatomy.webp",
+        "assets/briefs/2026-10-14-cervical-radiculopathy-exam.webp",
+        "assets/briefs/2026-10-14-cervical-radiculopathy-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-13-hip-osteonecrosis-mri",
+      "articleSHA": "698b791930d5d2a4e34dcfdafbc6cef9d673d6ac",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+        "assets/briefs/2026-10-13-hip-osteonecrosis-exam.webp",
+        "assets/briefs/2026-10-13-hip-osteonecrosis-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-12-meniscus-exam-mri",
+      "articleSHA": "2c2f09049dd424b75776d449975317e9a5848d03",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-12-meniscus-exam-mri-anatomy.webp",
+        "assets/briefs/2026-10-12-meniscus-exam-mri-exam.webp",
+        "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-11-elbow-function-update",
+      "articleSHA": "61e1421c16e2b4f3b0e10452c2f6ad2060c115d0",
+      "queue": 4,
+      "inserted": 4,
+      "src": [
+        "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp",
+        "assets/briefs/2026-10-11-elbow-function-update-exam.webp",
+        "assets/briefs/2026-10-11-elbow-function-update-decision.svg",
+        "assets/briefs/2026-10-11-elbow-function-update-rehab.webp"
+      ]
+    },
+    {
+      "id": "2026-10-10-cuff-imaging-weight",
+      "articleSHA": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+        "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+        "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-09-acute-lbp-imaging",
+      "articleSHA": "73ce4f78080d5f2da27bcbe94414e64f51577e95",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp",
+        "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp",
+        "assets/briefs/2026-10-09-acute-lbp-imaging-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-08-tmd-chewing",
+      "articleSHA": "171c2d00758a0cfa99e6f658d441893c123d3ae6",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp",
+        "assets/briefs/2026-10-08-tmd-chewing-exam.webp",
+        "assets/briefs/2026-10-08-tmd-chewing-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-07-plantar-load-update",
+      "articleSHA": "e26bb53c90b0455dd94fef24105eb53dc966314d",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp",
+        "assets/briefs/2026-10-07-plantar-load-update-exam.webp",
+        "assets/briefs/2026-10-07-plantar-load-update-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-04-hip-activity",
+      "articleSHA": "be94d5b7cad7766b1357f6009013d37da6672af3",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-04-hip-activity-anatomy.webp",
+        "assets/briefs/2026-10-04-hip-activity-exam.webp",
+        "assets/briefs/2026-10-04-hip-activity-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-03-radial-wrist",
+      "articleSHA": "9f223f581fb62e7a11dee932f3dc0e4ded5cbb52",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-03-radial-wrist-anatomy.webp",
+        "assets/briefs/2026-10-03-radial-wrist-exam.webp",
+        "assets/briefs/2026-10-03-radial-wrist-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-02-acl-return-control",
+      "articleSHA": "da26c3aedbb83f9ad8dd91939f3d1bcc3bba13bc",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-02-acl-return-control-anatomy.webp",
+        "assets/briefs/2026-10-02-acl-return-control-exam.webp",
+        "assets/briefs/2026-10-02-acl-return-control-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-01-meniscus-root-rehab",
+      "articleSHA": "54e709cf6fec3bd7c4c3aa9af3e82165c2cfb4d8",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+        "assets/briefs/2026-10-01-meniscus-root-rehab-exam.webp",
+        "assets/briefs/2026-10-01-meniscus-root-rehab-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-09-30-lbp-reweight",
+      "articleSHA": "f4422b674018bfd517db8d37e55cee3d30102a75",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+        "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+        "assets/briefs/2026-09-30-lbp-reweight-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-09-27-hamstring-sitting",
+      "articleSHA": "6ee03a488b1423d587b0d0eb555ca1afe23c904d",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-09-27-hamstring-sitting-anatomy.webp",
+        "assets/briefs/2026-09-27-hamstring-sitting-exam.webp",
+        "assets/briefs/2026-09-27-hamstring-sitting-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-09-26-carpal-tinel",
+      "articleSHA": "7d9a26cff66f310841ff3c142e5c4f34a5f9d7dd",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp",
+        "assets/briefs/2026-09-26-carpal-tinel-exam.webp",
+        "assets/briefs/2026-09-26-carpal-tinel-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-09-25-shoulder-passive-rom",
+      "articleSHA": "151148e2962fa999a8da2199906ef86798be8e7f",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+        "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+        "assets/briefs/2026-09-25-shoulder-passive-rom-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-06-patellar-load",
+      "articleSHA": "5d6bcd7eee5e4492b2edb2c1fc4c2cef1f2cdac1",
+      "queue": 5,
+      "inserted": 5,
+      "src": [
+        "assets/briefs/2026-10-06-patellar-load-anatomy.webp",
+        "assets/briefs/2026-10-06-patellar-load-exam.webp",
+        "assets/briefs/2026-10-06-patellar-load-decision.svg",
+        "assets/briefs/2026-10-06-patellar-load-imaging-orientation.webp",
+        "assets/briefs/2026-10-06-patellar-load-progression.svg"
+      ]
+    },
+    {
+      "id": "2026-09-29-pfp-stair-pain",
+      "articleSHA": "41ed33cb2b9d491121dcd55a52a8f6817d50ab93",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+        "assets/briefs/2026-09-29-pfp-stair-pain-exam.webp",
+        "assets/briefs/2026-09-29-pfp-stair-pain-decision.svg"
+      ]
+    },
+    {
+      "id": "2026-10-05-ankle-giving-way",
+      "articleSHA": "648646360497acce438ed7d3b2025c3ac3da3f69",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-10-05-ankle-virtual-anatomy.webp",
+        "assets/briefs/2026-10-05-ankle-giving-way-exam.webp",
+        "assets/briefs/2026-10-05-cai-reassessment.svg"
+      ]
+    },
+    {
+      "id": "2026-09-28-achilles-function",
+      "articleSHA": "ab25a5414031ec08b8f85219507497fc536ab49b",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-28-achilles-function-virtual-anatomy.webp",
+        "assets/briefs/2026-09-28-achilles-reassessment.svg"
+      ]
+    },
+    {
+      "id": "2026-09-24-tmd-myalgia-opening",
+      "articleSHA": "d2f4366105a26f4039ef273d7bf67e2e1e5a406a",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+        "assets/briefs/2026-09-24-tmd-exam-sequence.svg"
+      ]
+    },
+    {
+      "id": "2026-09-23-gtps-lateral-hip",
+      "articleSHA": "da9fd07d2a5629eccdb881cef12a1ab539e007e2",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+        "assets/briefs/2026-09-23-gtps-exam-sequence.svg"
+      ]
+    },
+    {
+      "id": "2026-09-22-walking-leg-pain-stenosis",
+      "articleSHA": "90172a9b51f54b57e995acb2881c55601d173d47",
+      "queue": 3,
+      "inserted": 3,
+      "src": [
+        "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+        "assets/briefs/2026-09-22-lss-walk-test.svg",
+        "assets/briefs/2026-09-22-lss-outcomes.svg"
+      ]
+    },
+    {
+      "id": "2026-09-21-acute-neck-arm-tingling",
+      "articleSHA": "5c4788473c21ba2358ab4c5260f0412d844b0312",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-21-acute-neck-arm-tingling-virtual-anatomy.webp",
+        "assets/briefs/2026-09-21-neck-exam-sequence.svg"
+      ]
+    },
+    {
+      "id": "2026-09-20-knee-oa-posterior-pain",
+      "articleSHA": "09c1535daf3a43c9e09b1aa0e98d72f3a33e6c81",
+      "queue": 2,
+      "inserted": 1,
+      "src": [
+        "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp"
+      ]
+    },
+    {
+      "id": "2026-09-19-lateral-elbow",
+      "articleSHA": "0c81d9b4476c30098cf34821ecf69604f5d60693",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+        "assets/briefs/elbow-exams-v4.jpg"
+      ]
+    },
+    {
+      "id": "2026-09-18-shoulder",
+      "articleSHA": "0c11cf473acd3322b3954cfc4f970eb36b568da6",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+        "assets/briefs/shoulder-exams-v4.jpg"
+      ]
+    },
+    {
+      "id": "2026-09-18-plantar",
+      "articleSHA": "4a75417fc721b7abee1f93d413db07ad54d0bd8a",
+      "queue": 2,
+      "inserted": 2,
+      "src": [
+        "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
+        "assets/briefs/plantar-exams-v4.jpg"
+      ]
+    }
+  ],
+  "books": {
+    "edition": "2026.12.27-2",
+    "proof": "a437b9de23ab3dabc25e4145604c82fc69023ce0.8bbc80423d50afc697c19491acaf34d1ed9e926b",
+    "books": [
+      {
+        "area": "전편",
+        "ids": [
+          "2026-10-18-bfr-rehab",
+          "2026-10-17-carpal-tunnel-cpg",
+          "2026-10-16-ottawa-ankle-rules",
+          "2026-10-15-slr-radicular-pain",
+          "2026-10-14-cervical-radiculopathy-tests",
+          "2026-10-13-hip-osteonecrosis-mri",
+          "2026-10-12-meniscus-exam-mri",
+          "2026-10-11-elbow-function-update",
+          "2026-10-10-cuff-imaging-weight",
+          "2026-10-09-acute-lbp-imaging",
+          "2026-10-08-tmd-chewing",
+          "2026-10-07-plantar-load-update",
+          "2026-10-06-patellar-load",
+          "2026-10-05-ankle-giving-way",
+          "2026-10-04-hip-activity",
+          "2026-10-03-radial-wrist",
+          "2026-10-02-acl-return-control",
+          "2026-10-01-meniscus-root-rehab",
+          "2026-09-30-lbp-reweight",
+          "2026-09-29-pfp-stair-pain",
+          "2026-09-28-achilles-function",
+          "2026-09-27-hamstring-sitting",
+          "2026-09-26-carpal-tinel",
+          "2026-09-25-shoulder-passive-rom",
+          "2026-09-24-tmd-myalgia-opening",
+          "2026-09-23-gtps-lateral-hip",
+          "2026-09-22-walking-leg-pain-stenosis",
+          "2026-09-21-acute-neck-arm-tingling",
+          "2026-09-20-knee-oa-posterior-pain",
+          "2026-09-19-lateral-elbow",
+          "2026-09-18-shoulder",
+          "2026-09-18-plantar"
+        ],
+        "path": "books/all.pdf",
+        "pages": 19,
+        "blob": "acf190584574affd85a2a7f4938b301ecb3e0845",
+        "bytes": 744483
+      },
+      {
+        "area": "목",
+        "ids": [
+          "2026-10-14-cervical-radiculopathy-tests",
+          "2026-09-21-acute-neck-arm-tingling"
+        ],
+        "path": "books/neck.pdf",
+        "pages": 1,
+        "blob": "32e57e10ec8e08fb5cf6cb0f3938ad8c62814b20",
+        "bytes": 220690
+      },
+      {
+        "area": "어깨",
+        "ids": [
+          "2026-10-10-cuff-imaging-weight",
+          "2026-09-25-shoulder-passive-rom",
+          "2026-09-18-shoulder"
+        ],
+        "path": "books/shoulder.pdf",
+        "pages": 2,
+        "blob": "f27645ec05d7f10fa174be9ba69c97cc23f49b10",
+        "bytes": 271354
+      },
+      {
+        "area": "팔꿈치",
+        "ids": [
+          "2026-10-11-elbow-function-update",
+          "2026-09-19-lateral-elbow"
+        ],
+        "path": "books/elbow.pdf",
+        "pages": 1,
+        "blob": "7be66c5e7577a2bc063e6ce1cbbb6ab3a239eb8d",
+        "bytes": 216449
+      },
+      {
+        "area": "손·손목",
+        "ids": [
+          "2026-10-17-carpal-tunnel-cpg",
+          "2026-10-03-radial-wrist",
+          "2026-09-26-carpal-tinel"
+        ],
+        "path": "books/hand.pdf",
+        "pages": 2,
+        "blob": "e8910ed7eb7e807bc63e9d322478b25c7bc62127",
+        "bytes": 281287
+      },
+      {
+        "area": "허리·골반",
+        "ids": [
+          "2026-10-15-slr-radicular-pain",
+          "2026-10-09-acute-lbp-imaging",
+          "2026-09-30-lbp-reweight",
+          "2026-09-22-walking-leg-pain-stenosis"
+        ],
+        "path": "books/back.pdf",
+        "pages": 2,
+        "blob": "d51d0b05d1fb68b381bbc325c8b36f6ed99f557d",
+        "bytes": 287703
+      },
+      {
+        "area": "고관절",
+        "ids": [
+          "2026-10-13-hip-osteonecrosis-mri",
+          "2026-10-04-hip-activity",
+          "2026-09-27-hamstring-sitting",
+          "2026-09-23-gtps-lateral-hip"
+        ],
+        "path": "books/hip.pdf",
+        "pages": 2,
+        "blob": "023119009fd8fcdfedbcae8258e8153fdbb84265",
+        "bytes": 282618
+      },
+      {
+        "area": "무릎",
+        "ids": [
+          "2026-10-18-bfr-rehab",
+          "2026-10-12-meniscus-exam-mri",
+          "2026-10-06-patellar-load",
+          "2026-10-02-acl-return-control",
+          "2026-10-01-meniscus-root-rehab",
+          "2026-09-29-pfp-stair-pain",
+          "2026-09-20-knee-oa-posterior-pain"
+        ],
+        "path": "books/knee.pdf",
+        "pages": 4,
+        "blob": "249329b689d8c18770dafa3e4f53ddaf33bd3530",
+        "bytes": 361492
+      },
+      {
+        "area": "발목·발",
+        "ids": [
+          "2026-10-16-ottawa-ankle-rules",
+          "2026-10-07-plantar-load-update",
+          "2026-10-05-ankle-giving-way",
+          "2026-09-28-achilles-function",
+          "2026-09-18-plantar"
+        ],
+        "path": "books/foot.pdf",
+        "pages": 3,
+        "blob": "c1ea9729ab637d62fff7c55629454d1a0e034f28",
+        "bytes": 330974
+      },
+      {
+        "area": "턱관절",
+        "ids": [
+          "2026-10-08-tmd-chewing",
+          "2026-09-24-tmd-myalgia-opening"
+        ],
+        "path": "books/jaw.pdf",
+        "pages": 1,
+        "blob": "6a789ffa4b66c697a3c66b792241c24750172118",
+        "bytes": 225778
+      }
+    ]
+  },
+  "daily": [
+    [
+      "2026-10-15-slr-radicular-pain",
+      "평소 저리던 곳까지 같은 느낌이 재현되나요? 까치발 힘도 달라졌나요?"
+    ],
+    [
+      "2026-10-16-ottawa-ankle-rules",
+      "다친 직후와 지금 각각 체중을 싣고 네 걸음을 걸을 수 있었나요?"
+    ],
+    [
+      "2026-10-17-carpal-tunnel-cpg",
+      "낮에도 감각이 둔한가요? 엄지를 벌리거나 작은 물건을 집을 때 힘이 빠지나요?"
+    ]
+  ],
+  "duplicates": [
+    [
+      "d93f8c6f18089098602503a4cf3ed9394e695a17",
+      [
+        "assets/briefs/2026-09-18-plantar-virtual-anatomy.webp",
+        "assets/briefs/2026-10-07-plantar-load-update-anatomy.webp"
+      ]
+    ],
+    [
+      "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+      [
+        "assets/briefs/2026-09-18-shoulder-virtual-anatomy.webp",
+        "assets/briefs/2026-09-25-shoulder-passive-rom-anatomy.webp",
+        "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp"
+      ]
+    ],
+    [
+      "e2203ebb2a7a526dfc83b24a4194701cebfe7e5b",
+      [
+        "assets/briefs/2026-09-19-lateral-elbow-virtual-anatomy.webp",
+        "assets/briefs/2026-10-11-elbow-function-update-anatomy.webp"
+      ]
+    ],
+    [
+      "dc9eb0bcc45aa21551bae12103c848a0513346bd",
+      [
+        "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp",
+        "assets/briefs/2026-10-01-meniscus-root-rehab-anatomy.webp",
+        "assets/briefs/2026-10-02-acl-return-control-anatomy.webp"
+      ]
+    ],
+    [
+      "fb508718439455de29673d3d67f683f26c1bd4e1",
+      [
+        "assets/briefs/2026-09-22-walking-leg-pain-stenosis-virtual-anatomy.webp",
+        "assets/briefs/2026-09-30-lbp-reweight-anatomy.webp",
+        "assets/briefs/2026-10-09-acute-lbp-imaging-anatomy.webp"
+      ]
+    ],
+    [
+      "ce582d984b1c3007d1fbffbe13a121bd1addd8a5",
+      [
+        "assets/briefs/2026-09-23-gtps-lateral-hip-virtual-anatomy.webp",
+        "assets/briefs/2026-10-04-hip-activity-anatomy.webp"
+      ]
+    ],
+    [
+      "511b99eb712ddaa465cbbdf2b9b8de2699bbfbe2",
+      [
+        "assets/briefs/2026-09-24-tmd-myalgia-opening-virtual-anatomy.webp",
+        "assets/briefs/2026-10-08-tmd-chewing-anatomy.webp"
+      ]
+    ],
+    [
+      "5856a0f5143c9cd4287bafe16a881cee47804494",
+      [
+        "assets/briefs/2026-09-25-shoulder-passive-rom-exam.webp",
+        "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp"
+      ]
+    ],
+    [
+      "26d4d5763bc23a8afdef89269cd081ddf6afa5c0",
+      [
+        "assets/briefs/2026-09-26-carpal-tinel-anatomy.webp",
+        "assets/briefs/2026-10-03-radial-wrist-anatomy.webp"
+      ]
+    ],
+    [
+      "a2b2368ccf17915e40f788e56930477edbbad258",
+      [
+        "assets/briefs/2026-09-29-pfp-stair-pain-anatomy.webp",
+        "assets/briefs/2026-10-06-patellar-load-anatomy.webp"
+      ]
+    ],
+    [
+      "e743b903baab3c9527a460586d6a72c08eed0397",
+      [
+        "assets/briefs/2026-09-30-lbp-reweight-exam.webp",
+        "assets/briefs/2026-10-09-acute-lbp-imaging-exam.webp"
+      ]
+    ]
+  ],
+  "latestHolds": {
+    "F003": "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조",
+    "F004": "경추 후방 구조와 분절을 해부 자료로 확인",
+    "F013": "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요",
+    "F035": "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증",
+    "F038": "일반 위치와 이식건 구분 · 재건 방식별 도해 검증",
+    "F054": "실제 촬영 자세와 영상의 비식별·이용 권리 확인",
+    "F075": "hold_reference_demonstration",
+    "F079": "hold_anatomy_reference",
+    "F081": "hold_sidedness_contact_sequence",
+    "F095": "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요",
+    "F115": "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증",
+    "F073": "hold_anatomy_reference",
+    "F074": "v4_drafted_hold_mobile_rust",
+    "F076": "hold_anatomy_orientation_and_caption",
+    "F078": "hold_real_demonstration",
+    "F077": "v4_drafted_hold_mobile_rust",
+    "F082": "hold_anatomy_scope",
+    "F084": "hold_sidedness_contact_sequence",
+    "F083": "v4_drafted_hold_mobile_rust",
+    "F080": "v4_drafted_hold_mobile_rust",
+    "F069": "hold_anatomy_leaders",
+    "F071": "hold_contact_and_clinical_demo",
+    "F070": "v4_drafted_hold_mobile_rust",
+    "F072": "hold_sequence_load_contact",
+    "F066": "hold_anatomy_orientation_and_scope",
+    "F068": "hold_reference_demonstration",
+    "F067": "v4_drafted_hold_mobile_rust"
+  },
+  "legacyV2": [
+    {
+      "articleId": "2026-10-12-meniscus-exam-mri",
+      "position": 3,
+      "before": "assets/briefs/2026-10-12-meniscus-exam-mri-decision.svg",
+      "originalSHA": "873ba89c2c48426cf9c2c90a259c9ab3345c4d41",
+      "candidate": "drafts/2026-10-12-meniscus-exam-mri/visuals/knee-v2.svg",
+      "change": "감염·골절·지속적 잠김·그 외 경로 구분. 응급 평가를 재진과 분리.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "status": "history_only_no_new_decision",
+      "origin": "새로 작성한 벡터 안내도, 의학적 최종 검수 대기",
+      "candidateSHA": "c088f732c90485cf049387381f030897db8d1f64"
+    },
+    {
+      "articleId": "2026-10-13-hip-osteonecrosis-mri",
+      "position": 1,
+      "before": "assets/briefs/2026-10-13-hip-osteonecrosis-anatomy.webp",
+      "originalSHA": "6dba523469195d3870317e488d9952033ac69e59",
+      "candidate": "drafts/2026-10-13-hip-osteonecrosis-mri/visuals/hip-v2.png",
+      "change": "가상 MRI 창과 검증되지 않은 혈관 표기를 제거한 AI 교육용 재구성. 병변과 부종·골절선은 개념 표시, 실제 영상이나 병기 판독용으로 사용하지 않음.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "status": "history_only_no_new_decision",
+      "origin": "AI revised educational illustration based on original, rights / clinical review pending",
+      "candidateSHA": "e25f57ffd9bcde022b915f238d5d2a3b789e7b24"
+    },
+    {
+      "articleId": "2026-10-15-slr-radicular-pain",
+      "position": 3,
+      "before": "assets/briefs/2026-10-15-slr-radicular-decision.svg",
+      "originalSHA": "c7998b5d2c4bdbe9ed7d1a75cef022330a5cdccc",
+      "candidate": "drafts/2026-10-15-slr-radicular-pain/visuals/slr-v2.svg",
+      "change": "마미증후군 의심과 중증·진행성 결손 응급 경로를 일반 재평가와 분리. 모호한 의뢰 문턱 표현 제거.",
+      "userDecision": null,
+      "releaseApproved": false,
+      "status": "history_only_no_new_decision",
+      "origin": "새로 작성한 벡터 안내도, 의학적 최종 검수 대기",
+      "candidateSHA": "30b138fe59aae2cd88a77b0bb217dd98a49dec6f"
+    }
+  ],
+  "references": [
+    "https://pubmed.ncbi.nlm.nih.gov/41308021/",
+    "https://bess.ac.uk/wp-content/uploads/2026/03/Subacromial-Shoulder-Pain-2025.pdf",
+    "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-upper-limb/infraspinatus-muscle/20380"
+  ],
+  "otherWork": "v2는 보존 이력. 기존 손·좌우·해부·수술·시범은 검증된 원자료와 동작 확인 전 보류. 이전 v4 5건 재집계하지 않음. 다음 원본 대조 10/09 F063·F065·F064."
+}

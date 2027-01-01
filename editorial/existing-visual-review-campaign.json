@@ -746,7 +746,27 @@
           }
         ]
       },
-      "reviewPacketRefreshed": "2026-11-30"
+      "reviewPacketRefreshed": "2026-11-30",
+      "latestV3Followup": {
+        "date": "2027-01-02",
+        "results": [
+          [
+            "F066",
+            "hold_anatomy_orientation_and_scope"
+          ],
+          [
+            "F068",
+            "hold_reference_demonstration"
+          ],
+          [
+            "F067",
+            "v4_drafted_hold_mobile_rust"
+          ]
+        ],
+        "latestCandidateManifest": "editorial/review-20270102/manifest.json",
+        "audit": "editorial/review-20270102/audit.json",
+        "approvalRequests": []
+      }
     },
     {
       "id": "2026-10-09-acute-lbp-imaging",
@@ -4733,6 +4753,21 @@
         "reason": "원본의 힘줄 표지로는 네 근육의 부착 경계를 모두 확인할 수 없습니다.",
         "blockReason": null,
         "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-02",
+        "tag": "F066",
+        "check": "hold",
+        "reason": "hold_anatomy_orientation_and_scope",
+        "record": "editorial/review-20270102/audit.json",
+        "version": "v3",
+        "files": [
+          {
+            "path": "plates/cuff.webp",
+            "sha": "087487987de60d5afd13f14e61bc74fffb530966"
+          }
+        ],
+        "releaseApproved": false
       }
     },
     {
@@ -4753,6 +4788,21 @@
         "check": "candidate_review",
         "reason": "기존 도표의 모바일 글씨가 작습니다. 외상 후 갑작스러운 약화 항목과 후속 판단을 구분했습니다.",
         "blockReason": null,
+        "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-02",
+        "tag": "F067",
+        "check": "hold",
+        "reason": "v4_drafted_hold_mobile_rust",
+        "record": "editorial/review-20270102/audit.json",
+        "version": "v4",
+        "files": [
+          {
+            "path": "F067-v4.svg",
+            "sha": "a88b65b4875682609fc581339676781c8c3e52a6"
+          }
+        ],
         "releaseApproved": false
       }
     },
@@ -4776,6 +4826,21 @@
         "check": "candidate_review",
         "reason": "검사 팔과 회전 화살표의 방향이 장면마다 달라 보입니다.",
         "blockReason": null,
+        "releaseApproved": false
+      },
+      "latestSelfReview": {
+        "date": "2027-01-02",
+        "tag": "F068",
+        "check": "hold",
+        "reason": "hold_reference_demonstration",
+        "record": "editorial/review-20270102/audit.json",
+        "version": "v3",
+        "files": [
+          {
+            "path": "plates/er.webp",
+            "sha": "61a2597fa41b066cf0fa79448b0163cda82e2c9b"
+          }
+        ],
         "releaseApproved": false
       }
     },
@@ -14160,6 +14225,298 @@
         [
           "F080",
           "v4_drafted_hold_mobile_rust"
+        ]
+      ],
+      "approvalRequests": [],
+      "userDecision": null,
+      "mainModified": false
+    },
+    {
+      "date": "2027-01-02",
+      "event": "manual-v3-v4-figure-review",
+      "articleContext": "2026-10-10-cuff-imaging-weight",
+      "sourceMain": "b68c33f08e99f6189fbd3410799a305c1a51d11f",
+      "sourceDraft": "4deaed62540b9ee32903dcca96dd0e4d78c2046c",
+      "inventory": {
+        "articles": 32,
+        "files": 119,
+        "queue": 91,
+        "placements": 90,
+        "inserted": 90,
+        "diff": [
+          {
+            "id": "2026-09-20-knee-oa-posterior-pain",
+            "articleSHA": "09c1535daf3a43c9e09b1aa0e98d72f3a33e6c81",
+            "queue": 2,
+            "inserted": 1,
+            "src": [
+              "assets/briefs/2026-09-20-knee-oa-posterior-pain-virtual-anatomy.webp"
+            ]
+          }
+        ],
+        "issues": [],
+        "duplicates": 11,
+        "rev": {
+          "pending_user_review": 109,
+          "approved_live_unchanged": 8,
+          "replaced_and_archived": 1,
+          "approved_and_live_verified": 1
+        },
+        "done": 9,
+        "metaMismatch": 0,
+        "unseen": 0,
+        "books": [
+          {
+            "area": "전편",
+            "n": 32,
+            "ok": true
+          },
+          {
+            "area": "목",
+            "n": 2,
+            "ok": true
+          },
+          {
+            "area": "어깨",
+            "n": 3,
+            "ok": true
+          },
+          {
+            "area": "팔꿈치",
+            "n": 2,
+            "ok": true
+          },
+          {
+            "area": "손·손목",
+            "n": 3,
+            "ok": true
+          },
+          {
+            "area": "허리·골반",
+            "n": 4,
+            "ok": true
+          },
+          {
+            "area": "고관절",
+            "n": 4,
+            "ok": true
+          },
+          {
+            "area": "무릎",
+            "n": 7,
+            "ok": true
+          },
+          {
+            "area": "발목·발",
+            "n": 5,
+            "ok": true
+          },
+          {
+            "area": "턱관절",
+            "n": 2,
+            "ok": true
+          }
+        ],
+        "summaries": 32,
+        "tests": 24,
+        "edges": 41,
+        "covered": 32,
+        "holds": 27,
+        "v3PendingReconciled": 109,
+        "damaged": [
+          "F103",
+          "F107",
+          "F111",
+          "F113"
+        ],
+        "newCandidates": 1
+      },
+      "figures": [
+        {
+          "tag": "F066",
+          "articleId": "2026-10-10-cuff-imaging-weight",
+          "figure": 1,
+          "original": "assets/briefs/2026-10-10-cuff-imaging-weight-anatomy.webp",
+          "bytes": 164174,
+          "sha": "dcf6d0d9977d7fa6575273a55d06c1c0c34a68de",
+          "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+          "priorV3": [
+            {
+              "path": "plates/cuff.webp",
+              "sha": "087487987de60d5afd13f14e61bc74fffb530966"
+            }
+          ],
+          "latest": [
+            {
+              "path": "plates/cuff.webp",
+              "sha": "087487987de60d5afd13f14e61bc74fffb530966"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "hold_anatomy_orientation_and_scope",
+          "comparison": "교체 권고 · 검증 가능한 3D 자료 필요. 원본 1000×667 오른쪽 어깨 후외측·전면과 관절 단면. 단면에 ‘시상단면’이라고 적혀 있으나 관절와와 상완골두가 좌우로 마주 보는 절단면의 방향·축 표식이 없어 명칭 재검 필요. 극상·극하근건 부착부 경계와 견갑상·액와신경의 깊이, 혈관과의 선후를 이 그림으로 검증할 수 없음. v3 621×614는 뒤쪽 견갑극 아래에서 상완골로 향하는 극하근만 남아 단순해졌지만 본문의 장두건·관절낭·견봉하 공간 비교를 대체하지 못함. 전신·손발·검사 동작·접촉은 국소도라 해당 없음. 단면 방향과 각 표지 끝을 해부 자료와 재대조하고 주석을 분리할 것. 압통점은 통증 단서이지 안전한 자침 경로가 아니다.",
+          "originalCaption": "AI 생성 위치 이해용 3D 모델. 자침 경로 안내용이 아니다.",
+          "originalAlt": "회전근개 영상 재평가 3D 구조 지도",
+          "v3Caption": "뒤에서 본 견갑극 아래의 극하근과 상완골로 이어지는 힘줄입니다. 힘과 통증을 구분해 기록합니다.",
+          "v3Alt": "뒤쪽 회전근개를 볼 때 — 뒤에서 본 견갑극 아래의 극하근과 상완골로 이어지는 힘줄입니다. 힘과 통증을 구분해 기록합니다."
+        },
+        {
+          "tag": "F068",
+          "articleId": "2026-10-10-cuff-imaging-weight",
+          "figure": 2,
+          "original": "assets/briefs/2026-10-10-cuff-imaging-weight-exam.webp",
+          "bytes": 123256,
+          "sha": "5856a0f5143c9cd4287bafe16a881cee47804494",
+          "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+          "priorV3": [
+            {
+              "path": "plates/er.webp",
+              "sha": "61a2597fa41b066cf0fa79448b0163cda82e2c9b"
+            }
+          ],
+          "latest": [
+            {
+              "path": "plates/er.webp",
+              "sha": "61a2597fa41b066cf0fa79448b0163cda82e2c9b"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "hold_reference_demonstration",
+          "comparison": "교체 권고 · 검증된 수기 자료 필요. 원본 1200×800 각 컷 2명, 머리·몸통 구분. ① 서 있는 환자 오른쪽으로 보이는 어깨부터 손끝까지 거상, 반대 팔 가림. 검사자 양팔은 아래로 향하고 접촉 없음. ② 누운 환자 왼쪽 어깨→굽힌 팔꿈치→손목, 검사자는 어깨와 손목을 잡으나 손가락이 겹쳐 엄지·손바닥과 회전면 불명. ③ 앉은 환자 왼쪽 주먹, 팔꿈치·손목에 검사자 손이 겹치고 안쪽 화살표가 저항과 동작을 구별하지 않음. 서로 다른 검사이며 증상측·의도적 반대측 명시 없음. v3 1312×1199 두 컷 각 1명, 앉은 자세와 양팔·무릎, 환자 오른쪽 손목 띠와 몸통 옆 수건, 왼손은 왼쪽 넓적다리에 유지. 오른쪽 주먹이 앞에서 바깥으로 이동하나 중간 컷·검사자·고정·저항 부재. 원본과 후보 모두 하체 일부와 발·발가락·접지 및 모든 손가락 연결과 수를 확정할 수 없어 전체 시범 불가. AI 예시이며 실제 환자 사진으로 사용하지 않음.",
+          "originalCaption": "익숙한 증상과 같은 기능 과제를 비교한다. 단일 검사로 확진하지 않는다.",
+          "originalAlt": "회전근개 영상 재평가 재평가 자세",
+          "v3Caption": "환자 오른팔의 청록 띠를 따라갑니다. 팔꿈치는 몸통 가까이 두고 아래팔을 앞으로 향한 뒤 바깥으로 돌립니다.",
+          "v3Alt": "외회전에서 통증과 힘 구분 — 환자 오른팔의 청록 띠를 따라갑니다. 팔꿈치는 몸통 가까이 두고 아래팔을 앞으로 향한 뒤 바깥으로 돌립니다."
+        },
+        {
+          "tag": "F067",
+          "articleId": "2026-10-10-cuff-imaging-weight",
+          "figure": 3,
+          "original": "assets/briefs/2026-10-10-cuff-imaging-weight-decision.svg",
+          "bytes": 1626,
+          "sha": "da6f91ba2f7372f38725c27bb9f4fb3aa1fc3403",
+          "articleBlob": "f6cce745e004eaee0284bd0a12a57181b9c0ca1c",
+          "priorV3": [
+            {
+              "path": "cards/067.svg",
+              "sha": "40b84ddae3516838a5e90c88f7418ddbebcff45b"
+            }
+          ],
+          "latest": [
+            {
+              "path": "F067-v4.svg",
+              "sha": "a88b65b4875682609fc581339676781c8c3e52a6"
+            }
+          ],
+          "srcHrefVerified": true,
+          "result": "v4_drafted_hold_mobile_rust",
+          "comparison": "원본은 작은 글자와 방향 기호로 판단을 요약했고, v3에서는 발열·열감과 운동 유지, 같은 물건 들기 재진 과제가 빠졌다. 원고 3·7절을 기준으로 분리했다. 인체·동작·해부 없는 직접 조판. 한글 SVG 260/280/328/358px 렌더에서 잘림과 겹침 미관찰. 본문 16px, 260px 폭 환산 14.86px. HTML 본문과 캡션은 16px 설계. 실제 배치 실측은 별개. 360/390px 실제 원고 삽입 실측·임상 문구 최종 대조 및 Rust 개별 검사 미완료. 승인 요청 불가.",
+          "originalCaption": "유지 조건·추가 평가·의뢰를 함께 판단한다.",
+          "originalAlt": "회전근개 영상 재평가 판단 분기",
+          "v3Caption": "영상에 보이는 변화와 증상 발생 시점을 비교합니다.",
+          "v3Alt": "회전근개 영상과 실제 힘 · 외상 후 갑작스러운 약화 · 능동·수동 비교 · 소견이 맞지 않으면"
+        }
+      ],
+      "liveVerification": "Pages 52116166141 success. 공개 articles.json, clinical, pocket, catalog, sw.js 표시 문자열 길이와 31배 누적값 일치. 32편 90개 src 순서 체크값 565777267 일치. 86개 초기 확인 후 9/20–22의 4개 재확인. 90개 모두 확대 href 일치, 로드 완료와 자연 폭·표시 폭 양수. 회전근개 3장 646px 폭·캡션 대조. 전체 원본의 HTTPS 바이트 대조 아님. 자료실 10종 링크 확인, 각 PDF 내부와 HTTPS 바이너리·오프라인·모바일 실측 미확인. 전일 대비 원고·책 변동 없음.",
+      "manifest": "editorial/review-20270102/manifest.json",
+      "auditIndex": "editorial/review-20270102/audit.json",
+      "rust": "not_run_no_cargo",
+      "trackedOtherHolds": [
+        [
+          "F003",
+          "오금의 중앙 조직과 근육 경계가 확실한 자료로 재대조"
+        ],
+        [
+          "F004",
+          "경추 후방 구조와 분절을 해부 자료로 확인"
+        ],
+        [
+          "F013",
+          "골반 윤곽과 힘줄 부착면을 검증할 별도 해부 자료 필요"
+        ],
+        [
+          "F035",
+          "일반 위치와 봉합 구조 구분 · 후방 뿌리 봉합 도해 추가 검증"
+        ],
+        [
+          "F038",
+          "일반 위치와 이식건 구분 · 재건 방식별 도해 검증"
+        ],
+        [
+          "F054",
+          "실제 촬영 자세와 영상의 비식별·이용 권리 확인"
+        ],
+        [
+          "F075",
+          "hold_reference_demonstration"
+        ],
+        [
+          "F079",
+          "hold_anatomy_reference"
+        ],
+        [
+          "F081",
+          "hold_sidedness_contact_sequence"
+        ],
+        [
+          "F095",
+          "손가락 폄과 저항 방향이 확인 가능한 다인 수기 자료 필요"
+        ],
+        [
+          "F115",
+          "목과 어깨의 수동 검사 및 신경 검사 전체 동작 검증"
+        ],
+        [
+          "F073",
+          "hold_anatomy_reference"
+        ],
+        [
+          "F074",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F076",
+          "hold_anatomy_orientation_and_caption"
+        ],
+        [
+          "F078",
+          "hold_real_demonstration"
+        ],
+        [
+          "F077",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F082",
+          "hold_anatomy_scope"
+        ],
+        [
+          "F084",
+          "hold_sidedness_contact_sequence"
+        ],
+        [
+          "F083",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F080",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F069",
+          "hold_anatomy_leaders"
+        ],
+        [
+          "F071",
+          "hold_contact_and_clinical_demo"
+        ],
+        [
+          "F070",
+          "v4_drafted_hold_mobile_rust"
+        ],
+        [
+          "F072",
+          "hold_sequence_load_contact"
         ]
       ],
       "approvalRequests": [],
